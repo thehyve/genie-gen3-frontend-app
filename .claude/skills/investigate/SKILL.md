@@ -224,9 +224,10 @@ the user.
 ### 9. Done (lead)
 
 When the user declares the investigation done:
-- following the Self-Improvement section of `CLAUDE.md`, propose durable knowledge from the
-  report for `CLAUDE.md` or `docs/` (or for `../genie-infra-aws/.claude/designs/` when it
-  concerns that repo), and write only what the user accepts;
+- following the Self-Improvement section of `CLAUDE.md`, propose durable knowledge from the report
+  for `CLAUDE.md` or `docs/` (or for `../genie-infra-aws/docs/` when it concerns that repo,
+  following the writing rules in `../genie-infra-aws/docs/00-genie-overview.md`), and write only
+  what the user accepts;
 - offer to run the `retro` skill with `<slug>`, passing `log.md` as the run log.
 
 ## Final report
