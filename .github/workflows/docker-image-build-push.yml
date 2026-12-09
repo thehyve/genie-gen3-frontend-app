@@ -20,7 +20,7 @@ jobs:
 
       - name: Build image
         run: |
-          docker build -t $ECR_REPOSITORY:${{ github.sha }} .
+          docker build -f Dockerfile.config -t $ECR_REPOSITORY:${{ github.sha }} .
           docker save $ECR_REPOSITORY:${{ github.sha }} | gzip > image.tar.gz
 
       - name: Upload image
