@@ -1,8 +1,6 @@
-name: Build and Push to ECR
+name: Build and Push image based on Dockerfile.config to ECR
 
-on:
-  push:
-    branches: [ "main", "dev" ]
+on: workflow_dispatch
 
 env:
   AWS_REGION: us-east-1
@@ -13,48 +11,58 @@ permissions:
   contents: read
 
 jobs:
-  build-and-push:
+  # Build once; the push jobs load this exact image, so all accounts get the same image.
+  build:
     runs-on: ubuntu-latest
-    # Each GitHub environment holds the AWS_ROLE of its account; the image is built and pushed to
-    # the gen3-frontend ECR repository of every environment that follows this branch.
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Build image
+        run: |
+          docker build -t $ECR_REPOSITORY:${{ github.sha }} .
+          docker save $ECR_REPOSITORY:${{ github.sha }} | gzip > image.tar.gz
+
+      - name: Upload image
+        uses: actions/upload-artifact@v4
+        with:
+          name: image
+          path: image.tar.gz
+          retention-days: 1
+
+  push:
+    needs: build
+    runs-on: ubuntu-latest
+    # Each GitHub environment holds the AWS_ROLE of its account (genie-<env>-github-action-role);
+    # every push to main pushes the image to the keycloak ECR repository of all three accounts.
+    # genie-infra-aws pins the tag (the commit SHA) per environment.
     strategy:
       matrix:
-        env: ${{ fromJSON(github.ref == 'refs/heads/main' && '["prod"]' || '["dev", "acc"]') }}
+        env: [ "dev", "acc", "prod" ]
     environment: ${{ matrix.env }}
-    permissions:
-      contents: read
-      id-token: write
 
     steps:
-    - name: Checkout code
-      uses: actions/checkout@v4
+      - name: Download image
+        uses: actions/download-artifact@v4
+        with:
+          name: image
 
-    - name: Debug GitHub Context
-      run: |
-        echo "Repository: ${{ github.repository }}"
-        echo "Ref: ${{ github.ref }}"
-        echo "SHA: ${{ github.sha }}"
-        echo "Actor: ${{ github.actor }}"
-        echo "Event: ${{ github.event_name }}"
-        echo "Environment: ${{ matrix.env }}"
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE }}
+          aws-region: ${{ env.AWS_REGION }}
+          audience: sts.amazonaws.com
 
-    - name: Configure AWS credentials
-      uses: aws-actions/configure-aws-credentials@v4
-      with:
-        role-to-assume: ${{ secrets.AWS_ROLE }}
-        aws-region: ${{ env.AWS_REGION }}
-        audience: sts.amazonaws.com
+      - name: Login to Amazon ECR
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v2
 
-    - name: Login to Amazon ECR
-      id: login-ecr
-      uses: aws-actions/amazon-ecr-login@v2
-
-    - name: Build, tag, and push image to Amazon ECR
-      env:
-        ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
-        IMAGE_TAG: ${{ github.sha }}
-      run: |
-        # The Dockerfile.config based docker image allows us to run the landing page with externalized configuration.
-        docker build -f Dockerfile.config -t $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG -t $ECR_REGISTRY/$ECR_REPOSITORY:latest .
-        docker push $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG
-        docker push $ECR_REGISTRY/$ECR_REPOSITORY:latest
+      - name: Tag and push image to Amazon ECR
+        env:
+          ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
+          IMAGE_TAG: ${{ github.sha }}
+        run: |
+          gunzip -c image.tar.gz | docker load
+          docker tag $ECR_REPOSITORY:$IMAGE_TAG $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG
+          docker push $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG
