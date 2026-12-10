@@ -1,11 +1,11 @@
 {
   "topContent": [
     {
-      "text": "Gen3 Data Commons",
-      "className": "text-center text-3xl font-bold"
+      "text": "AACR Project GENIE",
+      "className": "text-center text-3xl font-bold text-primary"
     },
     {
-      "text": "DISCOVER, ANALYZE, AND SHARE DATA",
+      "text": "Genomics Evidence Neoplasia Information Exchange",
       "className": "text-center text-xl font-medium"
     }
   ],
@@ -17,5 +17,5 @@
     }
   ],
   "image": "images/gene_side_texture.svg",
-  "showCredentialsLogin" : true
+  "showCredentialsLogin": true
 }

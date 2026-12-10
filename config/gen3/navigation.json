@@ -8,10 +8,10 @@
       "icon": "data-disabled:opacity-50"
     },
     "logo": {
-      "src": "/icons/genie-logo.png",
-      "width": 360,
-      "height": 180,
-      "href": "aacrprojectgenie.org"
+      "src": "/icons/logo-aacr-genie-wide.png",
+      "description": "AACR Project GENIE home",
+      "width": 255,
+      "height": 48
     },
     "items": [
       {
@@ -39,6 +39,9 @@
         "name": "Documentation"
       }
     ],
-    "loginButtonVisibility": "visible"
+    "loginButtonVisibility": "visible",
+    "classNames": {
+      "root": "flex justify-end items-center align-middle w-100 bg-base"
+    }
   }
 }

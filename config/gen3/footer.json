@@ -1,6 +1,6 @@
 {
   "classNames": {
-    "root": "bg-base-darker",
+    "root": "bg-base-max border-t border-base-dark",
     "layout": "flex items-center justify-end"
   },
   "rightSection": {
@@ -12,8 +12,8 @@
               "logo": "/icons/aacr-logo.png",
               "width": 70,
               "height": 70,
-              "description": "Gen3",
-              "href": "https://gen3.org"
+              "description": "American Association for Cancer Research",
+              "href": "https://www.aacr.org"
             }
           }
         ]

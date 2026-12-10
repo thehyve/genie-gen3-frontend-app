@@ -1,9 +1,9 @@
 {
-  "primary": "#2C2C54",
-  "secondary": "#AAABB8",
-  "accent": "#474787",
-  "base": "#ECECEC",
-  "accentWarm": "#892115",
-  "accentCool": "#255990",
-  "chart": "#0d95A1"
+  "primary": "#005CAB",
+  "secondary": "#6A737B",
+  "accent": "#005CAB",
+  "base": "#F2F2F2",
+  "accentWarm": "#C8102E",
+  "accentCool": "#00A4E4",
+  "chart": "#005CAB"
 }
