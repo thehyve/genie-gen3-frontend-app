@@ -135,64 +135,6 @@
         "includeIfNotAvailable": false,
         "valueIfNotAvailable": "No summary has been provided for this study."
       },
-      "simpleDetailsView": {
-        "header": {
-          "field": "full_name"
-        },
-        "downloadLinks": {
-          "field": "legacy_releases",
-          "name": "Legacy releases"
-        },
-        "fieldsToShow": [
-          {
-            "groupName": "Latest release",
-            "groupWidth": "full",
-            "fields": [
-              {
-                "name": "Latest release",
-                "field": "latest_release",
-                "contentType": "linkList",
-                "includeIfNotAvailable": false
-              }
-            ]
-          },
-          {
-            "groupWidth": "half",
-            "fields": [
-              {
-                "name": "Study Name",
-                "field": "full_name",
-                "contentType": "string",
-                "includeIfNotAvailable": false
-              },
-              {
-                "name": "Short Description",
-                "field": "short_description",
-                "contentType": "string",
-                "includeIfNotAvailable": false
-              },
-              {
-                "name": "Description",
-                "field": "description",
-                "contentType": "string",
-                "includeIfNotAvailable": false
-              }
-            ]
-          },
-          {
-            "groupWidth": "half",
-            "fields": [
-              {
-                "name": "Study Description",
-                "field": "study_description",
-                "contentType": "paragraph",
-                "includeIfNotAvailable": false,
-                "valueIfNotAvailable": "No summary has been provided for this study."
-              }
-            ]
-          }
-        ]
-      },
       "tagsDisplayName": "Project Filters",
       "tagColumnWidth": "500px",
       "minimalFieldMapping": {
@@ -212,7 +154,73 @@
           "color": "#982568",
           "display": false
         }
-      ]
+      ],
+      "detailView": {
+        "headerField": "full_name",
+        "subHeaderField": "short_description",
+        "tabs": [
+          {
+            "tabName": "Summary",
+            "groups": [
+              {
+                "header": "Latest release",
+                "fields": [
+                  {
+                    "name": "Latest release",
+                    "field": "latest_release",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "About",
+                "fields": [
+                  {
+                    "name": "Description",
+                    "field": "description",
+                    "label": "Description",
+                    "contentType": "paragraphs",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "Releases",
+                    "field": "release_count",
+                    "label": "Releases",
+                    "contentType": "number",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "Cases",
+                    "field": "cases_count",
+                    "label": "Cases (latest release)",
+                    "contentType": "number",
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Legacy releases",
+            "groups": [
+              {
+                "header": "Legacy releases",
+                "fields": [
+                  {
+                    "name": "Legacy releases",
+                    "field": "legacy_releases",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
