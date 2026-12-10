@@ -88,7 +88,7 @@
       },
       "aggregations": [
         {
-          "name": "Releases",
+          "name": "Projects",
           "field": "short_name",
           "type": "count"
         }
@@ -99,7 +99,7 @@
       "studies": [],
       "studyColumns": [
         {
-          "name": "Dataset",
+          "name": "Project",
           "field": "short_name",
           "contentType": "string",
           "errorIfNotAvailable": false,
@@ -113,8 +113,8 @@
           "valueIfNotAvailable": "n/a"
         },
         {
-          "name": "Cases Count",
-          "field": "cases_count",
+          "name": "Release Count",
+          "field": "release_count",
           "contentType": "number",
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
@@ -140,9 +140,22 @@
           "field": "full_name"
         },
         "downloadLinks": {
-          "field": "data_download_links"
+          "field": "legacy_releases",
+          "name": "Legacy releases"
         },
         "fieldsToShow": [
+          {
+            "groupName": "Latest release",
+            "groupWidth": "full",
+            "fields": [
+              {
+                "name": "Latest release",
+                "field": "latest_release",
+                "contentType": "linkList",
+                "includeIfNotAvailable": false
+              }
+            ]
+          },
           {
             "groupWidth": "half",
             "fields": [
@@ -180,7 +193,7 @@
           }
         ]
       },
-      "tagsDisplayName": "Dataset Filters",
+      "tagsDisplayName": "Project Filters",
       "tagColumnWidth": "500px",
       "minimalFieldMapping": {
         "authzField": "authz",
