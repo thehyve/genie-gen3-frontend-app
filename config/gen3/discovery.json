@@ -155,67 +155,57 @@
           "display": false
         }
       ],
-      "detailView": {
-        "headerField": "full_name",
-        "subHeaderField": "short_description",
-        "tabs": [
+      "simpleDetailsView": {
+        "header": {
+          "field": "full_name"
+        },
+        "downloadLinks": {
+          "field": "releases",
+          "name": "Releases"
+        },
+        "fieldsToShow": [
           {
-            "tabName": "Summary",
-            "groups": [
+            "groupWidth": "half",
+            "fields": [
               {
-                "header": "Latest release",
-                "fields": [
-                  {
-                    "name": "Latest release",
-                    "field": "latest_release",
-                    "contentType": "linkList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
+                "name": "Project",
+                "field": "full_name",
+                "label": "Project",
+                "contentType": "string",
+                "includeIfNotAvailable": false
               },
               {
-                "header": "About",
-                "fields": [
-                  {
-                    "name": "Description",
-                    "field": "description",
-                    "label": "Description",
-                    "contentType": "paragraphs",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "name": "Releases",
-                    "field": "release_count",
-                    "label": "Releases",
-                    "contentType": "number",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "name": "Cases",
-                    "field": "cases_count",
-                    "label": "Cases (latest release)",
-                    "contentType": "number",
-                    "includeIfNotAvailable": false
-                  }
-                ]
+                "name": "Short Description",
+                "field": "short_description",
+                "label": "Short description",
+                "contentType": "string",
+                "includeIfNotAvailable": false
+              },
+              {
+                "name": "Description",
+                "field": "description",
+                "label": "Description",
+                "contentType": "string",
+                "includeIfNotAvailable": false
               }
             ]
           },
           {
-            "tabName": "Legacy releases",
-            "groups": [
+            "groupWidth": "half",
+            "fields": [
               {
-                "header": "Legacy releases",
-                "fields": [
-                  {
-                    "name": "Legacy releases",
-                    "field": "legacy_releases",
-                    "contentType": "linkList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
+                "name": "Releases",
+                "field": "release_count",
+                "label": "Releases",
+                "contentType": "number",
+                "includeIfNotAvailable": false
+              },
+              {
+                "name": "Cases",
+                "field": "cases_count",
+                "label": "Cases (latest release)",
+                "contentType": "number",
+                "includeIfNotAvailable": false
               }
             ]
           }
