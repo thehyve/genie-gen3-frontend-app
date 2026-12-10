@@ -17,7 +17,7 @@
       {
         "icon": "gen3:query",
         "href": "/Discovery",
-        "name": "Releases",
+        "name": "Data",
         "tooltip": {
           "authorized": "Use free-text search and tags to rapidly find relevant studies."
         }
