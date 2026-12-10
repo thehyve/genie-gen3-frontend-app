@@ -186,7 +186,7 @@
         "authzField": "authz",
         "tagsListFieldName": "tags",
         "dataAvailabilityField": "data_availability",
-        "uid": "_hdp_uid"
+        "uid": "guid"
       },
       "tagCategories": [
         {
