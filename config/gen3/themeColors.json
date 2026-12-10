@@ -48,16 +48,16 @@
     "min": "#fefefe"
   },
   "accent": {
-    "max": "#e6eff7",
-    "lightest": "#b3cee6",
-    "lighter": "#80aed5",
-    "light": "#005CAB",
-    "DEFAULT": "#005CAB",
-    "vivid": "#0057a3",
-    "dark": "#004785",
-    "darker": "#00335f",
-    "darkest": "#001f3a",
-    "min": "#000a13"
+    "max": "#eaf3eb",
+    "lightest": "#c1dcc5",
+    "lighter": "#82b98b",
+    "light": "#2F8540",
+    "DEFAULT": "#2F8540",
+    "vivid": "#276E35",
+    "dark": "#276E35",
+    "darker": "#1c4f26",
+    "darkest": "#113017",
+    "min": "#061108"
   },
   "accent-contrast": {
     "max": "#111111",
