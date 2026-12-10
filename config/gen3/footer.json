@@ -9,11 +9,11 @@
         "rows": [
           {
             "Icon": {
-              "logo": "/icons/aacr-logo.png",
-              "width": 70,
-              "height": 70,
-              "description": "American Association for Cancer Research",
-              "href": "https://www.aacr.org"
+              "logo": "/icons/thehyve_logo.png",
+              "width": 200,
+              "height": 45,
+              "description": "The Hyve BV, Utrecht",
+              "href": "https://thehyve.nl"
             }
           }
         ]
