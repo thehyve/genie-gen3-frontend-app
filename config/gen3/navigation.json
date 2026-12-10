@@ -10,8 +10,8 @@
     "logo": {
       "src": "/icons/logo-aacr-genie-wide.png",
       "description": "AACR Project GENIE home",
-      "width": 255,
-      "height": 48
+      "width": 400,
+      "height": 76
     },
     "items": [
       {
