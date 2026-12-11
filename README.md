@@ -3,8 +3,8 @@
 This is the base REPOSITORY for Gen3.2 data commons.
 
 In Genie, this app is the frontend of the Gen3 portal. How it fits with the other Genie
-repositories, and the index of their documents: `../genie-infra-aws/docs/00-genie-overview.md` (in
-the `genie-infra-aws` repository).
+repositories, and the index of their documents: `../aacr-aws-infra/docs/00-genie-overview.md` (in
+the `aacr-aws-infra` repository).
 
 
 ## Getting Started
