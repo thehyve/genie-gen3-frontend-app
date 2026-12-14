@@ -32,7 +32,7 @@
           "enabled": true
         },
         "exportToWorkspace": {
-          "enabled": true,
+          "enabled": false,
           "manifestFieldName": "__manifest",
           "enableDownloadManifest": true,
           "enableDownloadZip": true,
@@ -222,6 +222,134 @@
                     "field": "release_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Contributing centers",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "name": "CRUK",
+                    "label": "Cancer Research UK (CRUK)",
+                    "field": "contributing_centers.CRUK",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "NKI",
+                    "label": "Center for Personalized Cancer Treatment, The Netherlands (NKI)",
+                    "field": "contributing_centers.NKI",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "COLU",
+                    "label": "Columbia University (COLU)",
+                    "field": "contributing_centers.COLU",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "DFCI",
+                    "label": "Dana-Farber Cancer Institute (DFCI)",
+                    "field": "contributing_centers.DFCI",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "DUKE",
+                    "label": "Duke (DUKE)",
+                    "field": "contributing_centers.DUKE",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "GRCC",
+                    "label": "Gustave Roussy, France (GRCC)",
+                    "field": "contributing_centers.GRCC",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "JHU",
+                    "label": "Johns Hopkins University (JHU)",
+                    "field": "contributing_centers.JHU",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "MSK",
+                    "label": "Memorial Sloan Kettering Cancer Center (MSK)",
+                    "field": "contributing_centers.MSK",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "UHN",
+                    "label": "Princess Margaret Cancer Center (UHN)",
+                    "field": "contributing_centers.UHN",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "PHS",
+                    "label": "Providence Health and Services (PHS)",
+                    "field": "contributing_centers.PHS",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "SCI",
+                    "label": "Swedish Cancer Center (SCI)",
+                    "field": "contributing_centers.SCI",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "UCSF",
+                    "label": "University of California, San Francisco (UCSF)",
+                    "field": "contributing_centers.UCSF",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "UCHI",
+                    "label": "University of Chicago Medicine (UCHI)",
+                    "field": "contributing_centers.UCHI",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "VHIO",
+                    "label": "Vall d'Hebron Institute of Oncology (VHIO)",
+                    "field": "contributing_centers.VHIO",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "VICC",
+                    "label": "Vanderbilt-Ingram Cancer Center (VICC)",
+                    "field": "contributing_centers.VICC",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "WAKE",
+                    "label": "Wake Forest (WAKE)",
+                    "field": "contributing_centers.WAKE",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "YALE",
+                    "label": "Yale Cancer Center (YALE)",
+                    "field": "contributing_centers.YALE",
+                    "contentType": "string",
                     "includeIfNotAvailable": false
                   }
                 ]
