@@ -186,13 +186,6 @@
                     "includeIfNotAvailable": false
                   },
                   {
-                    "name": "Releases",
-                    "field": "release_count",
-                    "label": "Releases",
-                    "contentType": "number",
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "name": "Cases",
                     "field": "cases_count",
                     "label": "Cases (latest release)",
