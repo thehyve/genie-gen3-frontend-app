@@ -17,7 +17,7 @@
           ]
         },
         "tagsColumn": {
-          "enabled": false
+          "enabled": true
         },
         "tagsInDescription": {
           "enabled": true
