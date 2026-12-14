@@ -163,9 +163,16 @@
               {
                 "fields": [
                   {
-                    "name": "Description",
-                    "field": "description",
-                    "label": "Description",
+                    "name": "GENIE Project",
+                    "field": "genie_description",
+                    "label": "GENIE",
+                    "contentType": "paragraphs",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "PBC Project",
+                    "field": "bpc_description",
+                    "label": "BioPharma Collaborative",
                     "contentType": "paragraphs",
                     "includeIfNotAvailable": false
                   },
