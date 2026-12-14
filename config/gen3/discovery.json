@@ -177,7 +177,6 @@
             "tabName": "Summary",
             "groups": [
               {
-                "header": "About",
                 "fields": [
                   {
                     "name": "Description",
