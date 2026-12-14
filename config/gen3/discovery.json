@@ -177,18 +177,6 @@
             "tabName": "Summary",
             "groups": [
               {
-                "header": "Latest release",
-                "fields": [
-                  {
-                    "name": "Latest release",
-                    "field": "latest_release",
-                    "contentType": "linkList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
                 "header": "About",
                 "fields": [
                   {
