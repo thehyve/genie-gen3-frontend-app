@@ -1,0 +1,10 @@
+{
+  "pages": [
+    {
+      "path": "/WhatIsGenie",
+      "title": "What is AACR Project GENIE",
+      "description": "About AACR Project GENIE, its data releases and its contributing centers",
+      "htmlFile": "staticPages/whatIsGenie.html"
+    }
+  ]
+}
