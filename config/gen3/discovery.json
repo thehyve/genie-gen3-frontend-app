@@ -137,7 +137,7 @@
         }
       ],
       "studyPreviewField": {
-        "name": "Study Description",
+        "name": "Project Description",
         "field": "description",
         "contentType": "string",
         "includeName": true,
