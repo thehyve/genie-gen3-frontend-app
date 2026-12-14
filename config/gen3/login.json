@@ -7,12 +7,13 @@
   ],
   "bottomContent": [
     {
-      "text": "Public login requires you to agree to the Data Use Agreement",
+      "type": "markdown",
+      "text": "Public login requires you to agree to the [Data Use Agreement](https://auth.dev.genie.aacr.org/realms/public/dua).",
       "className": "text-center text-sm"
     },
     {
       "type": "markdown",
-      "text": "If you have any questions about access or the registration process, please contact [info@aacrgenie.org](mailto:info@aacrgenie.org)",
+      "text": "If you have any questions about access or the registration process, please contact [info@aacrgenie.org](mailto:info@aacrgenie.org).",
       "className": "text-center text-sm"
     }
   ],
