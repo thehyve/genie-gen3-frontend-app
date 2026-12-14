@@ -39,7 +39,7 @@
         "name": "Documentation"
       }
     ],
-    "loginButtonVisibility": "visible",
+    "loginButtonVisibility": "logoutOnly",
     "classNames": {
       "root": "flex justify-end items-center align-middle w-100 bg-base"
     }
