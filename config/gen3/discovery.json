@@ -162,6 +162,11 @@
           "name": "Data Type",
           "color": "#982568",
           "display": false
+        },
+        {
+          "name": "Access",
+          "color": "#982568",
+          "display": true
         }
       ],
       "detailView": {
