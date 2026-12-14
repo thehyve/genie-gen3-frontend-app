@@ -1,18 +1,18 @@
 {
   "topContent": [
     {
-      "text": "AACR Project GENIE",
-      "className": "text-center text-3xl font-bold text-primary"
-    },
-    {
-      "text": "Genomics Evidence Neoplasia Information Exchange",
+      "text": "Login to the AACR Project Genie data portal",
       "className": "text-center text-xl font-medium"
     }
   ],
   "bottomContent": [
     {
+      "text": "Public login requires you to agree to the Data Use Agreement",
+      "className": "text-center text-sm"
+    },
+    {
       "type": "markdown",
-      "text": "If you have any questions about access or the registration process, please contact [gen3@datacommons.io](mailto:gen3@datacommons.io)",
+      "text": "If you have any questions about access or the registration process, please contact [info@aacrgenie.org](mailto:info@aacrgenie.org)",
       "className": "text-center text-sm"
     }
   ],
