@@ -7,21 +7,12 @@
       },
       "features": {
         "advSearchFilters": {
-          "enabled": false,
+          "enabled": true,
           "field": "advSearchFilters",
           "displayName": "Filters",
           "filters": [
             {
-              "key": "Dataset"
-            },
-            {
-              "key": "Description"
-            },
-            {
-              "key": "Cases Count"
-            },
-            {
-              "key": "Files Count"
+              "key": "Access"
             }
           ]
         },
