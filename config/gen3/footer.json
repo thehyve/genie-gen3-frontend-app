@@ -8,6 +8,15 @@
       {
         "rows": [
           {
+            "Label": {
+              "text": "Powered by"
+            }
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
             "Icon": {
               "logo": "/images/thehyve-logo.png",
               "width": 200,
