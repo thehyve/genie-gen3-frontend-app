@@ -143,23 +143,16 @@
         "dataAvailabilityField": "data_availability",
         "uid": "guid"
       },
-      "tagCategories": [
-        {
-          "name": "Condition",
-          "color": "#532565",
-          "display": false
-        },
-        {
-          "name": "Data Type",
-          "color": "#982568",
-          "display": false
-        },
-        {
-          "name": "Access",
-          "color": "#982568",
-          "display": true
-        }
-      ],
+      "tags": {
+        "tagCategories": [
+          {
+            "name": "Access",
+            "color": "#982568",
+            "display": true
+          }
+        ],
+        "showUnknownTags": true
+      },
       "detailView": {
         "headerField": "full_name",
         "subHeaderField": "short_description",
