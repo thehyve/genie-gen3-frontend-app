@@ -191,7 +191,6 @@
             "tabName": "Data",
             "groups": [
               {
-                "header": "Release files",
                 "fields": [
                   {
                     "name": "Release files",
