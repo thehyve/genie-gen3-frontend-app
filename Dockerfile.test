@@ -10,8 +10,6 @@ WORKDIR /ci
 
 # Copy dependency files first for better caching
 COPY package.json package-lock.json ./
-# Genie patches to @gen3 packages (patch-package), applied by the postinstall script of npm ci
-COPY patches ./patches
 
 # Install ALL dependencies once (including dev deps for build)
 RUN npm config set fetch-retries 5 && \
