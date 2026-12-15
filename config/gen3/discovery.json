@@ -111,20 +111,6 @@
           "contentType": "string",
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
-        },
-        {
-          "name": "Release Count",
-          "field": "release_count",
-          "contentType": "number",
-          "errorIfNotAvailable": false,
-          "valueIfNotAvailable": "n/a"
-        },
-        {
-          "name": "Files Count",
-          "field": "files_count",
-          "contentType": "number",
-          "errorIfNotAvailable": false,
-          "valueIfNotAvailable": "n/a"
         }
       ],
       "studyPreviewField": {
@@ -164,23 +150,16 @@
                 "fields": [
                   {
                     "name": "GENIE Project",
+                    "header": "GENIE Project",
                     "field": "genie_description",
-                    "label": "GENIE",
                     "contentType": "paragraphs",
                     "includeIfNotAvailable": false
                   },
                   {
                     "name": "PBC Project",
+                    "header": "BioPharma Collaborative",
                     "field": "bpc_description",
-                    "label": "BioPharma Collaborative",
                     "contentType": "paragraphs",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "name": "Cases",
-                    "field": "cases_count",
-                    "label": "Cases (latest release)",
-                    "contentType": "number",
                     "includeIfNotAvailable": false
                   }
                 ]
