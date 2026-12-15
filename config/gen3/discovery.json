@@ -185,22 +185,6 @@
             ]
           },
           {
-            "tabName": "Data",
-            "groups": [
-              {
-                "fields": [
-                  {
-                    "name": "Release files",
-                    "field": "release_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "tabName": "Contributing centers",
             "groups": [
               {
@@ -322,6 +306,22 @@
                     "label": "Yale Cancer Center (YALE)",
                     "field": "contributing_centers.YALE",
                     "contentType": "string",
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Data",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "name": "Release files",
+                    "field": "release_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
                     "includeIfNotAvailable": false
                   }
                 ]
