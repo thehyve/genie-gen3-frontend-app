@@ -118,13 +118,6 @@
           "contentType": "number",
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
-        },
-        {
-          "name": "Files Count",
-          "field": "files_count",
-          "contentType": "number",
-          "errorIfNotAvailable": false,
-          "valueIfNotAvailable": "n/a"
         }
       ],
       "studyPreviewField": {
