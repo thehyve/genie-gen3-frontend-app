@@ -1,0 +1,1432 @@
+<div class="genie-wiki">
+  <style>
+    .genie-wiki { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.6; color: #1f2937; }
+    .genie-wiki h1 { font-size: 2rem; font-weight: 700; color: #005CAB; margin: 0 0 1rem; }
+    .genie-wiki h2 { font-size: 1.5rem; font-weight: 700; color: #005CAB; margin: 2rem 0 0.75rem; }
+    .genie-wiki h3 { font-size: 1.15rem; font-weight: 700; color: #005CAB; margin: 1.5rem 0 0.5rem; }
+    .genie-wiki p { margin: 0 0 1rem; }
+    .genie-wiki a { color: #005CAB; text-decoration: underline; }
+    .genie-wiki a.button { display: inline-block; background-color: #005CAB; color: #fff; text-decoration: none; padding: 0.5rem 1rem; border-radius: 0.25rem; }
+    .genie-wiki ul { list-style: disc; padding-left: 1.5rem; margin: 0 0 1rem; }
+    .genie-wiki ol { list-style: decimal; padding-left: 1.5rem; margin: 0 0 1rem; }
+    .genie-wiki code { font-family: monospace; background-color: #f3f4f6; padding: 0 0.25rem; }
+    .genie-wiki table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; }
+    .genie-wiki th, .genie-wiki td { border: 1px solid #d1d5db; padding: 0.4rem 0.75rem; text-align: left; vertical-align: top; }
+    .genie-wiki th { background-color: #e6eff7; font-weight: 600; }
+    .genie-wiki tbody tr:nth-child(even) { background-color: #f9fafb; }
+    .genie-wiki .toc { background-color: #e6eff7; padding: 1rem; margin-bottom: 1.5rem; }
+    .genie-wiki .toc .toctitle { font-weight: 700; }
+    .genie-wiki .toc ul { margin: 0; }
+  </style>
+
+  <h1>Data Releases</h1>
+<p><strong>For information about version 19.0-public and later releases, please refer to the release-notes.pdf file under their release folder for updates.</strong> </p>
+<div class="toc"><span class="toctitle">Contents</span><ul>
+<li><a href="#release-180-public">Release 18.0-public</a></li>
+<li><a href="#release-170-public">Release 17.0-public</a></li>
+<li><a href="#release-161-public">Release 16.1-public</a></li>
+<li><a href="#release-160-public">Release 16.0-public</a></li>
+<li><a href="#release-151-public">Release 15.1-public</a></li>
+<li><a href="#release-150-public">Release 15.0-public</a></li>
+<li><a href="#release-141-public">Release 14.1-public</a></li>
+<li><a href="#release-131-public">Release 13.1-public</a></li>
+<li><a href="#release-121-public">Release 12.1-public</a></li>
+<li><a href="#release-111-public">Release 11.1-public</a></li>
+<li><a href="#release-101-public">Release 10.1-public</a></li>
+<li><a href="#release-91-public">Release 9.1-public</a></li>
+<li><a href="#release-81-public">Release 8.1-public</a></li>
+<li><a href="#release-70-public">Release 7.0-public</a></li>
+<li><a href="#release-62-public">Release 6.2-public</a></li>
+<li><a href="#release-50-public">Release 5.0-public</a></li>
+<li><a href="#release-41-public">Release 4.1-public</a></li>
+<li><a href="#release-300">Release 3.0.0</a></li>
+<li><a href="#release-201">Release 2.0.1</a></li>
+<li><a href="#release-101">Release 1.0.1</a></li>
+</ul>
+</div>
+<h2 id="release-180-public">Release <strong>18.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn68719152">https://doi.org/10.7303/syn68719152</a></p>
+<ul>
+<li>20565 samples have been added since the last public release.</li>
+<li>Added a new cancer site: UMIAMI (University of Miami Sylvester Comprehensive Cancer Center) </li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719440">syn68719440</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719290">syn68719290</a> <a href="https://www.synapse.org/Synapse:syn68719291">syn68719291</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719289">syn68719289</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719442">syn68719442</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719441">syn68719441</a></td>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719292">syn68719292</a></td>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719293">syn68719293</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719160">syn68719160</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719439">syn68719439</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719452">syn68719452</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719162">syn68719162</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn68719161">syn68719161</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-170-public">Release <strong>17.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn64501552">https://doi.org/10.7303/syn64501552</a></p>
+<ul>
+<li>1402 samples have been retracted since the last public release.</li>
+<li>cfDNA samples are now available in public releases.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501802">syn64501802</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501681">syn64501681</a> <a href="https://www.synapse.org/Synapse:syn64501682">syn64501682</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501680">syn64501680</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501804">syn64501804</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501803">syn64501803</a></td>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501683">syn64501683</a></td>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501684">syn64501684</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501557">syn64501557</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501801">syn64501801</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501814">syn64501814</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501559">syn64501559</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn64501558">syn64501558</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-161-public">Release <strong>16.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn63645356">https://doi.org/10.7303/syn63645356</a></p>
+<ul>
+<li>12 samples have been retracted.</li>
+<li>6 germline structural variants have been removed from the <code>data_sv.txt</code> file.</li>
+<li>The MSK-ACCESS129 panel is exclusively associated with cfDNA samples. Currently, data on cfDNA samples are not publicly available, but they are expected to be released within the next few releases. Specifically, any sample classified as cfDNA (<code>SAMPLE_CLASS</code>) is excluded from the public release.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645757">syn63645757</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645601">syn63645601</a> <a href="https://www.synapse.org/Synapse:syn63645602">syn63645602</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645600">syn63645600</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645759">syn63645759</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645758">syn63645758</a></td>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645603">syn63645603</a></td>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645604">syn63645604</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645381">syn63645381</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645756">syn63645756</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645769">syn63645769</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645386">syn63645386</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn63645383">syn63645383</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-160-public">Release <strong>16.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn61512346">https://doi.org/10.7303/syn61512346</a></p>
+<ul>
+<li>Retracted 439 samples due to data quality issues and/or patients withdrawing consent</li>
+<li>The MSK-ACCESS129 panel is exclusively associated with cfDNA samples. Currently, data on cfDNA samples are not publicly available, but they are expected to be released within the next few releases. Specifically, any sample classified as cfDNA (<code>SAMPLE_CLASS</code>) is excluded from the public release.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512628">syn61512628</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512500">syn61512500</a> <a href="https://www.synapse.org/Synapse:syn61512501">syn61512501</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512499">syn61512499</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512632">syn61512632</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512631">syn61512631</a></td>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512503">syn61512503</a></td>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512504">syn61512504</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512360">syn61512360</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512627">syn61512627</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512647">syn61512647</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512364">syn61512364</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn61512365">syn61512365</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-151-public">Release <strong>15.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn55234548">https://doi.org/10.7303/syn55234548</a></p>
+<ul>
+<li>Retracted 61 samples due to data quality issues and/or patients withdrawing consent</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234796">syn55234796</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234672">syn55234672</a> <a href="https://www.synapse.org/Synapse:syn55234673">syn55234673</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234671">syn55234671</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234801">syn55234801</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234797">syn55234797</a></td>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234674">syn55234674</a></td>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234675">syn55234675</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234549">syn55234549</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234795">syn55234795</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234828">syn55234828</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234550">syn55234550</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn55234551">syn55234551</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to SAMPLE_ID</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-150-public">Release <strong>15.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn53210170">https://doi.org/10.7303/syn53210170</a>
+* Retracted 854 samples due to data quality issues and/or patients withdrawing consent</p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210442">syn53210442</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210297">syn53210297</a> <a href="https://www.synapse.org/Synapse:syn53210298">syn53210298</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210296">syn53210296</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210444">syn53210444</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210443">syn53210443</a></td>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210299">syn53210299</a></td>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210300">syn53210300</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210172">syn53210172</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210441">syn53210441</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210455">syn53210455</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210173">syn53210173</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn53210174">syn53210174</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-141-public">Release <strong>14.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn52918985">https://doi.org/10.7303/syn52918985</a>
+* Retracted 10 samples due to data quality issues and/or patients withdrawing consent
+* The structural variant file format (see <a href="https://docs.cbioportal.org/file-formats/#structural-variant-data">cBioPortal doc</a>) has been added and will replace the fusion file format in the 14.X series.</p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919305">syn52919305</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919191">syn52919191</a> <a href="https://www.synapse.org/Synapse:syn52919192">syn52919192</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919189">syn52919189</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919307">syn52919307</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919306">syn52919306</a></td>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants. This file is anticipated to replace the data_fusions.txt file.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919193">syn52919193</a></td>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919195">syn52919195</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919046">syn52919046</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919304">syn52919304</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919317">syn52919317</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919047">syn52919047</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn52919048">syn52919048</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to SAMPLE_ID</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-131-public">Release <strong>13.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn51355584">https://doi.org/10.7303/syn51355584</a>
+* Retracted 65 samples due to data quality issues and/or patients withdrawing consent
+* The structural variant file format (see <a href="https://docs.cbioportal.org/file-formats/#structural-variant-data">cBioPortal doc</a>) has been added and will replace the fusion file format in the 14.X series.</p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355986">syn51355986</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355702">syn51355702</a> <a href="https://www.synapse.org/Synapse:syn51355703">syn51355703</a></td>
+<td>data_clinical_patient.txt<code></code>data_clinical_sample.txt`</td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355701">syn51355701</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355989">syn51355989</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355706">syn51355706</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355987">syn51355987</a></td>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants. This file is anticipated to replace the data_fusions.txt file.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355993">syn51355993</a></td>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355705">syn51355705</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355585">syn51355585</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355985">syn51355985</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355999">syn51355999</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355586">syn51355586</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn51355587">syn51355587</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-121-public">Release <strong>12.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn32309524">doi.org/10.7303/syn32309524</a>
+* Retracted 280 samples due to data quality issues and patients withdrawing consent</p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32689317">syn32689317</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32689054">syn32689054</a> <a href="https://www.synapse.org/Synapse:syn32689057">syn32689057</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32689019">syn32689019</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32690864">syn32690864</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32689059">syn32689059</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32689379">syn32689379</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32689060">syn32689060</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32688742">syn32688742</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32689313">syn32689313</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32840856">syn32840856</a></td>
+<td><code>release_notes.pd</code>f</td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32688743">syn32688743</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn32688744">syn32688744</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-111-public">Release <strong>11.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn26706564">doi.org/10.7303/syn26706564</a>
+* Retracted 1 samples due to patients withdrawing consent.
+* Removed 1469 DFCI samples due to duplicate samples
+* Applied corrections to some of MSK clinical data where SEQ_DATE &gt; DOD.
+* Add clinicalReported column to <code>genomic_information.txt</code></p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706787">syn26706787</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706689">syn26706689</a> <a href="https://www.synapse.org/Synapse:syn26706690">syn26706690</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706688">syn26706688</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706790">syn26706790</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706691">syn26706691</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706788">syn26706788</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706692">syn26706692</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706567">syn26706567</a></td>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706786">syn26706786</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26838309">syn26838309</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn26706568">syn26706568</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25895965">syn25895965</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-101-public">Release <strong>10.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn25895958">doi.org/10.7303/syn25895958</a>
+* Retracted 34 samples due to patients withdrawing consent.</p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25896183">syn25896183</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25896086">syn25896086</a> <a href="https://www.synapse.org/Synapse:syn25896087">syn25896087</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25896085">syn25896085</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25896187">syn25896187</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25896088">syn25896088</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25896184">syn25896184</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25896089">syn25896089</a></td>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>data_gene_panel_*</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25896182">syn25896182</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25923168">syn25923168</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25895962">syn25895962</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn25895965">syn25895965</a></td>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-91-public">Release <strong>9.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn24179657">doi.org/10.7303/syn24179657</a>
+* Retracted 59 samples due to patients withdrawing consent.
+* Removed 2172 MSK heme samples with no matched normals.
+* Fixes all variant data from UCSF from due to some genomic discrepancies
+* Used a list of <a href="https://raw.githubusercontent.com/mskcc/vcf2maf/main/data/known_somatic_sites.bed">known somatic sites</a> to whitelist variants (~1800 variants rescued from the germline filter)</p>
+<!-- 
+<table><thead><tr><th>Synapse Id</th><th>Description</th></tr></thead><tbody><tr><td><a href="https://www.synapse.org/Synapse:syn24179658">syn24179658</a></td><td>Genomic profile information.</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179659">syn24179659</a></td><td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179660">syn24179660</a></td><td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179661">syn24179661</a></td><td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179662">syn24179662</a></td><td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179663">syn24179663</a></td><td>The guide gives a comprehensive overview of the data and each center&#x27;s contributions to the project.</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179664">syn24179664</a></td><td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179673">syn24179673</a></td><td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179674">syn24179674</a></td><td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td></tr><tr><td><a href="https://www.synapse.org/Synapse:syn24179675">syn24179675</a></td><td>Detailed release notes for the release.</td></tr></tbody></table>
+  -->
+
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179664">syn24179664</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179660">syn24179660</a> <a href="https://www.synapse.org/Synapse:syn24179661">syn24179661</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179659">syn24179659</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179674">syn24179674</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179662">syn24179662</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179673">syn24179673</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179663">syn24179663</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179675">syn24179675</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn24179658">syn24179658</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-81-public">Release <strong>8.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn22228642">doi.org/10.7303/syn22228642</a>
+* Retracted 406 samples due to patients withdrawing consent.</p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228700">syn22228700</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228694">syn22228694</a> <a href="https://www.synapse.org/Synapse:syn22228695">syn22228695</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228693">syn22228693</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228730">syn22228730</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228696">syn22228696</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228729">syn22228729</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228699">syn22228699</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228731">syn22228731</a></td>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn22228692">syn22228692</a></td>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-70-public">Release <strong>7.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn21551261">doi.org/10.7303/syn21551261</a>
+* Remove samples from PHS-TRISEQ-V1, COLU-CCCP-V1, UCSF-NIMV4 panels.
+* Remove all CHOP samples
+* <code>genie_combined.bed</code> renamed to <code>genomic_information.txt</code></p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn21551449">syn21551449</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn21551446">syn21551446</a> <a href="https://www.synapse.org/Synapse:syn21551447">syn21551447</a></td>
+<td><code>data_clinical_patient.tx</code>t <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn21551444">syn21551444</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn21551451">syn21551451</a></td>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn21551448">syn21551448</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn21551450">syn21551450</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn21555652">syn21555652</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-62-public">Release <strong>6.2-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn20333031">doi.org/10.7303/syn20333031</a></p>
+<ul>
+<li>Removed PHS-TRISEQ-V1, COLU-CCCP-V1, UCSF-NIMV4, JHU-500STP</li>
+<li>Removed VICC, UHN duplicated variants</li>
+<li>Remove UHN-555-* <code>SEQ_ASSAY_ID</code> samples. (6.1-public)</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn20333098">syn20333098</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn20333080">syn20333080</a> <a href="https://www.synapse.org/Synapse:syn20333087">syn20333087</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn20333074">syn20333074</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn20333107">syn20333107</a></td>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn20333093">syn20333093</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn20333113">syn20333113</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn20444797">syn20444797</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-50-public">Release <strong>5.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn17112456">doi.org/10.7303/syn17112456</a></p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn17394041">syn17394041</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn17394024">syn17394024</a> <a href="https://www.synapse.org/Synapse:syn17394030">syn17394030</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn17394020">syn17394020</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn17394044">syn17394044</a></td>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn17394035">syn17394035</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn17394051">syn17394051</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn17394098">syn17394098</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-41-public">Release <strong>4.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn13247707">doi.org/10.7303/syn13247707</a></p>
+<ul>
+<li>Fixed MSK samples with incorrect race mappings in 4.0-public</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn13251247">syn13251247</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn13251225">syn13251225</a> <a href="https://www.synapse.org/Synapse:syn13251229">syn13251229</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn13251215">syn13251215</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn13251251">syn13251251</a></td>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn13251240">syn13251240</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn13251256">syn13251256</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn13373879">syn13373879</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-300">Release <strong>3.0.0</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn11638406">doi.org/10.7303/syn11638406</a></p>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11726480">syn11726480</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11664886">syn11664886</a> <a href="https://www.synapse.org/Synapse:syn11664887">syn11664887</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11664885">syn11664885</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11664905">syn11664905</a></td>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11664888">syn11664888</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11664906">syn11664906</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11678496">syn11678496</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-201">Release <strong>2.0.1</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn11310744">doi.org/10.7303/syn11310744</a></p>
+<ul>
+<li>1522 UHN samples were removed from release version 2.0.0</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11495906">syn11495906</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11495874">syn11495874</a> <a href="https://www.synapse.org/Synapse:syn11495875">syn11495875</a></td>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11495873">syn11495873</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11495908">syn11495908</a></td>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11495876">syn11495876</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11495909">syn11495909</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn11366091">syn11366091</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-101">Release <strong>1.0.1</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn7844527">doi.org/10.7303/syn7844527</a></p>
+<ul>
+<li>162 DFCI samples were removed from release version 1.0.0 due to patients withdrawing consent.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Synapse Id</th>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn7851250">syn7851250</a></td>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn7851246">syn7851246</a></td>
+<td><code>data_clinical.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn7851245">syn7851245</a></td>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn7851252">syn7851252</a></td>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn7851249">syn7851249</a></td>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn7851253">syn7851253</a></td>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><a href="https://www.synapse.org/Synapse:syn7851703">syn7851703</a></td>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p>Learn more about <a href="/DataAccess">data access</a></p>
+<p>Have a question about the Genie dataset? Post your question to the <strong><a href="https://www.synapse.org/Synapse:syn7222066/discussion/default">Genie discussion forum</a></strong>.</p>
+</div>

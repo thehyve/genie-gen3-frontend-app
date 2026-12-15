@@ -1,0 +1,58 @@
+<div class="genie-wiki">
+  <style>
+    .genie-wiki { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.6; color: #1f2937; }
+    .genie-wiki h1 { font-size: 2rem; font-weight: 700; color: #005CAB; margin: 0 0 1rem; }
+    .genie-wiki h2 { font-size: 1.5rem; font-weight: 700; color: #005CAB; margin: 2rem 0 0.75rem; }
+    .genie-wiki h3 { font-size: 1.15rem; font-weight: 700; color: #005CAB; margin: 1.5rem 0 0.5rem; }
+    .genie-wiki p { margin: 0 0 1rem; }
+    .genie-wiki a { color: #005CAB; text-decoration: underline; }
+    .genie-wiki a.button { display: inline-block; background-color: #005CAB; color: #fff; text-decoration: none; padding: 0.5rem 1rem; border-radius: 0.25rem; }
+    .genie-wiki ul { list-style: disc; padding-left: 1.5rem; margin: 0 0 1rem; }
+    .genie-wiki ol { list-style: decimal; padding-left: 1.5rem; margin: 0 0 1rem; }
+    .genie-wiki code { font-family: monospace; background-color: #f3f4f6; padding: 0 0.25rem; }
+    .genie-wiki table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; }
+    .genie-wiki th, .genie-wiki td { border: 1px solid #d1d5db; padding: 0.4rem 0.75rem; text-align: left; vertical-align: top; }
+    .genie-wiki th { background-color: #e6eff7; font-weight: 600; }
+    .genie-wiki tbody tr:nth-child(even) { background-color: #f9fafb; }
+    .genie-wiki .toc { background-color: #e6eff7; padding: 1rem; margin-bottom: 1.5rem; }
+    .genie-wiki .toc .toctitle { font-weight: 700; }
+    .genie-wiki .toc ul { margin: 0; }
+  </style>
+
+  <h1>FAQ</h1>
+<p>If the answer to your question is not found here or in the <a href="/DataGuide">data guide</a>, post your question to the <strong><a href="https://www.synapse.org/Synapse:syn7222066/discussion/default">Genie discussion forum</a></strong>.</p>
+<h3 id="will-additional-data-be-released">Will additional data be released?</h3>
+<p>Yes, new data on the current and additional patients will be periodically added.  Join the mailing list to receive notification on new releases when available.</p>
+<p><a class="button" href="https://www.synapse.org/Team:3365393">Join Mailing List</a></p>
+
+<h3 id="what-is-the-distribution-of-cancer-types-in-the-dataset">What is the distribution of cancer types in the dataset?</h3>
+<p>The distribution is different for each release. To see the distribution for a given release, use the Oncotree codes in the clinical file.</p>
+<h3 id="what-genomic-regions-are-covered-by-a-centers-gene-panel">What genomic regions are covered by a center's gene panel?</h3>
+<p>All panels are described in the <code>genomic_information.txt</code> (used to be <code>genie_combined.bed</code>) file per release.</p>
+<h3 id="what-annotation-method-was-used-for-the-variant-data">What annotation method was used for the variant data?</h3>
+<p>The data was annotated with VEP, using vcf2maf as a wrapper up to 8.1-public release.  The 9.0-public release and onwards utilizes Genome Nexus.</p>
+<h3 id="is-the-fastq-or-bam-data-available">Is the FASTQ or BAM data available?</h3>
+<p>No, only the annotated variant calls are provided.</p>
+<h3 id="what-percentage-of-the-genie-samples-are-also-in-the-tcga">What percentage of the GENIE samples are also in the TCGA?</h3>
+<p>It is possible that a very small percentage of the samples are also in TCGA (~0.1%).</p>
+<h3 id="will-there-be-therapeutic-response-data-included">Will there be therapeutic response data included?</h3>
+<p>Yes; however, these data will only be included on specific subsets of patients and will not be available until the time of relevant study publication.</p>
+<h3 id="how-do-i-get-access-to-the-data">How do I get access to the data?</h3>
+<p>Learn more about <a href="/DataAccess">data access</a></p>
+<h3 id="can-i-download-the-data-directly">Can I download the data directly?</h3>
+<p>After registering for a Synapse account and agreeing to the conditions of use in the <code>Files</code> tab, you may download the data directory from this site. Learn more about <a href="/DataAccess">data access</a></p>
+<h3 id="what-kind-of-data-is-available-for-download">What kind of data is available for download?</h3>
+<p>You can download mutation, fusion, and DNA copy-number calls. </p>
+<h3 id="can-i-use-a-non-gmail-account-to-login-to-the-cbioportal">Can I use a non-gmail account to login to the cbioportal?</h3>
+<p>Yes. We use Google Accounts to manage access to the data. All Gmail accounts are Google accounts, but is possible to create a Google Account without Gmail, even using your institutional email address. To sign up for an account, use the following link: <a href="https://accounts.google.com/SignUpWithoutGmail?hl=en">https://accounts.google.com/SignUpWithoutGmail?hl=en</a></p>
+<h3 id="can-i-learn-more-details-about-the-data-themselves">Can I learn more details about the data themselves?</h3>
+<p>Yes,  view <a href="/DataGuide">Data Overview</a></p>
+<h3 id="can-my-labinstitutioncompany-sponsor-a-clinical-study-using-the-data">Can my lab/institution/company sponsor a clinical study using the data?</h3>
+<p>Yes, please email info@aacrgenie.org</p>
+<h3 id="can-my-institution-apply-to-become-a-participating-center">Can my institution apply to become a participating center?</h3>
+<p>Yes, please email info@aacrgenie.org </p>
+<h3 id="how-do-i-access-the-aacr-project-genie-intranet">How do I access the AACR Project GENIE Intranet?</h3>
+<p>The AACR Project GENIE Intranet is a resource for our consortium members, technical collaborators, and Biopharma Collaborative (BPC) partners to access AACR GENIE news, data release information, important documents and processes, and to keep up with all things GENIE. You must register on Synapse and create a personal account in order to access the restricted information on the AACR Project GENIE Intranet.  When creating your Synapse account you must agree to the Synapse governance policies and procedures.
+&nbsp;</p>
+<p><a class="button" href="https://www.synapse.org/RegisterAccount:0">Register for a Synapse Account</a></p>
+</div>
