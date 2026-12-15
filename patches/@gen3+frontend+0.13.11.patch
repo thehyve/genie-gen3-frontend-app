@@ -1,0 +1,52 @@
+diff --git a/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js b/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
+index 8a8ff5d..5530266 100644
+--- a/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
++++ b/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
+@@ -18051,7 +18051,7 @@ const processData = (sourceFieldData)=>{
+             rootLevelFiles.push(element);
+         }
+     });
+-    if (rootLevelFiles.length) {
++    if (false && rootLevelFiles.length) { // genie: keep the metadata order (newest release first)
+         rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
+                 numeric: true,
+                 sensitivity: 'base'
+diff --git a/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js b/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
+index ba35b89..61188b9 100644
+--- a/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
++++ b/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
+@@ -18003,7 +18003,7 @@ const processData = (sourceFieldData)=>{
+             rootLevelFiles.push(element);
+         }
+     });
+-    if (rootLevelFiles.length) {
++    if (false && rootLevelFiles.length) { // genie: keep the metadata order (newest release first)
+         rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
+                 numeric: true,
+                 sensitivity: 'base'
+diff --git a/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js b/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
+index 19ef7ea..2650048 100644
+--- a/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
++++ b/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
+@@ -11170,7 +11170,7 @@ const processData = (sourceFieldData)=>{
+             rootLevelFiles.push(element);
+         }
+     });
+-    if (rootLevelFiles.length) {
++    if (false && rootLevelFiles.length) { // genie: keep the metadata order (newest release first)
+         rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
+                 numeric: true,
+                 sensitivity: 'base'
+diff --git a/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js b/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
+index 99f2ca3..af5124c 100644
+--- a/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
++++ b/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
+@@ -11130,7 +11130,7 @@ const processData = (sourceFieldData)=>{
+             rootLevelFiles.push(element);
+         }
+     });
+-    if (rootLevelFiles.length) {
++    if (false && rootLevelFiles.length) { // genie: keep the metadata order (newest release first)
+         rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
+                 numeric: true,
+                 sensitivity: 'base'
