@@ -1,3 +1,26 @@
+<div class="genie-wiki-layout">
+  <style>
+    .genie-wiki-layout { display: flex; gap: 2rem; align-items: flex-start; max-width: 1400px; margin: 0 auto; padding: 2rem 1rem; }
+    .genie-wiki-nav { flex: 0 0 220px; position: sticky; top: 1rem; border: 1px solid #d1d5db; background-color: #f9fafb; padding: 0.75rem 0; }
+    .genie-wiki-nav ul { list-style: none; margin: 0; padding: 0; }
+    .genie-wiki-nav li a { display: block; padding: 0.35rem 1rem; color: #005CAB; text-decoration: none; }
+    .genie-wiki-nav li a:hover { background-color: #e6eff7; }
+    .genie-wiki-nav li.sub a { padding-left: 2rem; }
+    .genie-wiki-nav li.current a { background-color: #005CAB; color: #fff; font-weight: 600; }
+    .genie-wiki-main { flex: 1 1 auto; min-width: 0; }
+    .genie-wiki-main > div { padding-top: 0 !important; }
+    @media (max-width: 800px) { .genie-wiki-layout { flex-direction: column; } .genie-wiki-nav { position: static; width: 100%; } }
+  </style>
+  <nav class="genie-wiki-nav" aria-label="GENIE wiki pages">
+    <ul>
+      <li class="top"><a href="/WhatIsGenie">What is GENIE</a></li>
+      <li class="sub current"><a href="/DataGuide">Data Guide</a></li>
+      <li class="sub"><a href="/DataAccess">Data Access</a></li>
+      <li class="sub"><a href="/DataReleases">Data Releases</a></li>
+      <li class="sub"><a href="/FAQ">FAQ</a></li>
+    </ul>
+  </nav>
+  <div class="genie-wiki-main">
 <div class="genie-wiki">
   <style>
     .genie-wiki { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.6; color: #1f2937; }
@@ -22,4 +45,6 @@
   <h1>Data Guide</h1>
 <p>This is the data guide for the current release. Learn more about <a href="/DataReleases">data releases</a></p>
 <p><a class="button" href="https://www.synapse.org/Synapse:syn21683345">Open the data guide (PDF) on Synapse</a></p>
+</div>
+  </div>
 </div>
