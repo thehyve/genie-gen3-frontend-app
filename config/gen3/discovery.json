@@ -166,6 +166,7 @@
                   {
                     "field": "genie_description",
                     "contentType": "paragraphs",
+                    "includeLabel": false,
                     "includeIfNotAvailable": false
                   }
                 ]
@@ -176,6 +177,7 @@
                   {
                     "field": "bpc_description",
                     "contentType": "paragraphs",
+                    "includeLabel": false,
                     "includeIfNotAvailable": false
                   }
                 ]
