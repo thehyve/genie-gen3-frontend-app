@@ -111,6 +111,20 @@
           "contentType": "string",
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
+        },
+        {
+          "name": "Release Count",
+          "field": "release_count",
+          "contentType": "number",
+          "errorIfNotAvailable": false,
+          "valueIfNotAvailable": "n/a"
+        },
+        {
+          "name": "Files Count",
+          "field": "files_count",
+          "contentType": "number",
+          "errorIfNotAvailable": false,
+          "valueIfNotAvailable": "n/a"
         }
       ],
       "studyPreviewField": {
@@ -147,17 +161,19 @@
             "tabName": "Summary",
             "groups": [
               {
+                "header": "GENIE Project",
                 "fields": [
                   {
-                    "name": "GENIE Project",
-                    "header": "GENIE Project",
                     "field": "genie_description",
                     "contentType": "paragraphs",
                     "includeIfNotAvailable": false
-                  },
+                  }
+                ]
+              },
+              {
+                "header": "BioPharma Collaborative",
+                "fields": [
                   {
-                    "name": "PBC Project",
-                    "header": "BioPharma Collaborative",
                     "field": "bpc_description",
                     "contentType": "paragraphs",
                     "includeIfNotAvailable": false
