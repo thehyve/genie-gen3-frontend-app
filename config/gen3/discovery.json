@@ -111,13 +111,6 @@
           "contentType": "string",
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
-        },
-        {
-          "name": "Release Count",
-          "field": "release_count",
-          "contentType": "number",
-          "errorIfNotAvailable": false,
-          "valueIfNotAvailable": "n/a"
         }
       ],
       "studyPreviewField": {
