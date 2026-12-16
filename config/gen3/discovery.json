@@ -299,35 +299,19 @@
             ]
           },
           {
-            "tabName": "Data",
+            "tabName": "Clinical data",
             "groups": [
               {
                 "fields": [
                   {
-                    "name": "Release files",
-                    "field": "release_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Clinical",
-            "groups": [
-              {
-                "fields": [
-                  {
-                    "name": "A",
+                    "header": "Release 21.0 (latest)",
                     "field": "release_files_test",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
                   },
                   {
-                    "name": "B",
+                    "header": "Release 20.0",
                     "field": "release_files_test_2",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
