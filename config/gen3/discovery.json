@@ -313,6 +313,22 @@
                 ]
               }
             ]
+          },
+          {
+            "tabName": "Test",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "name": "Release files",
+                    "field": "release_files_test",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
