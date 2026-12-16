@@ -315,13 +315,20 @@
             ]
           },
           {
-            "tabName": "Test",
+            "tabName": "Clinical",
             "groups": [
               {
                 "fields": [
                   {
-                    "name": "Release files",
+                    "name": "A",
                     "field": "release_files_test",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "B",
+                    "field": "release_files_test_2",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
