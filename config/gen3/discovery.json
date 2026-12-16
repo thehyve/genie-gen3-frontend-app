@@ -320,6 +320,44 @@
                 ]
               }
             ]
+          },
+          {
+            "tabName": "Genomic data",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "field": "release_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Documentation",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "header": "Data guide",
+                    "field": "noop",
+                    "contentType": "block",
+                    "includeIfNotAvailable": true,
+                    "valueIfNotAvailable": "Guide covering how each public release is constructed, data elements and variable descriptions, known limitations, and recommended use."
+                  },
+                  {
+                    "header": "README - how to use this dataset",
+                    "field": "noop",
+                    "contentType": "block",
+                    "includeIfNotAvailable": true,
+                    "valueIfNotAvailable": "Instructions for accessing and working with each release, including file naming conventions, folder structure and file contents."
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
