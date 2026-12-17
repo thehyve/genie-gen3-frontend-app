@@ -16,4 +16,17 @@
   }
 }
 
+/* Tabs of the discovery detail view (study drawer): light grey, darker grey on hover,
+   the selected tab white with the primary underline. Mantine's static class names;
+   the drawer has no classNames hook in the config. */
+.mantine-Drawer-body .mantine-Tabs-tab {
+  background-color: #F2F2F2;
+}
+.mantine-Drawer-body .mantine-Tabs-tab:hover {
+  background-color: #D9D9D9;
+}
+.mantine-Drawer-body .mantine-Tabs-tab[data-active] {
+  background-color: #FFFFFF;
+}
+
 @tailwind variants;
