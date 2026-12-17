@@ -29,11 +29,16 @@
   background-color: #FFFFFF;
 }
 
-/* Group headers of the discovery detail view: rounded corners and more room before the
-   text, as on healdata.org. No classNames hook; matched on the header's own classes. */
+/* Group headers of the discovery detail view, as on healdata.org: grey with black text,
+   rounded corners, more room before the text. No classNames hook; matched on the header's
+   own classes. The text colour is a Mantine inline style (c="primary"), hence !important. */
 .mantine-Drawer-body .bg-accent-lightest.p-1.mb-2 {
+  background-color: #DFE3E2;
   border-radius: 4px;
   padding: 0.375rem 0.75rem;
+}
+.mantine-Drawer-body .bg-accent-lightest.p-1.mb-2 .mantine-Text-root {
+  color: #000000 !important;
 }
 
 @tailwind variants;
