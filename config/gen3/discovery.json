@@ -90,7 +90,7 @@
       },
       "aggregations": [
         {
-          "name": "Projects",
+          "name": "Data sets",
           "field": "short_name",
           "type": "count"
         }
