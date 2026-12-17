@@ -135,6 +135,31 @@
             "name": "Access",
             "color": "#982568",
             "display": true
+          },
+          {
+            "name": "disease",
+            "color": "#712B13",
+            "display": true
+          },
+          {
+            "name": "data_type",
+            "color": "#3C3489",
+            "display": true
+          },
+          {
+            "name": "study_design",
+            "color": "#0C447C",
+            "display": true
+          },
+          {
+            "name": "access_type",
+            "color": "#27500A",
+            "display": true
+          },
+          {
+            "name": "privacy",
+            "color": "#085041",
+            "display": true
           }
         ],
         "showUnknownTags": true
@@ -146,6 +171,76 @@
           {
             "tabName": "Summary",
             "groups": [
+              {
+                "header": "Study description",
+                "fields": [
+                  {
+                    "field": "study_description",
+                    "contentType": "paragraphs",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Research initiative and award administration",
+                "fields": [
+                  {
+                    "field": "research_initiative.project_id",
+                    "contentType": "string",
+                    "label": "Project ID",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.release",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.consortium",
+                    "contentType": "string",
+                    "label": "Consortium / program",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.coordinating_institution",
+                    "contentType": "string",
+                    "label": "Coordinating institution",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.administering_body",
+                    "contentType": "string",
+                    "label": "Administering body",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.first_released",
+                    "contentType": "string",
+                    "label": "Year data first released",
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Study characteristics",
+                "fields": [
+                  {
+                    "field": "tags",
+                    "contentType": "tags",
+                    "includeLabel": false,
+                    "categories": [
+                      "disease",
+                      "data_type",
+                      "study_design",
+                      "access_type",
+                      "privacy"
+                    ],
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
               {
                 "header": "GENIE Project",
                 "fields": [
@@ -163,6 +258,173 @@
                   {
                     "field": "bpc_description",
                     "contentType": "paragraphs",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Release downloads",
+                "fields": [
+                  {
+                    "field": "release_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Clinical data",
+            "groups": [
+              {
+                "header": "Clinical data files",
+                "fields": [
+                  {
+                    "field": "release_label",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "clinical_archive",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "clinical_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Genomic data",
+            "groups": [
+              {
+                "header": "Genomic data files",
+                "fields": [
+                  {
+                    "field": "release_label",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "genomic_archive",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "genomic_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Documentation",
+            "groups": [
+              {
+                "header": "Data guide",
+                "fields": [
+                  {
+                    "field": "data_guide.description",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "data_guide.link",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "README — how to use this dataset",
+                "fields": [
+                  {
+                    "field": "readme.description",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "readme.link",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Cite",
+            "groups": [
+              {
+                "header": "Recommended citation",
+                "fields": [
+                  {
+                    "field": "citation",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Associated publications",
+                "fields": [
+                  {
+                    "field": "publications",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Data use acknowledgment",
+                "fields": [
+                  {
+                    "field": "data_use_acknowledgment",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "License",
+                "fields": [
+                  {
+                    "field": "license",
+                    "contentType": "block",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
                   }
@@ -293,67 +555,6 @@
                     "field": "contributing_centers.YALE",
                     "contentType": "string",
                     "includeIfNotAvailable": false
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Clinical data",
-            "groups": [
-              {
-                "fields": [
-                  {
-                    "header": "Release 21.0 (latest)",
-                    "field": "release_files_test",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "header": "Release 20.0",
-                    "field": "release_files_test_2",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Genomic data",
-            "groups": [
-              {
-                "fields": [
-                  {
-                    "field": "release_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Documentation",
-            "groups": [
-              {
-                "fields": [
-                  {
-                    "header": "Data guide",
-                    "field": "noop",
-                    "contentType": "block",
-                    "includeIfNotAvailable": true,
-                    "valueIfNotAvailable": "Guide covering how each public release is constructed, data elements and variable descriptions, known limitations, and recommended use."
-                  },
-                  {
-                    "header": "README - how to use this dataset",
-                    "field": "noop",
-                    "contentType": "block",
-                    "includeIfNotAvailable": true,
-                    "valueIfNotAvailable": "Instructions for accessing and working with each release, including file naming conventions, folder structure and file contents."
                   }
                 ]
               }
