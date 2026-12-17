@@ -1,89 +1,5 @@
-diff --git a/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js b/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
-index ba35b89..927cb3e 100644
---- a/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
-+++ b/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
-@@ -1185,13 +1185,49 @@ const CATCH_UP_THROTTLE_MILLISECONDS = 10000;
-         }
-     ]
- ];
-+// Patched (gen3-frontend-framework#969): follow Fence's IdP logout redirect.
-+const postLogoutPath = (basePath)=>{
-+    const fallback = `${basePath}/`;
-+    if (typeof window === 'undefined') return fallback;
-+    try {
-+        if (/^https?:\/\//i.test(GEN3_REDIRECT_URL)) {
-+            const url = new URL(GEN3_REDIRECT_URL);
-+            return url.origin === window.location.origin ? `${url.pathname}${url.search}${url.hash}` : fallback;
-+        }
-+        if (GEN3_REDIRECT_URL.startsWith('/') && !GEN3_REDIRECT_URL.startsWith('//')) return `${basePath}${GEN3_REDIRECT_URL}`;
-+    } catch  {
-+    // fall through
-+    }
-+    return fallback;
-+};
- const logoutSession = async (basePath)=>{
-     const response = await fetch(`${basePath}/api/auth/sessionLogout`, {
--        method: 'POST'
-+        method: 'POST',
-+        headers: {
-+            'Content-Type': 'application/json'
-+        },
-+        body: JSON.stringify({
-+            next: postLogoutPath(basePath)
-+        })
-     });
-     if (!response.ok) {
-         throw new Error(`logout request failed (${response.status})`);
-     }
-+    let redirect;
-+    try {
-+        redirect = (await response.json())?.redirect;
-+    } catch  {
-+        return undefined;
-+    }
-+    if (typeof redirect !== 'string') return undefined;
-+    try {
-+        const url = new URL(redirect);
-+        if (url.protocol !== 'https:' && url.protocol !== 'http:') return undefined;
-+        // A redirect back into this app needs no full page load
-+        return url.origin === window.location.origin ? undefined : url.href;
-+    } catch  {
-+        return undefined;
-+    }
- };
- const SessionContext = /*#__PURE__*/ React__default.createContext(undefined);
- /**
-@@ -1829,11 +1865,18 @@ const MAX_TIMEOUT_MILLISECONDS = 2 ** 31 - 1;
-         if (endingSessionRef.current) return;
-         endingSessionRef.current = true;
-         let logoutError;
-+        let idpLogoutUrl;
-         try {
--            await logoutSession(routerRef.current.basePath);
-+            idpLogoutUrl = await logoutSession(routerRef.current.basePath);
-         } catch (error) {
-             logoutError = error;
-         }
-+        if (idpLogoutUrl) {
-+            // Fence ended its session and asks the browser to end the identity
-+            // provider's session as well; the IdP then returns the user to the app.
-+            window.location.assign(idpLogoutUrl);
-+            return;
-+        }
-         try {
-             // Settle the store before navigating: until this lands, `userStatus` still
-             // reads authenticated and the rest of the app acts as if nothing happened.
-@@ -18003,7 +18046,7 @@ const processData = (sourceFieldData)=>{
-             rootLevelFiles.push(element);
-         }
-     });
--    if (rootLevelFiles.length) {
-+    if (false && rootLevelFiles.length) { // genie: keep the metadata order (newest release first)
-         rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
-                 numeric: true,
-                 sensitivity: 'base'
 diff --git a/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js b/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
-index 8a8ff5d..f78ccfd 100644
+index 8a8ff5d..589a97b 100644
 --- a/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
 +++ b/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
 @@ -1233,13 +1233,49 @@ const CATCH_UP_THROTTLE_MILLISECONDS = 10000;
@@ -166,63 +82,170 @@ index 8a8ff5d..f78ccfd 100644
          rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
                  numeric: true,
                  sensitivity: 'base'
-diff --git a/node_modules/@gen3/frontend/dist/server/esm/server.js b/node_modules/@gen3/frontend/dist/server/esm/server.js
-index 6d932be..6b3b913 100644
---- a/node_modules/@gen3/frontend/dist/server/esm/server.js
-+++ b/node_modules/@gen3/frontend/dist/server/esm/server.js
-@@ -504,12 +504,19 @@ async function sessionLogout(req, res) {
-         return;
-     }
-     const FENCE_API = process.env.NODE_ENV === 'development' ? GEN3_FENCE_API : GEN3_FENCE_SERVICE;
-+    // Patched (gen3-frontend-framework#969): pass a same-site next path to Fence
-+    // and return its redirect (the IdP logout), for the browser to follow.
-+    const next = sessionLogoutNextPath(req.body);
-+    let redirect;
-     try {
-         const fenceCookies = [
-             req.cookies.fence && `fence=${encodeURIComponent(req.cookies.fence)}`,
-             req.cookies.access_token && `access_token=${encodeURIComponent(req.cookies.access_token)}`
-         ].filter((cookie)=>Boolean(cookie));
--        const fenceResponse = await fetch(`${FENCE_API}/logout`, {
-+        const logoutUrl = next ? `${FENCE_API}/logout?${new URLSearchParams({
-+            next
-+        }).toString()}` : `${FENCE_API}/logout`;
-+        const fenceResponse = await fetch(logoutUrl, {
-             method: 'GET',
-             headers: {
-                 'Content-Type': 'text/html',
-@@ -523,6 +530,10 @@ async function sessionLogout(req, res) {
-         if (!fenceResponse.ok && fenceResponse.status !== 302) {
-             console.warn(`Fence logout failed (${fenceResponse.status})`);
-         }
-+        const location = fenceResponse.status === 302 ? fenceResponse.headers?.get('location') : null;
-+        if (location && /^https?:\/\//i.test(location)) {
-+            redirect = location;
-+        }
-     } catch (error) {
-         // GEN3_FENCE_SERVICE is an internal, cluster-only URL. Some deployments
-         // (e.g. local dev, or a frontend that isn't network-adjacent to Fence)
-@@ -557,10 +568,19 @@ async function sessionLogout(req, res) {
-             expires: new Date(0)
-         })
-     ]);
--    res.status(200).json({
-+    res.status(200).json(redirect ? {
-+        success: 'success',
-+        redirect
-+    } : {
-         success: 'success'
+@@ -31807,7 +31850,7 @@ const useStudyIdFromWindow = ()=>{
+         pageIndex: 0,
+         pageSize: 10
      });
- }
-+function sessionLogoutNextPath(body) {
-+    const next = body && typeof body === 'object' ? body.next : undefined;
-+    if (typeof next !== 'string') return undefined;
-+    if (!next.startsWith('/') || next.startsWith('//') || next.includes('\\')) return undefined;
-+    return next;
-+}
- 
+-    const [selectedTags, setSelectedTags] = React.useState({});
++    const [selectedTags, setSelectedTags] = React.useState(()=>Object.fromEntries((configuration.features.search?.tagSearchDropdown?.defaultSelectedTags ?? []).map((tag)=>[tag, true])));
+     const enabledAccessLevels = React.useMemo(()=>new Set(processSupportedAccessLevels(configuration)), [
+         configuration
+     ]);
+@@ -31866,7 +31909,7 @@ const useStudyIdFromWindow = ()=>{
+         selections
+     ]);
+     const [showAdvancedSearch, { toggle: toggleAdvancedSearch }] = hooks.useDisclosure(false);
+-    const [isDropdownTagViewerOpen, setIsDropdownTagViewerOpen] = React.useState(false);
++    const [isDropdownTagViewerOpen, setIsDropdownTagViewerOpen] = React.useState(configuration.features.search?.tagSearchDropdown?.defaultOpen ?? false);
+     const enableSearchBar = configuration.features.search?.searchBar?.enabled;
+     const enableSearchableTags = configuration.features.search?.tagSearchDropdown?.enabled;
+     const enableSearchInputSelectableFields = configuration.features.search?.searchBar?.searchableTextFields || configuration.features.search?.searchBar?.searchableAndSelectableTextFields;
+diff --git a/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js b/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
+index ba35b89..723fd12 100644
+--- a/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
++++ b/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
+@@ -1185,13 +1185,49 @@ const CATCH_UP_THROTTLE_MILLISECONDS = 10000;
+         }
+     ]
+ ];
++// Patched (gen3-frontend-framework#969): follow Fence's IdP logout redirect.
++const postLogoutPath = (basePath)=>{
++    const fallback = `${basePath}/`;
++    if (typeof window === 'undefined') return fallback;
++    try {
++        if (/^https?:\/\//i.test(GEN3_REDIRECT_URL)) {
++            const url = new URL(GEN3_REDIRECT_URL);
++            return url.origin === window.location.origin ? `${url.pathname}${url.search}${url.hash}` : fallback;
++        }
++        if (GEN3_REDIRECT_URL.startsWith('/') && !GEN3_REDIRECT_URL.startsWith('//')) return `${basePath}${GEN3_REDIRECT_URL}`;
++    } catch  {
++    // fall through
++    }
++    return fallback;
++};
+ const logoutSession = async (basePath)=>{
+     const response = await fetch(`${basePath}/api/auth/sessionLogout`, {
+-        method: 'POST'
++        method: 'POST',
++        headers: {
++            'Content-Type': 'application/json'
++        },
++        body: JSON.stringify({
++            next: postLogoutPath(basePath)
++        })
+     });
+     if (!response.ok) {
+         throw new Error(`logout request failed (${response.status})`);
+     }
++    let redirect;
++    try {
++        redirect = (await response.json())?.redirect;
++    } catch  {
++        return undefined;
++    }
++    if (typeof redirect !== 'string') return undefined;
++    try {
++        const url = new URL(redirect);
++        if (url.protocol !== 'https:' && url.protocol !== 'http:') return undefined;
++        // A redirect back into this app needs no full page load
++        return url.origin === window.location.origin ? undefined : url.href;
++    } catch  {
++        return undefined;
++    }
+ };
+ const SessionContext = /*#__PURE__*/ React__default.createContext(undefined);
  /**
-  * Credentials login set up an access_token cookie. This is used to authenticate the user
+@@ -1829,11 +1865,18 @@ const MAX_TIMEOUT_MILLISECONDS = 2 ** 31 - 1;
+         if (endingSessionRef.current) return;
+         endingSessionRef.current = true;
+         let logoutError;
++        let idpLogoutUrl;
+         try {
+-            await logoutSession(routerRef.current.basePath);
++            idpLogoutUrl = await logoutSession(routerRef.current.basePath);
+         } catch (error) {
+             logoutError = error;
+         }
++        if (idpLogoutUrl) {
++            // Fence ended its session and asks the browser to end the identity
++            // provider's session as well; the IdP then returns the user to the app.
++            window.location.assign(idpLogoutUrl);
++            return;
++        }
+         try {
+             // Settle the store before navigating: until this lands, `userStatus` still
+             // reads authenticated and the rest of the app acts as if nothing happened.
+@@ -18003,7 +18046,7 @@ const processData = (sourceFieldData)=>{
+             rootLevelFiles.push(element);
+         }
+     });
+-    if (rootLevelFiles.length) {
++    if (false && rootLevelFiles.length) { // genie: keep the metadata order (newest release first)
+         rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
+                 numeric: true,
+                 sensitivity: 'base'
+@@ -31759,7 +31802,7 @@ const useStudyIdFromWindow = ()=>{
+         pageIndex: 0,
+         pageSize: 10
+     });
+-    const [selectedTags, setSelectedTags] = useState({});
++    const [selectedTags, setSelectedTags] = useState(()=>Object.fromEntries((configuration.features.search?.tagSearchDropdown?.defaultSelectedTags ?? []).map((tag)=>[tag, true])));
+     const enabledAccessLevels = useMemo(()=>new Set(processSupportedAccessLevels(configuration)), [
+         configuration
+     ]);
+@@ -31818,7 +31861,7 @@ const useStudyIdFromWindow = ()=>{
+         selections
+     ]);
+     const [showAdvancedSearch, { toggle: toggleAdvancedSearch }] = useDisclosure(false);
+-    const [isDropdownTagViewerOpen, setIsDropdownTagViewerOpen] = useState(false);
++    const [isDropdownTagViewerOpen, setIsDropdownTagViewerOpen] = useState(configuration.features.search?.tagSearchDropdown?.defaultOpen ?? false);
+     const enableSearchBar = configuration.features.search?.searchBar?.enabled;
+     const enableSearchableTags = configuration.features.search?.tagSearchDropdown?.enabled;
+     const enableSearchInputSelectableFields = configuration.features.search?.searchBar?.searchableTextFields || configuration.features.search?.searchBar?.searchableAndSelectableTextFields;
+diff --git a/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js b/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
+index 2650048..472c08f 100644
+--- a/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
++++ b/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
+@@ -16223,7 +16223,7 @@ const useStudyIdFromWindow = ()=>{
+         pageIndex: 0,
+         pageSize: 10
+     });
+-    const [selectedTags, setSelectedTags] = React.useState({});
++    const [selectedTags, setSelectedTags] = React.useState(()=>Object.fromEntries((configuration.features.search?.tagSearchDropdown?.defaultSelectedTags ?? []).map((tag)=>[tag, true])));
+     const enabledAccessLevels = React.useMemo(()=>new Set(processSupportedAccessLevels(configuration)), [
+         configuration
+     ]);
+@@ -16282,7 +16282,7 @@ const useStudyIdFromWindow = ()=>{
+         selections
+     ]);
+     const [showAdvancedSearch, { toggle: toggleAdvancedSearch }] = hooks.useDisclosure(false);
+-    const [isDropdownTagViewerOpen, setIsDropdownTagViewerOpen] = React.useState(false);
++    const [isDropdownTagViewerOpen, setIsDropdownTagViewerOpen] = React.useState(configuration.features.search?.tagSearchDropdown?.defaultOpen ?? false);
+     const enableSearchBar = configuration.features.search?.searchBar?.enabled;
+     const enableSearchableTags = configuration.features.search?.tagSearchDropdown?.enabled;
+     const enableSearchInputSelectableFields = configuration.features.search?.searchBar?.searchableTextFields || configuration.features.search?.searchBar?.searchableAndSelectableTextFields;
+diff --git a/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js b/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
+index af5124c..444b3d5 100644
+--- a/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
++++ b/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
+@@ -16183,7 +16183,7 @@ const useStudyIdFromWindow = ()=>{
+         pageIndex: 0,
+         pageSize: 10
+     });
+-    const [selectedTags, setSelectedTags] = useState({});
++    const [selectedTags, setSelectedTags] = useState(()=>Object.fromEntries((configuration.features.search?.tagSearchDropdown?.defaultSelectedTags ?? []).map((tag)=>[tag, true])));
+     const enabledAccessLevels = useMemo(()=>new Set(processSupportedAccessLevels(configuration)), [
+         configuration
+     ]);
+@@ -16242,7 +16242,7 @@ const useStudyIdFromWindow = ()=>{
+         selections
+     ]);
+     const [showAdvancedSearch, { toggle: toggleAdvancedSearch }] = useDisclosure(false);
+-    const [isDropdownTagViewerOpen, setIsDropdownTagViewerOpen] = useState(false);
++    const [isDropdownTagViewerOpen, setIsDropdownTagViewerOpen] = useState(configuration.features.search?.tagSearchDropdown?.defaultOpen ?? false);
+     const enableSearchBar = configuration.features.search?.searchBar?.enabled;
+     const enableSearchableTags = configuration.features.search?.tagSearchDropdown?.enabled;
+     const enableSearchInputSelectableFields = configuration.features.search?.searchBar?.searchableTextFields || configuration.features.search?.searchBar?.searchableAndSelectableTextFields;
 diff --git a/node_modules/@gen3/frontend/dist/server/cjs/server.js b/node_modules/@gen3/frontend/dist/server/cjs/server.js
 index 19bb080..2fd5b89 100644
 --- a/node_modules/@gen3/frontend/dist/server/cjs/server.js
@@ -260,6 +283,63 @@ index 19bb080..2fd5b89 100644
          // GEN3_FENCE_SERVICE is an internal, cluster-only URL. Some deployments
          // (e.g. local dev, or a frontend that isn't network-adjacent to Fence)
 @@ -565,10 +576,19 @@ async function sessionLogout(req, res) {
+             expires: new Date(0)
+         })
+     ]);
+-    res.status(200).json({
++    res.status(200).json(redirect ? {
++        success: 'success',
++        redirect
++    } : {
+         success: 'success'
+     });
+ }
++function sessionLogoutNextPath(body) {
++    const next = body && typeof body === 'object' ? body.next : undefined;
++    if (typeof next !== 'string') return undefined;
++    if (!next.startsWith('/') || next.startsWith('//') || next.includes('\\')) return undefined;
++    return next;
++}
+ 
+ /**
+  * Credentials login set up an access_token cookie. This is used to authenticate the user
+diff --git a/node_modules/@gen3/frontend/dist/server/esm/server.js b/node_modules/@gen3/frontend/dist/server/esm/server.js
+index 6d932be..6b3b913 100644
+--- a/node_modules/@gen3/frontend/dist/server/esm/server.js
++++ b/node_modules/@gen3/frontend/dist/server/esm/server.js
+@@ -504,12 +504,19 @@ async function sessionLogout(req, res) {
+         return;
+     }
+     const FENCE_API = process.env.NODE_ENV === 'development' ? GEN3_FENCE_API : GEN3_FENCE_SERVICE;
++    // Patched (gen3-frontend-framework#969): pass a same-site next path to Fence
++    // and return its redirect (the IdP logout), for the browser to follow.
++    const next = sessionLogoutNextPath(req.body);
++    let redirect;
+     try {
+         const fenceCookies = [
+             req.cookies.fence && `fence=${encodeURIComponent(req.cookies.fence)}`,
+             req.cookies.access_token && `access_token=${encodeURIComponent(req.cookies.access_token)}`
+         ].filter((cookie)=>Boolean(cookie));
+-        const fenceResponse = await fetch(`${FENCE_API}/logout`, {
++        const logoutUrl = next ? `${FENCE_API}/logout?${new URLSearchParams({
++            next
++        }).toString()}` : `${FENCE_API}/logout`;
++        const fenceResponse = await fetch(logoutUrl, {
+             method: 'GET',
+             headers: {
+                 'Content-Type': 'text/html',
+@@ -523,6 +530,10 @@ async function sessionLogout(req, res) {
+         if (!fenceResponse.ok && fenceResponse.status !== 302) {
+             console.warn(`Fence logout failed (${fenceResponse.status})`);
+         }
++        const location = fenceResponse.status === 302 ? fenceResponse.headers?.get('location') : null;
++        if (location && /^https?:\/\//i.test(location)) {
++            redirect = location;
++        }
+     } catch (error) {
+         // GEN3_FENCE_SERVICE is an internal, cluster-only URL. Some deployments
+         // (e.g. local dev, or a frontend that isn't network-adjacent to Fence)
+@@ -557,10 +568,19 @@ async function sessionLogout(req, res) {
              expires: new Date(0)
          })
      ]);
