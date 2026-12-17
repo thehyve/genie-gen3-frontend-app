@@ -1,15 +1,15 @@
 {
   "primary": {
-    "max": "#e6eff7",
-    "lightest": "#accae4",
-    "lighter": "#73a5d1",
-    "light": "#3981be",
-    "DEFAULT": "#005CAB",
-    "vivid": "#005cab",
-    "dark": "#004785",
-    "darker": "#00335e",
-    "darkest": "#001e38",
-    "min": "#000911"
+    "max": "#EAF3EB",
+    "lightest": "#C1DCC5",
+    "lighter": "#82B98B",
+    "light": "#D5E8D8",
+    "DEFAULT": "#1E4D2B",
+    "vivid": "#1E4D2B",
+    "dark": "#2F8540",
+    "darker": "#276E35",
+    "darkest": "#173D22",
+    "min": "#0B1F11"
   },
   "primary-contrast": {
     "max": "#111111",
@@ -144,22 +144,22 @@
     "min": "#fefefe"
   },
   "chart": {
-    "max": "#e6eff7",
-    "lightest": "#accae4",
-    "lighter": "#73a5d1",
-    "light": "#3981be",
-    "DEFAULT": "#005CAB",
-    "vivid": "#005cab",
-    "dark": "#004785",
-    "darker": "#00335e",
-    "darkest": "#001e38",
-    "min": "#000911"
+    "max": "#eaf3eb",
+    "lightest": "#c1dcc5",
+    "lighter": "#82b98b",
+    "light": "#2F8540",
+    "DEFAULT": "#2F8540",
+    "vivid": "#276E35",
+    "dark": "#276E35",
+    "darker": "#1c4f26",
+    "darkest": "#113017",
+    "min": "#061108"
   },
   "chart-contrast": {
     "max": "#111111",
     "lightest": "#111111",
     "lighter": "#111111",
-    "light": "#111111",
+    "light": "#fefefe",
     "DEFAULT": "#fefefe",
     "vivid": "#fefefe",
     "dark": "#fefefe",
@@ -168,13 +168,13 @@
     "min": "#fefefe"
   },
   "utility": {
-    "link": "#005CAB",
+    "link": "#2F8540",
     "success": "#2E7D32",
     "warning": "#FFC425",
     "error": "#C8102E",
     "emergency": "#9B0C24",
     "info": "#005CAB",
-    "category1": "#005CAB",
+    "category1": "#2F8540",
     "category2": "#50B848",
     "category3": "#00A4E4",
     "category4": "#FFC425"

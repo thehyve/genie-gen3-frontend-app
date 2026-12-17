@@ -1,8 +1,20 @@
 {
   "topContent": [
     {
-      "text": "Login to the AACR Project Genie data portal",
-      "className": "text-center text-xl font-medium"
+      "text": "AACR Project GENIE",
+      "className": "block text-center text-3xl font-bold text-primary leading-tight"
+    },
+    {
+      "text": "Explore and download data",
+      "className": "block text-center text-base uppercase tracking-wide text-base-contrast mt-2"
+    },
+    {
+      "text": "",
+      "className": "block mx-auto w-8 h-1 bg-accent my-4"
+    },
+    {
+      "text": "Sign in with your consortium or public account.",
+      "className": "block text-center text-base text-base-contrast"
     }
   ],
   "bottomContent": [
@@ -12,6 +24,6 @@
       "className": "text-center text-sm"
     }
   ],
-  "image": "images/gene_side_texture.svg",
+  "image": "",
   "showCredentialsLogin": true
 }
