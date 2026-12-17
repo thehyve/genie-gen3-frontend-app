@@ -1,5 +1,5 @@
 diff --git a/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js b/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
-index 8a8ff5d..589a97b 100644
+index 8a8ff5d..4a3c23e 100644
 --- a/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
 +++ b/node_modules/@gen3/frontend/dist/index/cjs/index-L1s7lYQZ.js
 @@ -1233,13 +1233,49 @@ const CATCH_UP_THROTTLE_MILLISECONDS = 10000;
@@ -82,7 +82,17 @@ index 8a8ff5d..589a97b 100644
          rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
                  numeric: true,
                  sensitivity: 'base'
-@@ -31807,7 +31850,7 @@ const useStudyIdFromWindow = ()=>{
+@@ -31725,7 +31768,8 @@ const MultiSelectContainer = ({ category })=>{
+         setContainerSelections(selectedItemsThatExistInContainer);
+         prevSelectionsRef.current = selectedItemsThatExistInContainer;
+     }, [
+-        selectedTags
++        selectedTags,
++        category.tags.join('\u0000')
+     ]);
+     const handleChange = (value)=>{
+         const previousValues = prevSelectionsRef.current;
+@@ -31807,7 +31851,7 @@ const useStudyIdFromWindow = ()=>{
          pageIndex: 0,
          pageSize: 10
      });
@@ -91,7 +101,7 @@ index 8a8ff5d..589a97b 100644
      const enabledAccessLevels = React.useMemo(()=>new Set(processSupportedAccessLevels(configuration)), [
          configuration
      ]);
-@@ -31866,7 +31909,7 @@ const useStudyIdFromWindow = ()=>{
+@@ -31866,7 +31910,7 @@ const useStudyIdFromWindow = ()=>{
          selections
      ]);
      const [showAdvancedSearch, { toggle: toggleAdvancedSearch }] = hooks.useDisclosure(false);
@@ -101,7 +111,7 @@ index 8a8ff5d..589a97b 100644
      const enableSearchableTags = configuration.features.search?.tagSearchDropdown?.enabled;
      const enableSearchInputSelectableFields = configuration.features.search?.searchBar?.searchableTextFields || configuration.features.search?.searchBar?.searchableAndSelectableTextFields;
 diff --git a/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js b/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
-index ba35b89..723fd12 100644
+index ba35b89..94d3000 100644
 --- a/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
 +++ b/node_modules/@gen3/frontend/dist/index/esm/index-De4y-qSL.js
 @@ -1185,13 +1185,49 @@ const CATCH_UP_THROTTLE_MILLISECONDS = 10000;
@@ -184,7 +194,17 @@ index ba35b89..723fd12 100644
          rootLevelFiles = rootLevelFiles.sort((a, b)=>a.title.localeCompare(b.title, undefined, {
                  numeric: true,
                  sensitivity: 'base'
-@@ -31759,7 +31802,7 @@ const useStudyIdFromWindow = ()=>{
+@@ -31677,7 +31720,8 @@ const MultiSelectContainer = ({ category })=>{
+         setContainerSelections(selectedItemsThatExistInContainer);
+         prevSelectionsRef.current = selectedItemsThatExistInContainer;
+     }, [
+-        selectedTags
++        selectedTags,
++        category.tags.join('\u0000')
+     ]);
+     const handleChange = (value)=>{
+         const previousValues = prevSelectionsRef.current;
+@@ -31759,7 +31803,7 @@ const useStudyIdFromWindow = ()=>{
          pageIndex: 0,
          pageSize: 10
      });
@@ -193,7 +213,7 @@ index ba35b89..723fd12 100644
      const enabledAccessLevels = useMemo(()=>new Set(processSupportedAccessLevels(configuration)), [
          configuration
      ]);
-@@ -31818,7 +31861,7 @@ const useStudyIdFromWindow = ()=>{
+@@ -31818,7 +31862,7 @@ const useStudyIdFromWindow = ()=>{
          selections
      ]);
      const [showAdvancedSearch, { toggle: toggleAdvancedSearch }] = useDisclosure(false);
@@ -203,10 +223,20 @@ index ba35b89..723fd12 100644
      const enableSearchableTags = configuration.features.search?.tagSearchDropdown?.enabled;
      const enableSearchInputSelectableFields = configuration.features.search?.searchBar?.searchableTextFields || configuration.features.search?.searchBar?.searchableAndSelectableTextFields;
 diff --git a/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js b/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
-index 2650048..472c08f 100644
+index 2650048..ae90471 100644
 --- a/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
 +++ b/node_modules/@gen3/frontend/dist/pages/cjs/index-CIYKLi4M.js
-@@ -16223,7 +16223,7 @@ const useStudyIdFromWindow = ()=>{
+@@ -16141,7 +16141,8 @@ const MultiSelectContainer = ({ category })=>{
+         setContainerSelections(selectedItemsThatExistInContainer);
+         prevSelectionsRef.current = selectedItemsThatExistInContainer;
+     }, [
+-        selectedTags
++        selectedTags,
++        category.tags.join('\u0000')
+     ]);
+     const handleChange = (value)=>{
+         const previousValues = prevSelectionsRef.current;
+@@ -16223,7 +16224,7 @@ const useStudyIdFromWindow = ()=>{
          pageIndex: 0,
          pageSize: 10
      });
@@ -215,7 +245,7 @@ index 2650048..472c08f 100644
      const enabledAccessLevels = React.useMemo(()=>new Set(processSupportedAccessLevels(configuration)), [
          configuration
      ]);
-@@ -16282,7 +16282,7 @@ const useStudyIdFromWindow = ()=>{
+@@ -16282,7 +16283,7 @@ const useStudyIdFromWindow = ()=>{
          selections
      ]);
      const [showAdvancedSearch, { toggle: toggleAdvancedSearch }] = hooks.useDisclosure(false);
@@ -225,10 +255,20 @@ index 2650048..472c08f 100644
      const enableSearchableTags = configuration.features.search?.tagSearchDropdown?.enabled;
      const enableSearchInputSelectableFields = configuration.features.search?.searchBar?.searchableTextFields || configuration.features.search?.searchBar?.searchableAndSelectableTextFields;
 diff --git a/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js b/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
-index af5124c..444b3d5 100644
+index af5124c..93f1697 100644
 --- a/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
 +++ b/node_modules/@gen3/frontend/dist/pages/esm/index-CecYEEeo.js
-@@ -16183,7 +16183,7 @@ const useStudyIdFromWindow = ()=>{
+@@ -16101,7 +16101,8 @@ const MultiSelectContainer = ({ category })=>{
+         setContainerSelections(selectedItemsThatExistInContainer);
+         prevSelectionsRef.current = selectedItemsThatExistInContainer;
+     }, [
+-        selectedTags
++        selectedTags,
++        category.tags.join('\u0000')
+     ]);
+     const handleChange = (value)=>{
+         const previousValues = prevSelectionsRef.current;
+@@ -16183,7 +16184,7 @@ const useStudyIdFromWindow = ()=>{
          pageIndex: 0,
          pageSize: 10
      });
@@ -237,7 +277,7 @@ index af5124c..444b3d5 100644
      const enabledAccessLevels = useMemo(()=>new Set(processSupportedAccessLevels(configuration)), [
          configuration
      ]);
-@@ -16242,7 +16242,7 @@ const useStudyIdFromWindow = ()=>{
+@@ -16242,7 +16243,7 @@ const useStudyIdFromWindow = ()=>{
          selections
      ]);
      const [showAdvancedSearch, { toggle: toggleAdvancedSearch }] = useDisclosure(false);
