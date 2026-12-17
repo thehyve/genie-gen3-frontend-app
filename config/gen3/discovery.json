@@ -55,7 +55,8 @@
             "enabled": true,
             "collapsibleButtonText": "Data Repository",
             "defaultOpen": true,
-            "defaultSelectedTags": ["Latest"]
+            "defaultSelectedTags": ["Latest"],
+            "categoryTypes": ["release"]
           }
         },
         "authorization": {
@@ -616,7 +617,8 @@
             "enabled": true,
             "collapsibleButtonText": "Data Repository",
             "defaultOpen": true,
-            "defaultSelectedTags": ["Latest"]
+            "defaultSelectedTags": ["Latest"],
+            "categoryTypes": ["release"]
           }
         },
         "authorization": {
@@ -963,7 +965,8 @@
             "collapsibleButtonText": "Data Repository",
             "defaultOpen": true,
             "categoryTypes": ["Release"],
-            "defaultSelectedTags": ["Latest"]
+            "defaultSelectedTags": ["Latest"],
+            "categoryTypes": ["release"]
           }
         },
         "authorization": {
