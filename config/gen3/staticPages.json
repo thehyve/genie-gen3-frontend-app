@@ -1,0 +1,34 @@
+{
+  "pages": [
+    {
+      "path": "/WhatIsGenie",
+      "title": "What is AACR Project GENIE",
+      "description": "About AACR Project GENIE, its data releases and its contributing centers",
+      "htmlFile": "staticPages/whatIsGenie.html"
+    },
+    {
+      "path": "/DataGuide",
+      "title": "Data Guide",
+      "description": "The data guide for the current AACR Project GENIE release",
+      "htmlFile": "staticPages/dataGuide.html"
+    },
+    {
+      "path": "/DataAccess",
+      "title": "Data Access",
+      "description": "How to access AACR Project GENIE data",
+      "htmlFile": "staticPages/dataAccess.html"
+    },
+    {
+      "path": "/DataReleases",
+      "title": "Data Releases",
+      "description": "AACR Project GENIE public data releases",
+      "htmlFile": "staticPages/dataReleases.html"
+    },
+    {
+      "path": "/FAQ",
+      "title": "FAQ",
+      "description": "Frequently asked questions about AACR Project GENIE",
+      "htmlFile": "staticPages/faq.html"
+    }
+  ]
+}

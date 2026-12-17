@@ -49,7 +49,7 @@ After every phase, append: what the phase covered, the nodes touched, and
 Research subagents change no file other than their findings file and run read-only commands
 only: `git log/show/diff/blame`, file reads and searches, web search and fetch,
 `aws … describe-*/get-*/list-*` and CloudWatch Logs queries, `kubectl get/describe/logs`, and
-`make -C ../genie-infra-aws/deployments/dev plan`. Never `tofu apply`, `make apply`, image
+`make -C ../aacr-aws-infra/deployments/genie-dev plan`. Never `tofu apply`, `make apply`, image
 pushes, deploys, `git pull`/`commit`/`push`, or writes to AWS, AppSync, S3 or the cluster. The
 AWS profile is `genie-hyve-admin-918475456291` (dev); another environment is used only when the
 brief names it. When a session check fails, ask the user to run
@@ -94,7 +94,7 @@ even a question about this codebase usually has a vendor or community best pract
 reframes it.
 Each has a budget of about 10 tool calls and is told to start with short, broad queries. Code
 scouting covers where the relevant code, config and data live, the vocabulary used, and existing
-write-ups: `docs/`, `CLAUDE.md` or `AGENTS.md` of each repo, `../genie-infra-aws/.claude/plans/`
+write-ups: `docs/`, `CLAUDE.md` or `AGENTS.md` of each repo, `../aacr-aws-infra/.claude/plans/`
 and `.claude/designs/`, and earlier investigations in `.claude/tmp/`. Web scouting identifies the
 authoritative sources (official documentation, upstream repositories, issues and PRs, release
 notes) and searches for best practices for the problem: vendor engineering write-ups and
@@ -225,8 +225,8 @@ the user.
 
 When the user declares the investigation done:
 - following the Self-Improvement section of `CLAUDE.md`, propose durable knowledge from the report
-  for `CLAUDE.md` or `docs/` (or for `../genie-infra-aws/docs/` when it concerns that repo,
-  following the writing rules in `../genie-infra-aws/docs/00-genie-overview.md`), and write only
+  for `CLAUDE.md` or `docs/` (or for `../aacr-aws-infra/docs/` when it concerns that repo,
+  following the writing rules in `../aacr-aws-infra/docs/00-genie-overview.md`), and write only
   what the user accepts;
 - offer to run the `retro` skill with `<slug>`, passing `log.md` as the run log.
 
