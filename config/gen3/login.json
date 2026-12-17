@@ -20,7 +20,7 @@
   "bottomContent": [
     {
       "type": "markdown",
-      "text": "Public login requires you to accept the [Data Use Agreement](https://auth.dev.genie.aacr.org/realms/public/dua).\n\nIf you have any questions about access or the registration process, please contact [info@aacrgenie.org](mailto:info@aacrgenie.org).",
+      "text": "Public login requires you to accept the [Data Use Agreement](https://auth.genie.aacr.org/realms/public/dua).\n\nIf you have any questions about access or the registration process, please contact [info@aacrgenie.org](mailto:info@aacrgenie.org).",
       "className": "text-center text-sm"
     }
   ],
