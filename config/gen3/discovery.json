@@ -916,7 +916,7 @@
       },
       "features": {
         "advSearchFilters": {
-          "enabled": true,
+          "enabled": false,
           "field": "advSearchFilters",
           "displayName": "Filters",
           "filters": [
