@@ -664,7 +664,7 @@
       "studies": [],
       "studyColumns": [
         {
-          "name": "Project",
+          "name": "Data set",
           "field": "short_name",
           "contentType": "string",
           "errorIfNotAvailable": false,
