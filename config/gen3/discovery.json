@@ -103,7 +103,7 @@
       "studies": [],
       "studyColumns": [
         {
-          "name": "Project",
+          "name": "Data set",
           "field": "short_name",
           "contentType": "string",
           "errorIfNotAvailable": false,
@@ -653,7 +653,7 @@
       },
       "aggregations": [
         {
-          "name": "Projects",
+          "name": "Data sets",
           "field": "short_name",
           "type": "count"
         }
@@ -1000,7 +1000,7 @@
       },
       "aggregations": [
         {
-          "name": "Projects",
+          "name": "Data sets",
           "field": "short_name",
           "type": "count"
         }
@@ -1011,7 +1011,7 @@
       "studies": [],
       "studyColumns": [
         {
-          "name": "Project",
+          "name": "Data set",
           "field": "short_name",
           "contentType": "string",
           "errorIfNotAvailable": false,
