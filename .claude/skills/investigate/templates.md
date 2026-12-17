@@ -219,7 +219,7 @@ Pasted verbatim as the goal of `/deliver`, so it is complete on its own.
 ```markdown
 <Goal in one or two sentences.>
 
-Repositories: <this repo / ../genie-infra-aws / ../genie-data-submission-portal>.
+Repositories: <this repo / ../aacr-aws-infra / ../genie-data-submission-portal>.
 Entry points: `<path>` (<what it is>), …
 
 In scope: <…>

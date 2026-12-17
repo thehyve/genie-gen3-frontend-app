@@ -7,32 +7,23 @@
       },
       "features": {
         "advSearchFilters": {
-          "enabled": false,
+          "enabled": true,
           "field": "advSearchFilters",
           "displayName": "Filters",
           "filters": [
             {
-              "key": "Dataset"
-            },
-            {
-              "key": "Description"
-            },
-            {
-              "key": "Cases Count"
-            },
-            {
-              "key": "Files Count"
+              "key": "Access"
             }
           ]
         },
         "tagsColumn": {
-          "enabled": false
+          "enabled": true
         },
         "tagsInDescription": {
           "enabled": true
         },
         "exportToWorkspace": {
-          "enabled": true,
+          "enabled": false,
           "manifestFieldName": "__manifest",
           "enableDownloadManifest": true,
           "enableDownloadZip": true,
@@ -84,11 +75,20 @@
               "menuText": "Not Available"
             }
           }
+        },
+        "exportFromDiscovery": {
+          "enabled": false,
+          "buttons": [],
+          "exportDataFields": {
+            "dataObjectField": "release_files",
+            "datasetIdField": "guid",
+            "dataObjectIdField": "object_id"
+          }
         }
       },
       "aggregations": [
         {
-          "name": "Releases",
+          "name": "Projects",
           "field": "short_name",
           "type": "count"
         }
@@ -99,7 +99,7 @@
       "studies": [],
       "studyColumns": [
         {
-          "name": "Dataset",
+          "name": "Project",
           "field": "short_name",
           "contentType": "string",
           "errorIfNotAvailable": false,
@@ -111,76 +111,17 @@
           "contentType": "string",
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
-        },
-        {
-          "name": "Cases Count",
-          "field": "cases_count",
-          "contentType": "number",
-          "errorIfNotAvailable": false,
-          "valueIfNotAvailable": "n/a"
-        },
-        {
-          "name": "Files Count",
-          "field": "files_count",
-          "contentType": "number",
-          "errorIfNotAvailable": false,
-          "valueIfNotAvailable": "n/a"
         }
       ],
       "studyPreviewField": {
-        "name": "Study Description",
+        "name": "Project Description",
         "field": "description",
         "contentType": "string",
         "includeName": true,
         "includeIfNotAvailable": false,
         "valueIfNotAvailable": "No summary has been provided for this study."
       },
-      "simpleDetailsView": {
-        "header": {
-          "field": "full_name"
-        },
-        "downloadLinks": {
-          "field": "data_download_links"
-        },
-        "fieldsToShow": [
-          {
-            "groupWidth": "half",
-            "fields": [
-              {
-                "name": "Study Name",
-                "field": "full_name",
-                "contentType": "string",
-                "includeIfNotAvailable": false
-              },
-              {
-                "name": "Short Description",
-                "field": "short_description",
-                "contentType": "string",
-                "includeIfNotAvailable": false
-              },
-              {
-                "name": "Description",
-                "field": "description",
-                "contentType": "string",
-                "includeIfNotAvailable": false
-              }
-            ]
-          },
-          {
-            "groupWidth": "half",
-            "fields": [
-              {
-                "name": "Study Description",
-                "field": "study_description",
-                "contentType": "paragraph",
-                "includeIfNotAvailable": false,
-                "valueIfNotAvailable": "No summary has been provided for this study."
-              }
-            ]
-          }
-        ]
-      },
-      "tagsDisplayName": "Dataset Filters",
+      "tagsDisplayName": "Project Filters",
       "tagColumnWidth": "500px",
       "minimalFieldMapping": {
         "authzField": "authz",
@@ -188,18 +129,238 @@
         "dataAvailabilityField": "data_availability",
         "uid": "guid"
       },
-      "tagCategories": [
-        {
-          "name": "Condition",
-          "color": "#532565",
-          "display": false
-        },
-        {
-          "name": "Data Type",
-          "color": "#982568",
-          "display": false
-        }
-      ]
+      "tags": {
+        "tagCategories": [
+          {
+            "name": "Access",
+            "color": "#982568",
+            "display": true
+          }
+        ],
+        "showUnknownTags": true
+      },
+      "detailView": {
+        "headerField": "full_name",
+        "subHeaderField": "short_description",
+        "tabs": [
+          {
+            "tabName": "Summary",
+            "groups": [
+              {
+                "header": "GENIE Project",
+                "fields": [
+                  {
+                    "field": "genie_description",
+                    "contentType": "paragraphs",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "BioPharma Collaborative",
+                "fields": [
+                  {
+                    "field": "bpc_description",
+                    "contentType": "paragraphs",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Contributing centers",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "name": "CRUK",
+                    "label": "Cancer Research UK (CRUK)",
+                    "field": "contributing_centers.CRUK",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "NKI",
+                    "label": "Center for Personalized Cancer Treatment, The Netherlands (NKI)",
+                    "field": "contributing_centers.NKI",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "COLU",
+                    "label": "Columbia University (COLU)",
+                    "field": "contributing_centers.COLU",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "DFCI",
+                    "label": "Dana-Farber Cancer Institute (DFCI)",
+                    "field": "contributing_centers.DFCI",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "DUKE",
+                    "label": "Duke (DUKE)",
+                    "field": "contributing_centers.DUKE",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "GRCC",
+                    "label": "Gustave Roussy, France (GRCC)",
+                    "field": "contributing_centers.GRCC",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "JHU",
+                    "label": "Johns Hopkins University (JHU)",
+                    "field": "contributing_centers.JHU",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "MSK",
+                    "label": "Memorial Sloan Kettering Cancer Center (MSK)",
+                    "field": "contributing_centers.MSK",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "UHN",
+                    "label": "Princess Margaret Cancer Center (UHN)",
+                    "field": "contributing_centers.UHN",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "PHS",
+                    "label": "Providence Health and Services (PHS)",
+                    "field": "contributing_centers.PHS",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "SCI",
+                    "label": "Swedish Cancer Center (SCI)",
+                    "field": "contributing_centers.SCI",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "UCSF",
+                    "label": "University of California, San Francisco (UCSF)",
+                    "field": "contributing_centers.UCSF",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "UCHI",
+                    "label": "University of Chicago Medicine (UCHI)",
+                    "field": "contributing_centers.UCHI",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "VHIO",
+                    "label": "Vall d'Hebron Institute of Oncology (VHIO)",
+                    "field": "contributing_centers.VHIO",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "VICC",
+                    "label": "Vanderbilt-Ingram Cancer Center (VICC)",
+                    "field": "contributing_centers.VICC",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "WAKE",
+                    "label": "Wake Forest (WAKE)",
+                    "field": "contributing_centers.WAKE",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "name": "YALE",
+                    "label": "Yale Cancer Center (YALE)",
+                    "field": "contributing_centers.YALE",
+                    "contentType": "string",
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Clinical data",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "header": "Release 21.0 (latest)",
+                    "field": "release_files_test",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "header": "Release 20.0",
+                    "field": "release_files_test_2",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Genomic data",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "field": "release_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Documentation",
+            "groups": [
+              {
+                "fields": [
+                  {
+                    "header": "Data guide",
+                    "field": "noop",
+                    "contentType": "block",
+                    "includeIfNotAvailable": true,
+                    "valueIfNotAvailable": "Guide covering how each public release is constructed, data elements and variable descriptions, known limitations, and recommended use."
+                  },
+                  {
+                    "header": "README - how to use this dataset",
+                    "field": "noop",
+                    "contentType": "block",
+                    "includeIfNotAvailable": true,
+                    "valueIfNotAvailable": "Instructions for accessing and working with each release, including file naming conventions, folder structure and file contents."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     # Each GitHub environment holds the AWS_ROLE of its account (genie-<env>-github-action-role);
     # every push to main pushes the image to the keycloak ECR repository of all three accounts.
-    # genie-infra-aws pins the tag (the commit SHA) per environment.
+    # aacr-aws-infra pins the tag (the commit SHA) per environment.
     strategy:
       matrix:
         env: [ "dev", "acc", "prod" ]

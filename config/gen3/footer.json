@@ -1,17 +1,64 @@
 {
   "classNames": {
-    "root": "bg-base-darker",
-    "layout": "flex items-center justify-end"
+    "root": "bg-primary text-primary-contrast px-8 py-4",
+    "layout": "flex flex-wrap items-center justify-between gap-4",
+    "version": "text-primary-contrast"
+  },
+  "leftSection": {
+    "columns": [
+      {
+        "rows": [
+          {
+            "Label": {
+              "text": "AACR Project GENIE"
+            }
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "Link": {
+              "href": "mailto:info@aacrgenie.org",
+              "text": "Contact",
+              "className": "text-primary-contrast underline"
+            }
+          }
+        ]
+      }
+    ]
   },
   "rightSection": {
     "columns": [
       {
         "rows": [
           {
+            "Label": {
+              "text": "Powered by"
+            }
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
             "Icon": {
-              "logo": "/icons/aacr-logo.png",
-              "width": 70,
-              "height": 70,
+              "logo": "/images/thehyve-logo-white.png",
+              "width": 180,
+              "height": 40,
+              "description": "The Hyve BV, Utrecht",
+              "href": "https://thehyve.nl"
+            }
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "Icon": {
+              "logo": "/icons/gen3.png",
+              "width": 88,
+              "height": 40,
               "description": "Gen3",
               "href": "https://gen3.org"
             }

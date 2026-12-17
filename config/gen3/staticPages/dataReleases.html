@@ -1,0 +1,1237 @@
+<div class="genie-wiki-layout">
+  <style>
+    .genie-wiki-layout { display: flex; gap: 2rem; align-items: flex-start; max-width: 1400px; margin: 0 auto; padding: 2rem 1rem; }
+    .genie-wiki-nav { flex: 0 0 220px; position: sticky; top: 1rem; border: 1px solid #d1d5db; background-color: #f9fafb; padding: 0.75rem 0; }
+    .genie-wiki-nav ul { list-style: none; margin: 0; padding: 0; }
+    .genie-wiki-nav li a { display: block; padding: 0.35rem 1rem; color: #1E4D2B; text-decoration: none; }
+    .genie-wiki-nav li a:hover { background-color: #EAF3EB; }
+    .genie-wiki-nav li.sub a { padding-left: 2rem; }
+    .genie-wiki-nav li.current a { background-color: #1E4D2B; color: #fff; font-weight: 600; }
+    .genie-wiki-main { flex: 1 1 auto; min-width: 0; }
+    .genie-wiki-main > div { padding-top: 0 !important; }
+    @media (max-width: 800px) { .genie-wiki-layout { flex-direction: column; } .genie-wiki-nav { position: static; width: 100%; } }
+  </style>
+  <nav class="genie-wiki-nav" aria-label="GENIE wiki pages">
+    <ul>
+      <li class="top"><a href="/WhatIsGenie">What is GENIE</a></li>
+      <li class="sub"><a href="/DataGuide">Data Guide</a></li>
+      <li class="sub"><a href="/DataAccess">Data Access</a></li>
+      <li class="sub current"><a href="/DataReleases">Data Releases</a></li>
+      <li class="sub"><a href="/FAQ">FAQ</a></li>
+    </ul>
+  </nav>
+  <div class="genie-wiki-main">
+<div class="genie-wiki">
+  <style>
+    .genie-wiki { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.6; color: #1f2937; }
+    .genie-wiki h1 { font-size: 2rem; font-weight: 700; color: #1E4D2B; margin: 0 0 1rem; }
+    .genie-wiki h2 { font-size: 1.5rem; font-weight: 700; color: #1E4D2B; margin: 2rem 0 0.75rem; }
+    .genie-wiki h3 { font-size: 1.15rem; font-weight: 700; color: #1E4D2B; margin: 1.5rem 0 0.5rem; }
+    .genie-wiki p { margin: 0 0 1rem; }
+    .genie-wiki a { color: #2F8540; text-decoration: underline; }
+    .genie-wiki a.button { display: inline-block; background-color: #2F8540; color: #fff; text-decoration: none; padding: 0.5rem 1rem; border-radius: 0.25rem; }
+    .genie-wiki ul { list-style: disc; padding-left: 1.5rem; margin: 0 0 1rem; }
+    .genie-wiki ol { list-style: decimal; padding-left: 1.5rem; margin: 0 0 1rem; }
+    .genie-wiki code { font-family: monospace; background-color: #f3f4f6; padding: 0 0.25rem; }
+    .genie-wiki table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; }
+    .genie-wiki th, .genie-wiki td { border: 1px solid #d1d5db; padding: 0.4rem 0.75rem; text-align: left; vertical-align: top; }
+    .genie-wiki th { background-color: #EAF3EB; font-weight: 600; }
+    .genie-wiki tbody tr:nth-child(even) { background-color: #f9fafb; }
+    .genie-wiki .toc { background-color: #EAF3EB; padding: 1rem; margin-bottom: 1.5rem; }
+    .genie-wiki .toc .toctitle { font-weight: 700; }
+    .genie-wiki .toc ul { margin: 0; }
+  </style>
+
+  <h1>Data Releases</h1>
+<p><strong>For information about version 19.0-public and later releases, please refer to the release-notes.pdf file under their release folder for updates.</strong> </p>
+<div class="toc"><span class="toctitle">Contents</span><ul>
+<li><a href="#release-180-public">Release 18.0-public</a></li>
+<li><a href="#release-170-public">Release 17.0-public</a></li>
+<li><a href="#release-161-public">Release 16.1-public</a></li>
+<li><a href="#release-160-public">Release 16.0-public</a></li>
+<li><a href="#release-151-public">Release 15.1-public</a></li>
+<li><a href="#release-150-public">Release 15.0-public</a></li>
+<li><a href="#release-141-public">Release 14.1-public</a></li>
+<li><a href="#release-131-public">Release 13.1-public</a></li>
+<li><a href="#release-121-public">Release 12.1-public</a></li>
+<li><a href="#release-111-public">Release 11.1-public</a></li>
+<li><a href="#release-101-public">Release 10.1-public</a></li>
+<li><a href="#release-91-public">Release 9.1-public</a></li>
+<li><a href="#release-81-public">Release 8.1-public</a></li>
+<li><a href="#release-70-public">Release 7.0-public</a></li>
+<li><a href="#release-62-public">Release 6.2-public</a></li>
+<li><a href="#release-50-public">Release 5.0-public</a></li>
+<li><a href="#release-41-public">Release 4.1-public</a></li>
+<li><a href="#release-300">Release 3.0.0</a></li>
+<li><a href="#release-201">Release 2.0.1</a></li>
+<li><a href="#release-101">Release 1.0.1</a></li>
+</ul>
+</div>
+<h2 id="release-180-public">Release <strong>18.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn68719152">https://doi.org/10.7303/syn68719152</a></p>
+<ul>
+<li>20565 samples have been added since the last public release.</li>
+<li>Added a new cancer site: UMIAMI (University of Miami Sylvester Comprehensive Cancer Center) </li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-170-public">Release <strong>17.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn64501552">https://doi.org/10.7303/syn64501552</a></p>
+<ul>
+<li>1402 samples have been retracted since the last public release.</li>
+<li>cfDNA samples are now available in public releases.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-161-public">Release <strong>16.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn63645356">https://doi.org/10.7303/syn63645356</a></p>
+<ul>
+<li>12 samples have been retracted.</li>
+<li>6 germline structural variants have been removed from the <code>data_sv.txt</code> file.</li>
+<li>The MSK-ACCESS129 panel is exclusively associated with cfDNA samples. Currently, data on cfDNA samples are not publicly available, but they are expected to be released within the next few releases. Specifically, any sample classified as cfDNA (<code>SAMPLE_CLASS</code>) is excluded from the public release.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-160-public">Release <strong>16.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn61512346">https://doi.org/10.7303/syn61512346</a></p>
+<ul>
+<li>Retracted 439 samples due to data quality issues and/or patients withdrawing consent</li>
+<li>The MSK-ACCESS129 panel is exclusively associated with cfDNA samples. Currently, data on cfDNA samples are not publicly available, but they are expected to be released within the next few releases. Specifically, any sample classified as cfDNA (<code>SAMPLE_CLASS</code>) is excluded from the public release.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-151-public">Release <strong>15.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn55234548">https://doi.org/10.7303/syn55234548</a></p>
+<ul>
+<li>Retracted 61 samples due to data quality issues and/or patients withdrawing consent</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to SAMPLE_ID</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-150-public">Release <strong>15.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn53210170">https://doi.org/10.7303/syn53210170</a>
+* Retracted 854 samples due to data quality issues and/or patients withdrawing consent</p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants.</td>
+</tr>
+<tr>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-141-public">Release <strong>14.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn52918985">https://doi.org/10.7303/syn52918985</a>
+* Retracted 10 samples due to data quality issues and/or patients withdrawing consent
+* The structural variant file format (see <a href="https://docs.cbioportal.org/file-formats/#structural-variant-data">cBioPortal doc</a>) has been added and will replace the fusion file format in the 14.X series.</p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants. This file is anticipated to replace the data_fusions.txt file.</td>
+</tr>
+<tr>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to SAMPLE_ID</td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-131-public">Release <strong>13.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn51355584">https://doi.org/10.7303/syn51355584</a>
+* Retracted 65 samples due to data quality issues and/or patients withdrawing consent
+* The structural variant file format (see <a href="https://docs.cbioportal.org/file-formats/#structural-variant-data">cBioPortal doc</a>) has been added and will replace the fusion file format in the 14.X series.</p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td>data_clinical_patient.txt<code></code>data_clinical_sample.txt`</td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>data_sv.txt</code></td>
+<td>The structural variant file contains information on structural variants. This file is anticipated to replace the data_fusions.txt file.</td>
+</tr>
+<tr>
+<td><code>data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-121-public">Release <strong>12.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn32309524">doi.org/10.7303/syn32309524</a>
+* Retracted 280 samples due to data quality issues and patients withdrawing consent</p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pd</code>f</td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="release-111-public">Release <strong>11.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn26706564">doi.org/10.7303/syn26706564</a>
+* Retracted 1 samples due to patients withdrawing consent.
+* Removed 1469 DFCI samples due to duplicate samples
+* Applied corrections to some of MSK clinical data where SEQ_DATE &gt; DOD.
+* Add clinicalReported column to <code>genomic_information.txt</code></p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td><code>gene_panels</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-101-public">Release <strong>10.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn25895958">doi.org/10.7303/syn25895958</a>
+* Retracted 34 samples due to patients withdrawing consent.</p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_gene_matrix.txt</code></td>
+<td>This file contains a mapping between <code>SAMPLE_ID</code> and <code>SEQ_ASSAY_ID</code>.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>data_gene_panel_*</code></td>
+<td>Gene panel functionality can specify which genes are assayed on a panel and assign samples and genetic profiles (such as mutation data) to a panel.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meta_*</code></td>
+<td>Metadata files required for cBioPortal</td>
+</tr>
+<tr>
+<td><code>case_lists</code></td>
+<td>Mapping cancer type to <code>SAMPLE_ID</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-91-public">Release <strong>9.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn24179657">doi.org/10.7303/syn24179657</a>
+* Retracted 59 samples due to patients withdrawing consent.
+* Removed 2172 MSK heme samples with no matched normals.
+* Fixes all variant data from UCSF from due to some genomic discrepancies
+* Used a list of <a href="https://raw.githubusercontent.com/mskcc/vcf2maf/main/data/known_somatic_sites.bed">known somatic sites</a> to whitelist variants (~1800 variants rescued from the germline filter)</p>
+<!-- 
+  -->
+
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-81-public">Release <strong>8.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn22228642">doi.org/10.7303/syn22228642</a>
+* Retracted 406 samples due to patients withdrawing consent.</p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+<tr>
+<td><code>release_notes.pdf</code></td>
+<td>Detailed release notes for the release.</td>
+</tr>
+<tr>
+<td><code>assay_information.txt</code></td>
+<td>Genomic profile information.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-70-public">Release <strong>7.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn21551261">doi.org/10.7303/syn21551261</a>
+* Remove samples from PHS-TRISEQ-V1, COLU-CCCP-V1, UCSF-NIMV4 panels.
+* Remove all CHOP samples
+* <code>genie_combined.bed</code> renamed to <code>genomic_information.txt</code></p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.tx</code>t <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genomic_information.txt</code></td>
+<td>The genomic information file describes genomic coordinates covered by all platforms contributed to GENIE.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-62-public">Release <strong>6.2-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn20333031">doi.org/10.7303/syn20333031</a></p>
+<ul>
+<li>Removed PHS-TRISEQ-V1, COLU-CCCP-V1, UCSF-NIMV4, JHU-500STP</li>
+<li>Removed VICC, UHN duplicated variants</li>
+<li>Remove UHN-555-* <code>SEQ_ASSAY_ID</code> samples. (6.1-public)</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-50-public">Release <strong>5.0-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn17112456">doi.org/10.7303/syn17112456</a></p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-41-public">Release <strong>4.1-public</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn13247707">doi.org/10.7303/syn13247707</a></p>
+<ul>
+<li>Fixed MSK samples with incorrect race mappings in 4.0-public</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-300">Release <strong>3.0.0</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn11638406">doi.org/10.7303/syn11638406</a></p>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-201">Release <strong>2.0.1</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn11310744">doi.org/10.7303/syn11310744</a></p>
+<ul>
+<li>1522 UHN samples were removed from release version 2.0.0</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical_patient.txt</code> <code>data_clinical_sample.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="release-101">Release <strong>1.0.1</strong></h2>
+<p>To cite this release: <a href="https://doi.org/10.7303/syn7844527">doi.org/10.7303/syn7844527</a></p>
+<ul>
+<li>162 DFCI samples were removed from release version 1.0.0 due to patients withdrawing consent.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data_mutations_extended.txt</code></td>
+<td>The mutation data file extends the Mutation Annotation Format (MAF) created as part of the Cancer Genome Atlas project, by adding extra annotations to each mutation record.</td>
+</tr>
+<tr>
+<td><code>data_clinical.txt</code></td>
+<td>The clinical data is used to capture both clinical attributes and the mapping between patient and sample ids</td>
+</tr>
+<tr>
+<td><code>data_CNA.txt</code></td>
+<td>The copy number data file contain values that would be derived from copy-number analysis algorithms like GISTIC or RAE. GISTIC can be installed or run online using the GISTIC 2.0 module on GenePattern.</td>
+</tr>
+<tr>
+<td><code>genie_combined.bed</code></td>
+<td>The combined bed file contains the combined bed files from every gene panel used in each center.</td>
+</tr>
+<tr>
+<td><code>data_fusions.txt</code></td>
+<td>The fusion data contains a description of the fusion and whether the fusion is detected from DNA or RNA sequence data.</td>
+</tr>
+<tr>
+<td><code>genie_data_cna_hg19.seg</code></td>
+<td>A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that lists loci and associated numeric values.</td>
+</tr>
+<tr>
+<td><code>data_guide.pdf</code></td>
+<td>The guide gives a comprehensive overview of the data and each center's contributions to the project.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p>Learn more about <a href="/DataAccess">data access</a></p>
+<p>Have a question about the Genie dataset? Email your question to <a href="mailto:genieinfo@aacr.org">genieinfo@aacr.org</a>.</p>
+</div>
+  </div>
+</div>
