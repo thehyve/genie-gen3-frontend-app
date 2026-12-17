@@ -36,9 +36,20 @@
   background-color: #DFE3E2;
   border-radius: 4px;
   padding: 0.375rem 0.75rem;
+  margin: 1rem 0 0.75rem;
 }
 .mantine-Drawer-body .bg-accent-lightest.p-1.mb-2 .mantine-Text-root {
   color: #000000 !important;
+}
+
+/* Paragraph fields of the detail view start flush with the header box (as on healdata.org)
+   instead of 20px further in (px-1 on the row, pl-4 on the text). */
+.mantine-Drawer-body .flex.w-full.justify-between.px-1.gap-x-2 {
+  padding-left: 0;
+  padding-right: 0;
+}
+.mantine-Drawer-body p.pl-4.whitespace-pre-wrap {
+  padding-left: 0;
 }
 
 @tailwind variants;
