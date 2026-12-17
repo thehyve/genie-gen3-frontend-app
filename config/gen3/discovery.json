@@ -53,7 +53,9 @@
           },
           "tagSearchDropdown": {
             "enabled": true,
-            "collapsibleButtonText": "Data Repository"
+            "collapsibleButtonText": "Data Repository",
+            "defaultOpen": true,
+            "defaultSelectedTags": ["Latest"]
           }
         },
         "authorization": {
@@ -133,6 +135,11 @@
       },
       "tags": {
         "tagCategories": [
+          {
+            "name": "release",
+            "color": "#1E4D2B",
+            "display": true
+          },
           {
             "name": "Access",
             "color": "#982568",
@@ -598,7 +605,7 @@
         "search": {
           "searchBar": {
             "enabled": true,
-            "inputSubtitle": "Search studies by keywords",
+            "inputSubtitle": "Search data sets by keywords",
             "searchableTextFields": [
               "study_description",
               "_unique_id",
@@ -607,7 +614,9 @@
           },
           "tagSearchDropdown": {
             "enabled": true,
-            "collapsibleButtonText": "Data Repository"
+            "collapsibleButtonText": "Data Repository",
+            "defaultOpen": true,
+            "defaultSelectedTags": ["Latest"]
           }
         },
         "authorization": {
@@ -687,6 +696,11 @@
       },
       "tags": {
         "tagCategories": [
+          {
+            "name": "release",
+            "color": "#1E4D2B",
+            "display": true
+          },
           {
             "name": "Access",
             "color": "#982568",
@@ -946,7 +960,9 @@
           },
           "tagSearchDropdown": {
             "enabled": true,
-            "collapsibleButtonText": "Data Repository"
+            "collapsibleButtonText": "Data Repository",
+            "defaultOpen": true,
+            "defaultSelectedTags": ["Latest"]
           }
         },
         "authorization": {
@@ -1026,6 +1042,11 @@
       },
       "tags": {
         "tagCategories": [
+          {
+            "name": "release",
+            "color": "#1E4D2B",
+            "display": true
+          },
           {
             "name": "Access",
             "color": "#982568",
