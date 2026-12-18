@@ -891,7 +891,6 @@
             "enabled": true,
             "collapsibleButtonText": "Category Search",
             "defaultOpen": true,
-            "categoryTypes": ["Release"],
             "defaultSelectedTags": ["Latest"],
             "categoryTypes": ["release"]
           }
