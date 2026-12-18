@@ -1,0 +1,30 @@
+# vendor
+
+`gen3-frontend-0.13.12-genie-<commit>.tgz` is `@gen3/frontend` built from branch
+`genie/integration` of the fork `pvannierop/gen3-frontend-framework`, at `<commit>`:
+upstream `develop` (0.13.12) with these open pull requests merged in:
+
+- uc-cdis/gen3-frontend-framework#973: `dataDownloadList` reads the files from its own `field`;
+  `params.enableDownloadAllFiles`
+- uc-cdis/gen3-frontend-framework#975: collapsible `detailView` groups (`collapsible`,
+  `defaultCollapsed`)
+- uc-cdis/gen3-frontend-framework#977: `contentType: "table"` in `detailView`
+- uc-cdis/gen3-frontend-framework#978: `tagSearchDropdown.defaultOpen` and `defaultSelectedTags`
+
+`package.json` refers to it with `file:`; the Dockerfiles copy `vendor/` before `npm ci`. The other
+`@gen3/*` packages come from npm at the same version.
+
+Rebuild after a change on the branch:
+
+```sh
+cd ../gen3-frontend-framework            # on genie/integration
+npm ci && npm run build:pkg
+cd packages/frontend && npm pack --pack-destination /tmp
+cp /tmp/gen3-frontend-0.13.12.tgz \
+  ../../../genie-hen3-frontend-app/vendor/gen3-frontend-0.13.12-genie-$(git rev-parse --short=8 HEAD).tgz
+cd ../../../genie-hen3-frontend-app      # remove the old tarball, then:
+npm install --save-exact @gen3/frontend@file:vendor/gen3-frontend-0.13.12-genie-<commit>.tgz
+```
+
+Once a `@gen3/frontend` release contains all four, go back to the npm version and delete
+`vendor/`.
