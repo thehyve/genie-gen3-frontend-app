@@ -438,9 +438,6 @@
         "expandableRows": true
       },
       "features": {
-        "advSearchFilters": {
-          "enabled": false
-        },
         "tagsColumn": {
           "enabled": true
         },
@@ -675,9 +672,6 @@
         "expandableRows": true
       },
       "features": {
-        "advSearchFilters": {
-          "enabled": false
-        },
         "tagsColumn": {
           "enabled": true
         },
