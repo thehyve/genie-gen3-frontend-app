@@ -44,7 +44,7 @@
         "search": {
           "searchBar": {
             "enabled": true,
-            "inputSubtitle": "Search studies by keywords",
+            "inputSubtitle": "Search data sets by keywords",
             "searchableTextFields": [
               "study_description",
               "_unique_id",
@@ -924,7 +924,7 @@
         "search": {
           "searchBar": {
             "enabled": true,
-            "inputSubtitle": "Search studies by keywords",
+            "inputSubtitle": "Search data sets by keywords",
             "searchableTextFields": [
               "study_description",
               "_unique_id",
