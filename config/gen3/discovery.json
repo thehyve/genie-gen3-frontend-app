@@ -261,17 +261,6 @@
                     "includeIfNotAvailable": false
                   }
                 ]
-              },
-              {
-                "header": "Release downloads",
-                "fields": [
-                  {
-                    "field": "release_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
               }
             ]
           },
