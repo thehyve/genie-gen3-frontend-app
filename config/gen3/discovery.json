@@ -288,15 +288,6 @@
                     "includeIfNotAvailable": false
                   },
                   {
-                    "field": "clinical_archive",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "params": {
-                      "enableDownloadAllFiles": false
-                    },
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "field": "clinical_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
@@ -319,15 +310,6 @@
                     "field": "release_label",
                     "contentType": "string",
                     "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "genomic_archive",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "params": {
-                      "enableDownloadAllFiles": false
-                    },
                     "includeIfNotAvailable": false
                   },
                   {
