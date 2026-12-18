@@ -542,14 +542,7 @@
       },
       "features": {
         "advSearchFilters": {
-          "enabled": false,
-          "field": "advSearchFilters",
-          "displayName": "Filters",
-          "filters": [
-            {
-              "key": "Access"
-            }
-          ]
+          "enabled": false
         },
         "tagsColumn": {
           "enabled": true
@@ -879,14 +872,7 @@
       },
       "features": {
         "advSearchFilters": {
-          "enabled": false,
-          "field": "advSearchFilters",
-          "displayName": "Filters",
-          "filters": [
-            {
-              "key": "Access"
-            }
-          ]
+          "enabled": false
         },
         "tagsColumn": {
           "enabled": true
