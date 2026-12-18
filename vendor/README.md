@@ -10,6 +10,7 @@ upstream `develop` (0.13.12) with these open pull requests merged in:
   `defaultCollapsed`)
 - uc-cdis/gen3-frontend-framework#977: `contentType: "table"` in `detailView`
 - uc-cdis/gen3-frontend-framework#978: `tagSearchDropdown.defaultOpen` and `defaultSelectedTags`
+- uc-cdis/gen3-frontend-framework#984: Discovery search matches whole words, all of them
 
 `package.json` refers to it with `file:`; the Dockerfiles copy `vendor/` before `npm ci`. The other
 `@gen3/*` packages come from npm at the same version.
@@ -26,5 +27,5 @@ cd ../../../genie-hen3-frontend-app      # remove the old tarball, then:
 npm install --save-exact @gen3/frontend@file:vendor/gen3-frontend-0.13.12-genie-<commit>.tgz
 ```
 
-Once a `@gen3/frontend` release contains all four, go back to the npm version and delete
+Once a `@gen3/frontend` release contains all of them, go back to the npm version and delete
 `vendor/`.
