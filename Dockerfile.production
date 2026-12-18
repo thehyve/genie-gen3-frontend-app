@@ -10,6 +10,8 @@ WORKDIR /gen3
 
 # Copy dependency files first for better caching
 COPY package.json package-lock.json ./
+# Genie's build of @gen3/frontend (gen3-frontend-framework, see vendor/README.md)
+COPY vendor ./vendor
 
 # Install ALL dependencies once (including dev deps for build)
 RUN npm config set fetch-retries 5 && \

@@ -43,7 +43,7 @@
           },
           "tagSearchDropdown": {
             "enabled": true,
-            "collapsibleButtonText": "Data Repository",
+            "collapsibleButtonText": "Category Search",
             "defaultOpen": true,
             "defaultSelectedTags": ["Latest"],
             "categoryTypes": ["release"]
@@ -344,55 +344,6 @@
             ]
           },
           {
-            "tabName": "Cite",
-            "groups": [
-              {
-                "header": "Recommended citation",
-                "fields": [
-                  {
-                    "field": "citation",
-                    "contentType": "block",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "Associated publications",
-                "fields": [
-                  {
-                    "field": "publications",
-                    "contentType": "linkList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "Data use acknowledgment",
-                "fields": [
-                  {
-                    "field": "data_use_acknowledgment",
-                    "contentType": "block",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "License",
-                "fields": [
-                  {
-                    "field": "license",
-                    "contentType": "block",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "tabName": "Contributing centers",
             "groups": [
               {
@@ -519,6 +470,55 @@
                 ]
               }
             ]
+          },
+          {
+            "tabName": "Cite",
+            "groups": [
+              {
+                "header": "Recommended citation",
+                "fields": [
+                  {
+                    "field": "citation",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Associated publications",
+                "fields": [
+                  {
+                    "field": "publications",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Data use acknowledgment",
+                "fields": [
+                  {
+                    "field": "data_use_acknowledgment",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "License",
+                "fields": [
+                  {
+                    "field": "license",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -532,14 +532,7 @@
       },
       "features": {
         "advSearchFilters": {
-          "enabled": false,
-          "field": "advSearchFilters",
-          "displayName": "Filters",
-          "filters": [
-            {
-              "key": "Access"
-            }
-          ]
+          "enabled": false
         },
         "tagsColumn": {
           "enabled": true
@@ -548,17 +541,7 @@
           "enabled": true
         },
         "exportToWorkspace": {
-          "enabled": false,
-          "manifestFieldName": "__manifest",
-          "enableDownloadManifest": true,
-          "enableDownloadZip": true,
-          "downloadZipButtonText": "Download Zip",
-          "downloadManifestButtonText": "Download Manifest",
-          "documentationLinks": {
-            "gen3Client": "https://docs.gen3.org/gen3-resources/tools/data-client/",
-            "gen3Workspaces": "https://docs.gen3.org/gen3-resources/user-guide/analyze-data/"
-          },
-          "verifyExternalLogins": true
+          "enabled": false
         },
         "pageTitle": {
           "enabled": true,
@@ -576,7 +559,7 @@
           },
           "tagSearchDropdown": {
             "enabled": true,
-            "collapsibleButtonText": "Data Repository",
+            "collapsibleButtonText": "Category Search",
             "defaultOpen": true,
             "defaultSelectedTags": ["Latest"],
             "categoryTypes": ["release"]
@@ -879,14 +862,7 @@
       },
       "features": {
         "advSearchFilters": {
-          "enabled": false,
-          "field": "advSearchFilters",
-          "displayName": "Filters",
-          "filters": [
-            {
-              "key": "Access"
-            }
-          ]
+          "enabled": false
         },
         "tagsColumn": {
           "enabled": true
@@ -895,17 +871,7 @@
           "enabled": true
         },
         "exportToWorkspace": {
-          "enabled": false,
-          "manifestFieldName": "__manifest",
-          "enableDownloadManifest": true,
-          "enableDownloadZip": true,
-          "downloadZipButtonText": "Download Zip",
-          "downloadManifestButtonText": "Download Manifest",
-          "documentationLinks": {
-            "gen3Client": "https://docs.gen3.org/gen3-resources/tools/data-client/",
-            "gen3Workspaces": "https://docs.gen3.org/gen3-resources/user-guide/analyze-data/"
-          },
-          "verifyExternalLogins": true
+          "enabled": false
         },
         "pageTitle": {
           "enabled": true,
@@ -923,7 +889,7 @@
           },
           "tagSearchDropdown": {
             "enabled": true,
-            "collapsibleButtonText": "Data Repository",
+            "collapsibleButtonText": "Category Search",
             "defaultOpen": true,
             "categoryTypes": ["Release"],
             "defaultSelectedTags": ["Latest"],
