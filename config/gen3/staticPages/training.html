@@ -1,0 +1,31 @@
+<div class="lamp-training">
+  <style>
+    .lamp-training { max-width: 960px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.5; color: #000; font-family: Arial, Helvetica, sans-serif; }
+    .lamp-training h1 { font-size: 2rem; font-weight: 700; color: #0B1E42; margin: 0 0 1rem; }
+    .lamp-training h2 { font-size: 1.5rem; font-weight: 700; color: #0B1E42; margin: 2rem 0 0.5rem; }
+    .lamp-training p { margin: 0 0 1rem; }
+    .lamp-training a { color: #005CAB; text-decoration: underline; }
+    .lamp-training video { display: block; width: 100%; height: auto; background: #050B1E; border-radius: 8px; }
+    .lamp-training .video { margin-bottom: 2.5rem; }
+  </style>
+  <h1>Training</h1>
+  <p>Short videos on how to find, access and download AACR Project GENIE data in The Lamp.</p>
+
+  <!--
+    One section per video. The video is a file in the Gen3 data bucket with an indexd record
+    with authz ["/open"], which everyone may read (anonymous policy open_data_reader); fence
+    answers /user/data/download/<GUID>?redirect=true with a presigned S3 URL (valid 1 hour).
+    How to add one: docs/10-gen3.md in aacr-aws-infra, "Training videos".
+
+  <section class="video">
+    <h2>Title of the video</h2>
+    <p>One or two sentences on what the video shows.</p>
+    <video controls preload="metadata" src="/user/data/download/GUID?redirect=true">
+      <track kind="captions" srclang="en" label="English" src="/user/data/download/CAPTIONS-GUID?redirect=true">
+    </video>
+    <p><a href="/user/data/download/GUID?redirect=true">Download the video (MP4)</a></p>
+  </section>
+  -->
+
+  <p>The first videos will appear here soon. Questions? See <a href="/Support">Support</a>.</p>
+</div>

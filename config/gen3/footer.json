@@ -1,6 +1,6 @@
 {
   "classNames": {
-    "root": "bg-primary text-primary-contrast px-8 py-4",
+    "root": "bg-primary-darkest text-primary-contrast px-8 py-4",
     "layout": "flex flex-wrap items-center justify-between gap-4",
     "version": "text-primary-contrast"
   },
@@ -10,7 +10,7 @@
         "rows": [
           {
             "Label": {
-              "text": "AACR Project GENIE"
+              "text": "The Lamp – AACR Project GENIE"
             }
           }
         ]
@@ -19,8 +19,8 @@
         "rows": [
           {
             "Link": {
-              "href": "mailto:info@aacrgenie.org",
-              "text": "Contact",
+              "href": "/Support",
+              "text": "Support",
               "className": "text-primary-contrast underline"
             }
           }

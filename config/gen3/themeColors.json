@@ -1,15 +1,15 @@
 {
   "primary": {
-    "max": "#EAF3EB",
-    "lightest": "#C1DCC5",
-    "lighter": "#82B98B",
-    "light": "#D5E8D8",
-    "DEFAULT": "#1E4D2B",
-    "vivid": "#1E4D2B",
+    "max": "#EEF1F7",
+    "lightest": "#C9D2E3",
+    "lighter": "#8C9BBA",
+    "light": "#D6DCE8",
+    "DEFAULT": "#0B1E42",
+    "vivid": "#0B1E42",
     "dark": "#2F8540",
     "darker": "#276E35",
-    "darkest": "#173D22",
-    "min": "#0B1F11"
+    "darkest": "#050B1E",
+    "min": "#02050E"
   },
   "primary-contrast": {
     "max": "#111111",

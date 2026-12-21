@@ -2,15 +2,15 @@
   "navigation": {
     "hideUnauthorizedLinks": false,
     "classNames": {
-      "root": "bg-base-max border-b border-base-dark",
+      "root": "bg-primary border-b border-primary-darkest",
       "logoAndTitlePanel": "pl-4",
       "navigationPanel": "font-heading"
     },
     "logo": {
-      "src": "/icons/logo-aacr-genie-wide.png",
+      "src": "/icons/logo-aacr-genie-wide-white.png",
       "description": "AACR Project GENIE home",
       "width": 400,
-      "height": 76
+      "height": 75
     },
     "items": [
       {
@@ -21,7 +21,7 @@
           "authorized": "Use free-text search and tags to rapidly find relevant studies."
         },
         "classNames": {
-          "root": "text-primary opacity-100 hover:text-accent hover:bg-base-lightest",
+          "root": "text-primary-contrast opacity-100 hover:text-accent-lighter hover:bg-primary-darkest",
           "label": "text-sm"
         }
       },
@@ -33,7 +33,7 @@
           "authorized": "Create API keys for programmatic data access, and review your authorization privileges to datasets and services."
         },
         "classNames": {
-          "root": "text-primary opacity-100 hover:text-accent hover:bg-base-lightest",
+          "root": "text-primary-contrast opacity-100 hover:text-accent-lighter hover:bg-primary-darkest",
           "label": "text-sm"
         }
       }
@@ -42,17 +42,17 @@
   "topBar": {
     "items": [
       {
-        "href": "https://docs.gen3.org/",
-        "name": "Documentation"
+        "href": "/Training",
+        "name": "Training"
       },
       {
-        "href": "mailto:info@aacrgenie.org",
-        "name": "Contact"
+        "href": "/Support",
+        "name": "Support"
       }
     ],
     "loginButtonVisibility": "logoutOnly",
     "classNames": {
-      "root": "bg-primary pr-4",
+      "root": "bg-primary-darkest pr-4",
       "login": "text-primary-contrast hover:border-white",
       "divider": "border-white"
     },
