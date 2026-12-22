@@ -3,6 +3,10 @@
     {
       "label": "Main GENIE Registry",
       "guidType": "discovery_metadata",
+      "exportToWorkspace": {
+        "enableDownloadManifest": true,
+        "downloadManifestButtonText": "Download Manifest"
+      },
       "tableConfig": {
         "selectableRows": true,
         "expandableRows": true
@@ -434,6 +438,10 @@
     {
       "label": "BPC",
       "guidType": "discovery_metadata_bpc",
+      "exportToWorkspace": {
+        "enableDownloadManifest": true,
+        "downloadManifestButtonText": "Download Manifest"
+      },
       "tableConfig": {
         "selectableRows": true,
         "expandableRows": true
@@ -873,6 +881,10 @@
     {
       "label": "Sponsored Research Projects",
       "guidType": "discovery_metadata_sponsored",
+      "exportToWorkspace": {
+        "enableDownloadManifest": true,
+        "downloadManifestButtonText": "Download Manifest"
+      },
       "tableConfig": {
         "selectableRows": true,
         "expandableRows": true
