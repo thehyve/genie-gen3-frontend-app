@@ -596,6 +596,58 @@
             "tabName": "Summary",
             "groups": [
               {
+                "header": "Study description",
+                "fields": [
+                  {
+                    "field": "study_description",
+                    "contentType": "paragraphs",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Research initiative",
+                "fields": [
+                  {
+                    "field": "research_initiative.project_id",
+                    "contentType": "string",
+                    "label": "Project ID",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.release",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.consortium",
+                    "contentType": "string",
+                    "label": "Consortium / program",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.coordinating_institution",
+                    "contentType": "string",
+                    "label": "Coordinating institution",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.statistical_coordinating_center",
+                    "contentType": "string",
+                    "label": "Statistical coordinating center",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.first_released",
+                    "contentType": "string",
+                    "label": "Year data first released",
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
                 "header": "GENIE Project",
                 "fields": [
                   {
@@ -631,6 +683,131 @@
             ]
           },
           {
+            "tabName": "Clinical data",
+            "groups": [
+              {
+                "header": "Clinical data files",
+                "fields": [
+                  {
+                    "field": "release_label",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "clinical_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Genomic data",
+            "groups": [
+              {
+                "header": "Genomic data files",
+                "fields": [
+                  {
+                    "field": "release_label",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "genomic_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Case lists",
+            "groups": [
+              {
+                "header": "Case list files",
+                "fields": [
+                  {
+                    "field": "release_label",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "case_list_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "cBioPortal metadata",
+            "groups": [
+              {
+                "header": "cBioPortal metadata files",
+                "fields": [
+                  {
+                    "field": "release_label",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "cbioportal_metadata_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Documentation",
+            "groups": [
+              {
+                "header": "Documentation files",
+                "fields": [
+                  {
+                    "field": "release_label",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "documentation_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "tabName": "Contributing centers",
             "groups": [
               {
@@ -656,6 +833,55 @@
                         }
                       ]
                     }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Cite",
+            "groups": [
+              {
+                "header": "Recommended citation",
+                "fields": [
+                  {
+                    "field": "citation",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Associated publications",
+                "fields": [
+                  {
+                    "field": "publications",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Data use acknowledgment",
+                "fields": [
+                  {
+                    "field": "data_use_acknowledgment",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "License",
+                "fields": [
+                  {
+                    "field": "license",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
                   }
                 ]
               }
