@@ -648,28 +648,6 @@
                 ]
               },
               {
-                "header": "GENIE Project",
-                "fields": [
-                  {
-                    "field": "genie_description",
-                    "contentType": "paragraphs",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "BioPharma Collaborative",
-                "fields": [
-                  {
-                    "field": "bpc_description",
-                    "contentType": "paragraphs",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
                 "header": "Release downloads",
                 "fields": [
                   {
