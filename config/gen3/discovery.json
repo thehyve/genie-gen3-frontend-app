@@ -38,7 +38,7 @@
         "search": {
           "searchBar": {
             "enabled": true,
-            "inputSubtitle": "Search data sets by keywords",
+            "inputSubtitle": "Search data sets by keywords and tags",
             "searchableTextFields": [
               "study_description",
               "_unique_id",
@@ -469,7 +469,7 @@
         "search": {
           "searchBar": {
             "enabled": true,
-            "inputSubtitle": "Search data sets by keywords",
+            "inputSubtitle": "Search data sets by keywords and tags",
             "searchableTextFields": [
               "study_description",
               "_unique_id",
@@ -921,7 +921,7 @@
         "search": {
           "searchBar": {
             "enabled": true,
-            "inputSubtitle": "Search data sets by keywords",
+            "inputSubtitle": "Search data sets by keywords and tags",
             "searchableTextFields": [
               "study_description",
               "_unique_id",
