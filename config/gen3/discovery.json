@@ -49,7 +49,8 @@
               "Latest"
             ],
             "categoryTypes": [
-              "release"
+              "release",
+              "access_type"
             ]
           }
         },
@@ -469,7 +470,8 @@
               "Latest"
             ],
             "categoryTypes": [
-              "release"
+              "release",
+              "access_type"
             ]
           }
         },
