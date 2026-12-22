@@ -2,6 +2,7 @@ import React from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
 import { LoginButton } from '@gen3/frontend';
+import { MdLogout } from 'react-icons/md';
 import LampMark from './LampMark';
 import HelixBanner from './HelixBanner';
 import TileIcon from './TileIcon';
@@ -111,7 +112,8 @@ const LampLanding = ({ config, loggedIn }: LampLandingProps) => {
               <LoginButton
                 // LoginButtonVisibility.LogoutOnly; the enum is not exported
                 visibility={'logoutOnly' as never}
-                icon=""
+                // the logout icon of the navigation bar on the other pages
+                icon={<MdLogout className="pl-1" size="1.55rem" aria-hidden />}
                 className="text-white border-b-2 border-transparent hover:border-[#50B848] mx-0"
               />
             </span>
