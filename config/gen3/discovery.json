@@ -664,6 +664,9 @@
                     "field": "release_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
                     "includeIfNotAvailable": false
                   }
                 ]
@@ -1054,6 +1057,9 @@
                     "field": "release_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
                     "includeIfNotAvailable": false
                   }
                 ]
