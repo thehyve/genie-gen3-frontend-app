@@ -106,6 +106,12 @@
           "name": "Data set",
           "field": "short_name",
           "contentType": "string",
+          "cellRenderFunction": "title",
+          "params": {
+            "fontSize": "lg",
+            "color": "primary",
+            "fontWeight": 600
+          },
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
         },
@@ -531,6 +537,12 @@
           "name": "Data set",
           "field": "short_name",
           "contentType": "string",
+          "cellRenderFunction": "title",
+          "params": {
+            "fontSize": "lg",
+            "color": "primary",
+            "fontWeight": 600
+          },
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
         },
@@ -976,6 +988,12 @@
           "name": "Data set",
           "field": "short_name",
           "contentType": "string",
+          "cellRenderFunction": "title",
+          "params": {
+            "fontSize": "lg",
+            "color": "primary",
+            "fontWeight": 600
+          },
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a"
         },
