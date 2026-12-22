@@ -16,9 +16,9 @@
       {
         "icon": "gen3:query",
         "href": "/Discovery",
-        "name": "Projects",
+        "name": "Data",
         "tooltip": {
-          "authorized": "Use free-text search and tags to rapidly find relevant studies."
+          "authorized": "Use free-text search and tags to rapidly find relevant data sets."
         },
         "classNames": {
           "root": "text-primary-contrast opacity-100 hover:text-accent-lighter hover:bg-primary-darkest",
