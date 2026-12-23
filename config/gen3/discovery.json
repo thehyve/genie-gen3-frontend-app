@@ -343,16 +343,16 @@
                 ]
               },
               {
-                "header": "README \u2014 how to use this dataset",
+                "header": "Release notes",
                 "fields": [
                   {
-                    "field": "readme.description",
+                    "field": "release_notes.description",
                     "contentType": "block",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
                   },
                   {
-                    "field": "readme.link",
+                    "field": "release_notes.link",
                     "contentType": "linkList",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
