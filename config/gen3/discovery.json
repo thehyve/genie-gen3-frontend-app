@@ -213,6 +213,12 @@
                     "includeIfNotAvailable": false
                   },
                   {
+                    "field": "doi",
+                    "contentType": "link",
+                    "label": "DOI",
+                    "includeIfNotAvailable": false
+                  },
+                  {
                     "field": "research_initiative.consortium",
                     "contentType": "string",
                     "label": "Consortium / program",
@@ -389,6 +395,18 @@
           {
             "tabName": "Cite",
             "groups": [
+              {
+                "header": "Dataset DOI",
+                "fields": [
+                  {
+                    "field": "doi",
+                    "contentType": "link",
+                    "label": "DOI",
+                    "includeIfNotAvailable": false,
+                    "includeLabel": false
+                  }
+                ]
+              },
               {
                 "header": "Recommended citation",
                 "fields": [
@@ -641,6 +659,12 @@
                     "includeIfNotAvailable": false
                   },
                   {
+                    "field": "doi",
+                    "contentType": "link",
+                    "label": "DOI",
+                    "includeIfNotAvailable": false
+                  },
+                  {
                     "field": "research_initiative.consortium",
                     "contentType": "string",
                     "label": "Consortium / program",
@@ -826,6 +850,18 @@
           {
             "tabName": "Cite",
             "groups": [
+              {
+                "header": "Dataset DOI",
+                "fields": [
+                  {
+                    "field": "doi",
+                    "contentType": "link",
+                    "label": "DOI",
+                    "includeIfNotAvailable": false,
+                    "includeLabel": false
+                  }
+                ]
+              },
               {
                 "header": "Recommended citation",
                 "fields": [
