@@ -11,10 +11,8 @@ upstream `develop` (0.13.12) with these open pull requests merged in:
 - uc-cdis/gen3-frontend-framework#977: `contentType: "table"` in `detailView`
 - uc-cdis/gen3-frontend-framework#978: `tagSearchDropdown.defaultOpen` and `defaultSelectedTags`
 - uc-cdis/gen3-frontend-framework#984: Discovery search matches whole words, all of them
-
-and this fix, on the fork's branch `fix/sower-zip-download-link`, not offered upstream yet:
-
-- the dialog of a finished sower job gets the download link, so its Download button works
+- uc-cdis/gen3-frontend-framework#997: the dialog of a finished sower job gets the download link, so its
+  Download button works
 
 `package.json` refers to it with `file:`; the Dockerfiles copy `vendor/` before `npm ci`. The other
 `@gen3/*` packages come from npm at the same version.

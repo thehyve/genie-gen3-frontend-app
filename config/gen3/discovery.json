@@ -1100,6 +1100,9 @@
                     "field": "genomic_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
                     "includeIfNotAvailable": false
                   }
                 ]
@@ -1132,6 +1135,9 @@
                     "field": "other_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
                     "includeIfNotAvailable": false
                   }
                 ]
