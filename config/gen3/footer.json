@@ -1,7 +1,7 @@
 {
   "classNames": {
     "root": "bg-primary-darkest text-primary-contrast px-8 py-4",
-    "layout": "flex flex-wrap items-center justify-between gap-4",
+    "layout": "flex flex-wrap items-center justify-end gap-4",
     "version": "text-primary-contrast"
   },
   "rightSection": {
@@ -10,7 +10,7 @@
         "rows": [
           {
             "Label": {
-              "text": "Powered by"
+              "text": "In collaboration with"
             }
           }
         ]
