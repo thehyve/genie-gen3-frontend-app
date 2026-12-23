@@ -20,8 +20,8 @@
           {
             "Icon": {
               "logo": "/images/thehyve-logo-white.png",
-              "width": 180,
-              "height": 40,
+              "width": 150,
+              "height": 33,
               "description": "The Hyve BV, Utrecht",
               "href": "https://thehyve.nl"
             }
@@ -33,8 +33,8 @@
           {
             "Icon": {
               "logo": "/icons/gen3.png",
-              "width": 88,
-              "height": 40,
+              "width": 65,
+              "height": 30,
               "description": "Gen3",
               "href": "https://gen3.org"
             }
