@@ -1069,10 +1069,138 @@
             "tabName": "Summary",
             "groups": [
               {
+                "header": "Study description",
+                "fields": [
+                  {
+                    "field": "study_description",
+                    "contentType": "paragraphs",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
                 "header": "Release downloads",
                 "fields": [
                   {
                     "field": "release_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Files",
+            "groups": [
+              {
+                "header": "Clinical data",
+                "collapsible": true,
+                "defaultCollapsed": false,
+                "fields": [
+                  {
+                    "field": "clinical_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Genomic data",
+                "collapsible": true,
+                "defaultCollapsed": false,
+                "fields": [
+                  {
+                    "field": "genomic_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Case lists",
+                "collapsible": true,
+                "defaultCollapsed": false,
+                "fields": [
+                  {
+                    "field": "case_list_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "cBioPortal metadata",
+                "collapsible": true,
+                "defaultCollapsed": false,
+                "fields": [
+                  {
+                    "field": "cbioportal_metadata_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Documentation",
+                "collapsible": true,
+                "defaultCollapsed": false,
+                "fields": [
+                  {
+                    "field": "documentation_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Training materials",
+                "collapsible": true,
+                "defaultCollapsed": false,
+                "fields": [
+                  {
+                    "field": "training_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "enableDownloadAllFiles": false
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Other files",
+                "collapsible": true,
+                "defaultCollapsed": true,
+                "fields": [
+                  {
+                    "field": "other_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "params": {
