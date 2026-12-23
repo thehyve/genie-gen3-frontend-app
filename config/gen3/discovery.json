@@ -326,34 +326,17 @@
             "tabName": "Documentation",
             "groups": [
               {
-                "header": "Data guide",
+                "header": "Documentation files",
                 "fields": [
                   {
-                    "field": "data_guide.description",
-                    "contentType": "block",
-                    "includeLabel": false,
+                    "field": "release_label",
+                    "contentType": "string",
+                    "label": "Release",
                     "includeIfNotAvailable": false
                   },
                   {
-                    "field": "data_guide.link",
-                    "contentType": "linkList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "Release notes",
-                "fields": [
-                  {
-                    "field": "release_notes.description",
-                    "contentType": "block",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "release_notes.link",
-                    "contentType": "linkList",
+                    "field": "documentation_files",
+                    "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
                   }
