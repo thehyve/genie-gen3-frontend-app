@@ -109,7 +109,7 @@
           "cellRenderFunction": "title",
           "params": {
             "fontSize": "lg",
-            "color": "primary",
+            "color": "#000000",
             "fontWeight": 600
           },
           "errorIfNotAvailable": false,
@@ -540,7 +540,7 @@
           "cellRenderFunction": "title",
           "params": {
             "fontSize": "lg",
-            "color": "primary",
+            "color": "#000000",
             "fontWeight": 600
           },
           "errorIfNotAvailable": false,
@@ -991,7 +991,7 @@
           "cellRenderFunction": "title",
           "params": {
             "fontSize": "lg",
-            "color": "primary",
+            "color": "#000000",
             "fontWeight": 600
           },
           "errorIfNotAvailable": false,
