@@ -4,30 +4,6 @@
     "layout": "flex flex-wrap items-center justify-between gap-4",
     "version": "text-primary-contrast"
   },
-  "leftSection": {
-    "columns": [
-      {
-        "rows": [
-          {
-            "Label": {
-              "text": "The Lamp – AACR Project GENIE"
-            }
-          }
-        ]
-      },
-      {
-        "rows": [
-          {
-            "Link": {
-              "href": "/Support",
-              "text": "Support",
-              "className": "text-primary-contrast underline"
-            }
-          }
-        ]
-      }
-    ]
-  },
   "rightSection": {
     "columns": [
       {
