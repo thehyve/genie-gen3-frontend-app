@@ -930,7 +930,7 @@
             ]
           },
           "tagSearchDropdown": {
-            "enabled": true,
+            "enabled": false,
             "collapsibleButtonText": "Category Search",
             "defaultOpen": true,
             "defaultSelectedTags": [
