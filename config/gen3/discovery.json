@@ -201,12 +201,6 @@
                 "header": "Research initiative and award administration",
                 "fields": [
                   {
-                    "field": "research_initiative.project_id",
-                    "contentType": "string",
-                    "label": "Project ID",
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "field": "research_initiative.release",
                     "contentType": "string",
                     "label": "Release",
