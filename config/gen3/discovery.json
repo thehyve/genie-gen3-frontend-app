@@ -276,12 +276,6 @@
                 "header": "Clinical data files",
                 "fields": [
                   {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "field": "clinical_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
@@ -297,12 +291,6 @@
               {
                 "header": "Genomic data files",
                 "fields": [
-                  {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
                   {
                     "field": "genomic_files",
                     "contentType": "dataDownloadList",
@@ -334,12 +322,6 @@
                 "header": "Case list files",
                 "fields": [
                   {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "field": "case_list_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
@@ -356,12 +338,6 @@
                 "header": "cBioPortal metadata files",
                 "fields": [
                   {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "field": "cbioportal_metadata_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
@@ -377,12 +353,6 @@
               {
                 "header": "Documentation files",
                 "fields": [
-                  {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
                   {
                     "field": "documentation_files",
                     "contentType": "dataDownloadList",
@@ -754,12 +724,6 @@
                 "header": "Clinical data files",
                 "fields": [
                   {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "field": "clinical_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
@@ -775,12 +739,6 @@
               {
                 "header": "Genomic data files",
                 "fields": [
-                  {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
                   {
                     "field": "genomic_files",
                     "contentType": "dataDownloadList",
@@ -812,12 +770,6 @@
                 "header": "Case list files",
                 "fields": [
                   {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "field": "case_list_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
@@ -834,12 +786,6 @@
                 "header": "cBioPortal metadata files",
                 "fields": [
                   {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
                     "field": "cbioportal_metadata_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
@@ -855,12 +801,6 @@
               {
                 "header": "Documentation files",
                 "fields": [
-                  {
-                    "field": "release_label",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
                   {
                     "field": "documentation_files",
                     "contentType": "dataDownloadList",
