@@ -20,10 +20,10 @@ export async function proxy(req: NextRequest) {
   const loginStatus = await getLoginStatus(req.headers.get('Cookie') || '');
   const loggedIn = isLoggedIn(loginStatus);
 
-  // Logged in users have no reason to see the Login page: send them to Profile.
+  // Logged in users have no reason to see the Login page: send them to the data.
   if (pathname === '/Login') {
     if (loggedIn) {
-      return NextResponse.redirect(new URL('/Profile', req.url));
+      return NextResponse.redirect(new URL('/Discovery', req.url));
     } else {
       return NextResponse.next();
     }

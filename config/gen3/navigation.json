@@ -40,6 +40,7 @@
       }
     ],
     "loginButtonVisibility": "logoutOnly",
+    "accountLink": false,
     "classNames": {
       "root": "bg-primary-darkest pr-4",
       "login": "text-primary-contrast hover:border-white",
