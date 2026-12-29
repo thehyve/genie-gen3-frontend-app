@@ -112,8 +112,8 @@ const LampLanding = ({ config, loggedIn }: LampLandingProps) => {
               <LoginButton
                 // LoginButtonVisibility.LogoutOnly; the enum is not exported
                 visibility={'logoutOnly' as never}
-                // the logout icon of the navigation bar on the other pages
-                icon={<MdLogout className="pl-1" size="1.55rem" aria-hidden />}
+                // the logout icon of the navigation bar on the other pages, in em to scale with the text
+                icon={<MdLogout className="pl-1" size="1.55em" aria-hidden />}
                 className="text-white border-b-2 border-transparent hover:border-[#50B848] mx-0"
               />
             </span>
@@ -122,7 +122,7 @@ const LampLanding = ({ config, loggedIn }: LampLandingProps) => {
       </header>
       <main className={styles.main}>
         <div className={styles.wordmark}>
-          <LampMark size={64} />
+          <LampMark size={64} className={styles.mark} />
           <span>
             <span className={styles.wordmarkThe}>The</span>{' '}
             <span className={styles.wordmarkLamp}>Lamp</span>

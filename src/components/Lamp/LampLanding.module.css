@@ -1,7 +1,10 @@
 /* The Lamp landing page (AACR concept, December 2026). Navy #050B1E, panel #0B1E42, white text,
    AACR Green #50B848 accent with black text on it (11:1), Arial, focus ring 3px white. */
 
+/* --u is the size of one design pixel: 1px up to a 1440 x 960 window, growing with larger windows
+   to at most 2px, so the page fills a big monitor in proportion instead of staying 1120px wide. */
 .page {
+  --u: clamp(1px, min(100vw / 1440, 100vh / 960), 2px);
   min-height: 100vh;
   background: #050b1e;
   color: #ffffff;
@@ -23,20 +26,20 @@
 }
 
 .header {
-  max-width: 1120px;
+  max-width: calc(1120 * var(--u));
   margin: 0 auto;
-  padding: 24px 32px 8px;
+  padding: calc(24 * var(--u)) calc(32 * var(--u)) calc(8 * var(--u));
   box-sizing: border-box;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: calc(16 * var(--u));
 }
 
 .logo {
   display: block;
-  width: 340px;
+  width: calc(340 * var(--u));
   max-width: 100%;
   height: auto;
 }
@@ -45,8 +48,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 28px;
-  font-size: 16px;
+  gap: calc(28 * var(--u));
+  font-size: calc(16 * var(--u));
 }
 
 .navLink {
@@ -58,25 +61,35 @@
 }
 
 .logout {
-  font-size: 16px;
+  font-size: calc(16 * var(--u));
+}
+
+/* Mantine sets a fixed font size on the button */
+.logout button {
+  font-size: inherit;
 }
 
 .main {
-  max-width: 1120px;
+  max-width: calc(1120 * var(--u));
   margin: 0 auto;
-  padding: 16px 32px 56px;
+  padding: calc(16 * var(--u)) calc(32 * var(--u)) calc(56 * var(--u));
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: calc(28 * var(--u));
 }
 
 .wordmark {
   display: flex;
   align-items: center;
-  gap: 12px;
-  font-size: 30px;
+  gap: calc(12 * var(--u));
+  font-size: calc(30 * var(--u));
   line-height: 1;
+}
+
+.mark {
+  width: calc(64 * var(--u));
+  height: calc(64 * var(--u));
 }
 
 .wordmarkThe {
@@ -90,27 +103,27 @@
 .banner {
   display: block;
   width: 100%;
-  height: 260px;
+  height: calc(260 * var(--u));
   background: #0b1e42;
-  border-radius: 12px;
+  border-radius: calc(12 * var(--u));
 }
 
 .intro {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: calc(14 * var(--u));
 }
 
 .title {
   margin: 0;
-  font-size: 48px;
+  font-size: calc(48 * var(--u));
   line-height: 1.1;
   font-weight: 700;
 }
 
 .tagline {
   margin: 0;
-  font-size: 26px;
+  font-size: calc(26 * var(--u));
   line-height: 1.3;
   font-weight: 700;
   color: #50b848;
@@ -118,19 +131,19 @@
 
 .lead {
   margin: 0;
-  max-width: 760px;
-  font-size: 18px;
+  max-width: calc(760 * var(--u));
+  font-size: calc(18 * var(--u));
   line-height: 1.5;
 }
 
 .page .button {
   display: inline-block;
-  padding: 14px 22px;
-  border-radius: 8px;
+  padding: calc(14 * var(--u)) calc(22 * var(--u));
+  border-radius: calc(8 * var(--u));
   border: 2px solid #50b848;
   background: #50b848;
   color: #000000;
-  font-size: 16px;
+  font-size: calc(16 * var(--u));
   font-weight: 700;
   text-decoration: none;
 }
@@ -144,34 +157,36 @@
 .tiles {
   list-style: none;
   margin: 0;
-  padding: 28px 0 0;
+  padding: calc(28 * var(--u)) 0 0;
   border-top: 1px solid #54585a;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 28px;
+  grid-template-columns: repeat(auto-fit, minmax(calc(200 * var(--u)), 1fr));
+  gap: calc(28 * var(--u));
 }
 
 .tile {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: calc(8 * var(--u));
   text-decoration: none;
 }
 
 .tileIcon {
+  width: calc(28 * var(--u));
+  height: calc(28 * var(--u));
   color: #50b848;
 }
 
 .tileTitle {
   margin: 0;
-  font-size: 20px;
+  font-size: calc(20 * var(--u));
   font-weight: 700;
   text-decoration: underline;
 }
 
 .tileText {
   margin: 0;
-  font-size: 16px;
+  font-size: calc(16 * var(--u));
   line-height: 1.5;
 }
 
