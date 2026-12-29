@@ -16,6 +16,9 @@ module.exports = {
     './src/pages/**/*.{js,ts,jsx,tsx}',
     './src/components/**/*.{js,ts,jsx,tsx}',
     './src/features/**/*.{js,ts,jsx,tsx}',
+    // classNames in the commons config (navigation, footer, login); the config-puller
+    // replaces config/ at pod start, so only classes in the build's own config are compiled
+    './config/**/*.json',
     './node_modules/@gen3/frontend/dist/index/esm/*.js',
     './node_modules/@gen3/workspaces/dist/index/esm/*.js',
   ],

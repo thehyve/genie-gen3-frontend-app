@@ -64,12 +64,34 @@ const WrappedStringCell = (
 };
 
 /**
+ * Emphasised text for the column that names the data set. Styled from the column's params
+ * in discovery.json: fontSize, color, fontWeight (not size: the table overwrites that one).
+ */
+const TitleCell = (
+  { value }: CellRenderFunctionProps,
+  params?: JSONObject,
+) => {
+  const content = isArray(value) ? value.join(', ') : value;
+  return (
+    <Text
+      size={(params?.fontSize as string) ?? 'lg'}
+      c={(params?.color as string) ?? 'primary'}
+      fw={(params?.fontWeight as number) ?? 600}
+      textWrap="pretty"
+    >
+      {content || toString(params?.valueIfNotAvailable)}
+    </Text>
+  );
+};
+
+/**
  * Register custom cell renderers for DiscoveryTable
  */
 export const registerDiscoveryCustomCellRenderers = () => {
   DiscoveryCellRendererFactory.registerCellRendererCatalog({
     string: {
       default: WrappedStringCell,
+      title: TitleCell,
     },
     boolean: {
       LinkedStudyCell,
