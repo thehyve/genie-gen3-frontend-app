@@ -47,7 +47,7 @@
           },
           "tagSearchDropdown": {
             "enabled": true,
-            "collapsibleButtonText": "Category Search",
+            "collapsibleButtonText": "Tag Search",
             "defaultOpen": true,
             "defaultSelectedTags": [
               "Latest"
@@ -514,7 +514,7 @@
           },
           "tagSearchDropdown": {
             "enabled": true,
-            "collapsibleButtonText": "Category Search",
+            "collapsibleButtonText": "Tag Search",
             "defaultOpen": true,
             "defaultSelectedTags": [
               "Latest"
@@ -968,14 +968,11 @@
             ]
           },
           "tagSearchDropdown": {
-            "enabled": false,
-            "collapsibleButtonText": "Category Search",
+            "enabled": true,
+            "collapsibleButtonText": "Tag Search",
             "defaultOpen": true,
-            "defaultSelectedTags": [
-              "Latest"
-            ],
             "categoryTypes": [
-              "release"
+              "access_type"
             ]
           }
         },
