@@ -29,6 +29,18 @@
       "title": "FAQ",
       "description": "Frequently asked questions about AACR Project GENIE",
       "htmlFile": "staticPages/faq.html"
+    },
+    {
+      "path": "/Training",
+      "title": "Training",
+      "description": "Training videos: how to use The Lamp",
+      "htmlFile": "staticPages/training.html"
+    },
+    {
+      "path": "/Support",
+      "title": "Support",
+      "description": "Get help with The Lamp",
+      "htmlFile": "staticPages/support.html"
     }
   ]
 }

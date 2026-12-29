@@ -1,5 +1,11 @@
 {
   "routes": {
+    "/Training": {
+      "loginRequired": false
+    },
+    "/Support": {
+      "loginRequired": false
+    },
     "/user/(.*)": {
       "loginRequired": false
     },

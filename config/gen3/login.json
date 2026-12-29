@@ -1,12 +1,12 @@
 {
   "topContent": [
     {
-      "text": "AACR Project GENIE",
+      "text": "The Lamp",
       "className": "block text-center text-3xl font-bold text-primary leading-tight"
     },
     {
-      "text": "Explore and download data",
-      "className": "block text-center text-base uppercase tracking-wide text-base-contrast mt-2"
+      "text": "Illuminating the path to precision oncology.",
+      "className": "block text-center text-base text-base-contrast mt-2"
     },
     {
       "text": "",

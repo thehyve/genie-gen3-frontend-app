@@ -1,0 +1,60 @@
+<div class="lamp-training">
+  <style>
+    .lamp-training { max-width: 960px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.5; color: #000; font-family: Arial, Helvetica, sans-serif; }
+    .lamp-training h1 { font-size: 2rem; font-weight: 700; color: #0B1E42; margin: 0 0 1rem; }
+    .lamp-training h2 { font-size: 1.5rem; font-weight: 700; color: #0B1E42; margin: 2rem 0 0.5rem; }
+    .lamp-training p { margin: 0 0 1rem; }
+    .lamp-training a { color: #005CAB; text-decoration: underline; }
+    .lamp-training video { display: block; width: 100%; height: auto; background: #050B1E; border-radius: 8px; }
+    .lamp-training .video { margin-bottom: 2.5rem; }
+  </style>
+  <h1>Training</h1>
+  <p>Recorded presentations on AACR Project GENIE data and the GENIE BioPharma Collaborative (BPC). They
+    were made before The Lamp, so they show the data in Synapse and cBioPortal.</p>
+
+  <!--
+    One section per video. The video is a file in the Gen3 data bucket with an indexd record
+    with authz ["/open"], which everyone may read (anonymous policy open_data_reader); fence
+    answers /user/data/download/<GUID>?redirect=true with a presigned S3 URL (valid 1 hour).
+    How to add one: docs/10-gen3.md in aacr-aws-infra, "Training videos".
+
+  <section class="video">
+    <h2>Title of the video</h2>
+    <p>One or two sentences on what the video shows.</p>
+    <video controls preload="metadata" src="/user/data/download/GUID?redirect=true">
+      <track kind="captions" srclang="en" label="English" src="/user/data/download/CAPTIONS-GUID?redirect=true">
+    </video>
+    <p><a href="/user/data/download/GUID?redirect=true">Download the video (MP4)</a></p>
+  </section>
+  -->
+
+  <section class="video">
+    <h2>GENIE data in Synapse and cBioPortal (2024)</h2>
+    <p>A demonstration of finding and exploring AACR Project GENIE data in Synapse and cBioPortal.</p>
+    <video controls preload="metadata" src="/user/data/download/aacr.genie/371516e2-1e89-4feb-9765-061fa9c85ccb?redirect=true"></video>
+    <p><a href="/user/data/download/aacr.genie/371516e2-1e89-4feb-9765-061fa9c85ccb?redirect=true">Download the video (MP4)</a></p>
+  </section>
+
+  <section class="video">
+    <h2>BPC derived variables: overview (July 2020)</h2>
+    <p>An overview of the derived variables in the GENIE BPC clinical data.</p>
+    <video controls preload="metadata" src="/user/data/download/aacr.genie/93a93417-595c-479e-98a7-a164b0424cd3?redirect=true"></video>
+    <p><a href="/user/data/download/aacr.genie/93a93417-595c-479e-98a7-a164b0424cd3?redirect=true">Download the video (MP4)</a></p>
+  </section>
+
+  <section class="video">
+    <h2>BPC clinical dataset: overview (October 2020)</h2>
+    <p>An overview of the GENIE BPC clinical dataset.</p>
+    <video controls preload="metadata" src="/user/data/download/aacr.genie/18487d38-e6ab-46f4-859a-9aa5d5ac5ba5?redirect=true"></video>
+    <p><a href="/user/data/download/aacr.genie/18487d38-e6ab-46f4-859a-9aa5d5ac5ba5?redirect=true">Download the video (MP4)</a></p>
+  </section>
+
+  <section class="video">
+    <h2>BPC NSCLC data in cBioPortal (October 2020)</h2>
+    <p>A demonstration of the GENIE BPC non-small cell lung cancer (NSCLC) data in cBioPortal.</p>
+    <video controls preload="metadata" src="/user/data/download/aacr.genie/44abcce5-8457-4697-b7e8-67faea98a461?redirect=true"></video>
+    <p><a href="/user/data/download/aacr.genie/44abcce5-8457-4697-b7e8-67faea98a461?redirect=true">Download the video (MP4)</a></p>
+  </section>
+
+  <p>Questions? See <a href="/Support">Support</a>.</p>
+</div>

@@ -29,6 +29,13 @@ export async function proxy(req: NextRequest) {
     }
   }
 
+  // The landing page (The Lamp, src/pages/index.tsx) is public. It cannot be a "/" rule in
+  // authz.json: resolveRoute matches keys as path prefixes, so "/" would cover every page, here
+  // and in the static pages' own check.
+  if (pathname === '/') {
+    return NextResponse.next();
+  }
+
   // Public route: not listed in Arborist config
   if (!rule) {
     return NextResponse.next();
