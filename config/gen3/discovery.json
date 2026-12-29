@@ -704,9 +704,21 @@
                     "includeIfNotAvailable": false
                   },
                   {
-                    "field": "research_initiative.first_released",
+                    "field": "research_initiative.pharma_release",
                     "contentType": "string",
-                    "label": "Year data first released",
+                    "label": "Pharma release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.consortium_release",
+                    "contentType": "string",
+                    "label": "Consortium release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.public_release",
+                    "contentType": "string",
+                    "label": "Public release",
                     "includeIfNotAvailable": false
                   }
                 ]
