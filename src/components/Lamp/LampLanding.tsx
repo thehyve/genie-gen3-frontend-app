@@ -42,9 +42,11 @@ export interface LampLandingConfig {
   readonly tiles?: ReadonlyArray<LampTile>;
 }
 
-const isExternal = (href: string) => /^(https?:|mailto:)/.test(href);
+const isWebsite = (href: string) => /^https?:/.test(href);
+const isExternal = (href: string) =>
+  isWebsite(href) || href.startsWith('mailto:');
 
-/** A link: next/link inside the portal, a plain anchor outside it. */
+/** A link: next/link inside the portal, a plain anchor outside it; other websites open in a new tab. */
 const LampAnchor = ({
   href,
   className,
@@ -55,7 +57,13 @@ const LampAnchor = ({
   children: React.ReactNode;
 }) =>
   isExternal(href) ? (
-    <a href={href} className={className}>
+    <a
+      href={href}
+      className={className}
+      {...(isWebsite(href)
+        ? { target: '_blank', rel: 'noopener noreferrer' }
+        : {})}
+    >
       {children}
     </a>
   ) : (

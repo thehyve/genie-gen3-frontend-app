@@ -13,6 +13,8 @@ upstream `develop` (0.13.12) with these open pull requests merged in:
 - uc-cdis/gen3-frontend-framework#984: Discovery search matches whole words, all of them
 - uc-cdis/gen3-frontend-framework#997: the dialog of a finished sower job gets the download link, so its
   Download button works
+- branch `feat/discovery-sort-order` (no pull request yet): `tableConfig.sortOrderField`, the Discovery rows
+  follow the number in each record's `sort_order`
 
 `package.json` refers to it with `file:`; the Dockerfiles copy `vendor/` before `npm ci`. The other
 `@gen3/*` packages come from npm at the same version.

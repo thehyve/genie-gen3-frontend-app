@@ -1,10 +1,10 @@
 /* The Lamp landing page (AACR concept, December 2026). Navy #050B1E, panel #0B1E42, white text,
    AACR Green #50B848 accent with black text on it (11:1), Arial, focus ring 3px white. */
 
-/* --u is the size of one design pixel: 1px up to a 1440 x 960 window, growing with larger windows
-   to at most 2px, so the page fills a big monitor in proportion instead of staying 1120px wide. */
+/* --u is the size of one design pixel of the text, icons and spacing: 1px, and larger on large
+   windows (see the media query at the end). */
 .page {
-  --u: clamp(1px, min(100vw / 1440, 100vh / 960), 2px);
+  --u: 1px;
   min-height: 100vh;
   background: #050b1e;
   color: #ffffff;
@@ -157,8 +157,7 @@
 .tiles {
   list-style: none;
   margin: 0;
-  padding: calc(28 * var(--u)) 0 0;
-  border-top: 1px solid #54585a;
+  padding: 0;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(calc(200 * var(--u)), 1fr));
   gap: calc(28 * var(--u));
@@ -168,6 +167,11 @@
   display: flex;
   flex-direction: column;
   gap: calc(8 * var(--u));
+  height: 100%;
+  box-sizing: border-box;
+  padding: calc(25 * var(--u)) calc(27 * var(--u));
+  background: #0b1e42;
+  border-radius: calc(12 * var(--u));
   text-decoration: none;
 }
 
@@ -188,6 +192,13 @@
   margin: 0;
   font-size: calc(16 * var(--u));
   line-height: 1.5;
+}
+
+/* Too narrow for four tiles beside each other: two by two instead of three and one */
+@media (min-width: 601px) and (max-width: 960px) {
+  .tiles {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 600px) {
@@ -211,5 +222,63 @@
 
   .tagline {
     font-size: 20px;
+  }
+
+  .tiles {
+    gap: 12px;
+  }
+
+  .tile {
+    padding: 16px 20px;
+  }
+}
+
+/* Large windows: a wider page with only slightly larger text, a prominent title, and the
+   remaining height divided over the gaps between the sections. --s is the scale of
+   the width; the other sizes grow from their normal value as --s rises above 1px. */
+@media (min-width: 1800px) and (min-height: 1100px) {
+  .page {
+    --s: min(100vw / 1440, 100vh / 960, 2px);
+    --u: calc(1px + 0.325 * (var(--s) - 1px));
+    display: flex;
+    flex-direction: column;
+  }
+
+  .header,
+  .main {
+    width: 100%;
+    max-width: calc(1120 * var(--s));
+  }
+
+  .main {
+    flex: 1;
+  }
+
+  .wordmark,
+  .intro,
+  .tiles {
+    margin-top: auto;
+  }
+
+  /* high enough for the whole helix, which grows with the width */
+  .banner {
+    height: max(220px, calc(149 * var(--s)));
+  }
+
+  .intro {
+    gap: calc(18 * var(--u));
+  }
+
+  .title {
+    font-size: calc(48px + 58 * (var(--s) - 1px));
+  }
+
+  .tagline {
+    font-size: calc(26px + 26 * (var(--s) - 1px));
+  }
+
+  .lead {
+    max-width: none;
+    font-size: calc(18px + 13 * (var(--s) - 1px));
   }
 }
