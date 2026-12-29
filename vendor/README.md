@@ -15,6 +15,8 @@ upstream `develop` (0.13.12) with these open pull requests merged in:
   Download button works
 - branch `feat/discovery-sort-order` (no pull request yet): `tableConfig.sortOrderField`, the Discovery rows
   follow the number in each record's `sort_order`
+- branch `feat/top-bar-account-link` (no pull request yet): `topBar.accountLink`, `false` shows the user name
+  as plain text instead of a link to the Profile page
 
 `package.json` refers to it with `file:`; the Dockerfiles copy `vendor/` before `npm ci`. The other
 `@gen3/*` packages come from npm at the same version.
