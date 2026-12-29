@@ -313,6 +313,17 @@
                     "includeIfNotAvailable": false
                   }
                 ]
+              },
+              {
+                "header": "Gene panels",
+                "fields": [
+                  {
+                    "field": "gene_panel_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
               }
             ]
           },
@@ -780,6 +791,17 @@
                     "includeIfNotAvailable": false
                   }
                 ]
+              },
+              {
+                "header": "Gene panels",
+                "fields": [
+                  {
+                    "field": "gene_panel_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
               }
             ]
           },
@@ -1169,6 +1191,17 @@
                     "params": {
                       "enableDownloadAllFiles": false
                     },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Gene panels",
+                "fields": [
+                  {
+                    "field": "gene_panel_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
                     "includeIfNotAvailable": false
                   }
                 ]
