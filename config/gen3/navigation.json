@@ -24,18 +24,6 @@
           "root": "text-primary-contrast opacity-100 hover:text-accent-lighter hover:bg-primary-darkest",
           "label": "text-sm"
         }
-      },
-      {
-        "icon": "gen3:profile",
-        "href": "/Profile",
-        "name": "API Access",
-        "tooltip": {
-          "authorized": "Create API keys for programmatic data access, and review your authorization privileges to datasets and services."
-        },
-        "classNames": {
-          "root": "text-primary-contrast opacity-100 hover:text-accent-lighter hover:bg-primary-darkest",
-          "label": "text-sm"
-        }
       }
     ]
   },
