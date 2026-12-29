@@ -4,7 +4,8 @@
     "classNames": {
       "root": "bg-primary border-b border-primary-darkest",
       "logoAndTitlePanel": "pl-4",
-      "navigationPanel": "font-heading"
+      "navigationPanel": "font-heading !flex-grow-0",
+      "buttons": "min-w-32"
     },
     "logo": {
       "src": "/icons/logo-aacr-genie-wide-white.png",
