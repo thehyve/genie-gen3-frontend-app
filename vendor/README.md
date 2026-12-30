@@ -16,6 +16,19 @@ upstream `develop` (0.13.13) with these open pull requests merged in:
 - branch `feat/top-bar-account-link` (no pull request yet): `topBar.accountLink`, `false` shows the user name
   as plain text instead of a link to the Profile page
 
+and these branches, also without a pull request yet:
+
+- Study panel: `feat/study-details-empty-tab-text` (`detailView.emptyTabText`),
+  `feat/study-details-label-transform` (`detailView.labelTransform`), `fix/study-details-link-list-size`,
+  `feat/download-all-max-size` (`exportToWorkspace.maxDownloadAllSize`), `feat/download-all-zip-section`
+  (`params.zipFilenameSection`), `fix/discovery-download-list-narrow` (download buttons on a phone)
+- Discovery table: `feat/discovery-filter-summary` (`tableConfig.showFilterSummary`),
+  `feat/discovery-grow-with-page` (`tableConfig.growWithPage`), `feat/discovery-tag-reset`,
+  `fix/discovery-natural-sort`, `fix/discovery-row-checkboxes` (`tableConfig.selectableRows`),
+  `fix/discovery-row-zone`, `fix/discovery-toolbar-wrap`
+- Pages: `fix/discovery-permalink` (`/Discovery/<id>` opens the tab and panel of the data set),
+  `feat/route-not-found` (`notFound` of a route in `authz.json`), `fix/top-bar-dividers`
+
 `package.json` refers to it with `file:`; the Dockerfiles copy `vendor/` before `npm ci`. The other
 `@gen3/*` packages come from npm at the same version.
 
