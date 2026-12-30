@@ -831,7 +831,7 @@
                     "includeIfNotAvailable": false,
                     "params": {
                       "showFileSize": true,
-                      "zipFilenameSection": "cbioportal-metadata"
+                      "zipFilenameSection": "cbioportal-files"
                     }
                   }
                 ]
