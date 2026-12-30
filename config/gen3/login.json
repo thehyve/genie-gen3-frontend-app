@@ -25,7 +25,7 @@
   "loginProviderExtra": {
     "Consortium login": [
       {
-        "text": "For GENIE consortium members and GENIE staff, with the account from your invitation email.",
+        "text": "For GENIE consortium members, sponsored study teams and GENIE staff, with the account from your invitation email.",
         "className": "block text-center text-sm text-base-contrast mt-3 -mb-3"
       }
     ],
