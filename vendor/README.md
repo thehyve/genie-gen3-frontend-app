@@ -32,9 +32,6 @@ and these branches, also without a pull request yet:
 `package.json` refers to it with `file:`; the Dockerfiles copy `vendor/` before `npm ci`. The other
 `@gen3/*` packages come from npm at the same version.
 
-The present tarball is not from `genie/integration` itself yet, but from the local branch
-`genie/integration-0.13.13`, which is to become it.
-
 Rebuild after a change on the branch:
 
 ```sh
