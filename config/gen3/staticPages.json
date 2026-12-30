@@ -1,36 +1,6 @@
 {
   "pages": [
     {
-      "path": "/WhatIsGenie",
-      "title": "What is AACR Project GENIE | The Lamp",
-      "description": "About AACR Project GENIE, its data releases and its contributing centers",
-      "htmlFile": "staticPages/whatIsGenie.html"
-    },
-    {
-      "path": "/DataGuide",
-      "title": "Data Guide | The Lamp",
-      "description": "The data guide for the current AACR Project GENIE release",
-      "htmlFile": "staticPages/dataGuide.html"
-    },
-    {
-      "path": "/DataAccess",
-      "title": "Data Access | The Lamp",
-      "description": "How to access AACR Project GENIE data",
-      "htmlFile": "staticPages/dataAccess.html"
-    },
-    {
-      "path": "/DataReleases",
-      "title": "Data Releases | The Lamp",
-      "description": "AACR Project GENIE public data releases",
-      "htmlFile": "staticPages/dataReleases.html"
-    },
-    {
-      "path": "/FAQ",
-      "title": "FAQ | The Lamp",
-      "description": "Frequently asked questions about AACR Project GENIE",
-      "htmlFile": "staticPages/faq.html"
-    },
-    {
       "path": "/Training",
       "title": "Training | The Lamp",
       "description": "Training videos: how to use The Lamp",
