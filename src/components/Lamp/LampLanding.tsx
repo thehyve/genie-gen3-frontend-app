@@ -2,7 +2,7 @@ import React from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
 import { LoginButton } from '@gen3/frontend';
-import { MdLogout } from 'react-icons/md';
+import { MdLogout, MdOpenInNew } from 'react-icons/md';
 import LampMark from './LampMark';
 import HelixBanner from './HelixBanner';
 import TileIcon from './TileIcon';
@@ -155,7 +155,16 @@ const LampLanding = ({ config, loggedIn }: LampLandingProps) => {
               <li key={tile.title}>
                 <LampAnchor href={tile.href} className={styles.tile}>
                   <TileIcon name={tile.icon} className={styles.tileIcon} />
-                  <h2 className={styles.tileTitle}>{tile.title}</h2>
+                  <h2 className={styles.tileTitle}>
+                    {tile.title}
+                    {isWebsite(tile.href) ? (
+                      <MdOpenInNew
+                        className={styles.externalIcon}
+                        role="img"
+                        title="(opens in a new tab)"
+                      />
+                    ) : null}
+                  </h2>
                   <p className={styles.tileText}>{tile.text}</p>
                 </LampAnchor>
               </li>

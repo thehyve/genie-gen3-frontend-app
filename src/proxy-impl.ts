@@ -3,11 +3,14 @@ import { NextResponse } from 'next/server';
 import { getRouteConfig } from './lib/auth/arboristConfig';
 import { getLoginStatus, type LoginStatus } from './lib/auth/getLoginStatus';
 import { fetchArboristMapping } from './lib/auth/fetchAuthz';
+import type { AuthorizedRoutesConfig } from '@gen3/frontend/server';
 import {
   checkRuleAccess,
   getAccessToken,
   resolveRoute,
 } from '@gen3/frontend/server';
+
+type RouteRule = AuthorizedRoutesConfig['routes'][string];
 
 function isLoggedIn(loginStatus: LoginStatus) {
   return loginStatus.status === 'issued';
@@ -29,9 +32,7 @@ export async function proxy(req: NextRequest) {
     }
   }
 
-  // The landing page (The Lamp, src/pages/index.tsx) is public. It cannot be a "/" rule in
-  // authz.json: resolveRoute matches keys as path prefixes, so "/" would cover every page, here
-  // and in the static pages' own check.
+  // The landing page (The Lamp, src/pages/index.tsx) is public.
   if (pathname === '/') {
     return NextResponse.next();
   }
@@ -39,6 +40,15 @@ export async function proxy(req: NextRequest) {
   // Public route: not listed in Arborist config
   if (!rule) {
     return NextResponse.next();
+  }
+
+  // "notFound": true in authz.json switches a page off, signed in or not. The "*" rule also has
+  // "loginRequired": true, as the build only lets the proxy see every page with that setting
+  // (scanSitePaths of @gen3/toolsff).
+  if ((rule as RouteRule & { notFound?: boolean }).notFound) {
+    const notFoundUrl = req.nextUrl.clone();
+    notFoundUrl.pathname = '/404';
+    return NextResponse.rewrite(notFoundUrl);
   }
 
   const needsAuthz = Array.isArray(rule.authz) && rule.authz.length > 0;

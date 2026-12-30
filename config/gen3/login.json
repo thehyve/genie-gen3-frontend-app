@@ -1,4 +1,9 @@
 {
+  "headerMetadata": {
+    "title": "Sign in | The Lamp",
+    "content": "Sign in to The Lamp",
+    "key": "lamp-login-page"
+  },
   "topContent": [
     {
       "text": "The Lamp",
@@ -17,10 +22,24 @@
       "className": "block text-center text-base text-base-contrast"
     }
   ],
+  "loginProviderExtra": {
+    "Consortium login": [
+      {
+        "text": "For GENIE consortium members and GENIE staff, with the account from your invitation email.",
+        "className": "block text-center text-sm text-base-contrast mt-3 -mb-3"
+      }
+    ],
+    "Public login": [
+      {
+        "text": "For everyone else, with a Google account.",
+        "className": "block text-center text-sm text-base-contrast mt-3 -mb-3"
+      }
+    ]
+  },
   "bottomContent": [
     {
       "type": "markdown",
-      "text": "Public login currently requires a Google account and requires you to accept the [Data Use Agreement](https://auth.dev.genie.aacr.org/realms/public/dua).\n\nIf you have any questions about access or the registration process, please contact [genie-lamp@aacr.org](mailto:genie-lamp@aacr.org).",
+      "text": "When you first sign in, you accept the [Terms of Use](https://auth.dev.genie.aacr.org/realms/public/dua).\n\nIf you have any questions about access or the registration process, please contact [genie-lamp@aacr.org](mailto:genie-lamp@aacr.org).",
       "className": "text-center text-sm"
     }
   ],

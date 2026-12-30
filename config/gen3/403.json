@@ -1,4 +1,9 @@
 {
+  "headerMetadata": {
+    "title": "Not authorized | The Lamp",
+    "content": "Not authorized",
+    "key": "lamp-403-page"
+  },
   "content": [
     {
       "type": "markdown",
