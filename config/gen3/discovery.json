@@ -381,6 +381,7 @@
             "tabName": "Contributing centers",
             "groups": [
               {
+                "header": "Contributing centers",
                 "fields": [
                   {
                     "field": "contributing_centers",
@@ -868,6 +869,7 @@
             "tabName": "Contributing centers",
             "groups": [
               {
+                "header": "Contributing centers",
                 "fields": [
                   {
                     "field": "contributing_centers",
@@ -1286,6 +1288,7 @@
             "tabName": "Contributing centers",
             "groups": [
               {
+                "header": "Contributing centers",
                 "fields": [
                   {
                     "field": "contributing_centers",
