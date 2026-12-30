@@ -29,9 +29,7 @@ export async function proxy(req: NextRequest) {
     }
   }
 
-  // The landing page (The Lamp, src/pages/index.tsx) is public. It cannot be a "/" rule in
-  // authz.json: resolveRoute matches keys as path prefixes, so "/" would cover every page, here
-  // and in the static pages' own check.
+  // The landing page (The Lamp, src/pages/index.tsx) is public.
   if (pathname === '/') {
     return NextResponse.next();
   }
@@ -39,6 +37,15 @@ export async function proxy(req: NextRequest) {
   // Public route: not listed in Arborist config
   if (!rule) {
     return NextResponse.next();
+  }
+
+  // "notFound": true in authz.json switches a page off, signed in or not. The "*" rule also has
+  // "loginRequired": true, as the build only lets the proxy see every page with that setting
+  // (scanSitePaths of @gen3/toolsff).
+  if (rule.notFound) {
+    const notFoundUrl = req.nextUrl.clone();
+    notFoundUrl.pathname = '/404';
+    return NextResponse.rewrite(notFoundUrl, { status: 404 });
   }
 
   const needsAuthz = Array.isArray(rule.authz) && rule.authz.length > 0;

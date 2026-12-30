@@ -1,8 +1,9 @@
 {
-  "sessionConfig" : {
+  "sessionConfig": {
     "updateSessionTime": 5,
-    "inactiveTimeLimit": 20,
-    "logoutInactiveUsers": false,
-    "monitorWorkspace": true
+    "logoutInactiveUsers": true,
+    "inactiveTimeLimit": 60,
+    "expireWarningMinutes": 5,
+    "monitorWorkspace": false
   }
 }

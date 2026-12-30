@@ -1,6 +1,6 @@
 {
   "headerMetadata": {
-    "title": "The Lamp – AACR Project GENIE",
+    "title": "AACR Project GENIE | The Lamp",
     "content": "Explore the collection of AACR Project GENIE real-world clinico-genomic data",
     "key": "lamp-home-page"
   },
@@ -16,7 +16,7 @@
   "title": "Welcome to The Lamp",
   "tagline": "Illuminating the path to precision oncology.",
   "intro": "Explore the collection of AACR Project GENIE® real-world clinico-genomic data",
-  "signIn": { "text": "Sign in / Register", "href": "/Login" },
+  "signIn": { "text": "Sign in", "href": "/Login" },
   "loggedIn": { "text": "Explore data", "href": "/Discovery" },
   "tiles": [
     { "icon": "learn", "title": "Learn", "text": "About GENIE", "href": "https://aacrgenie.org" },

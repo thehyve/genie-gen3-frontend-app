@@ -12,7 +12,7 @@ interface Props {
 }
 
 // The Lamp's own landing page instead of @gen3/frontend's LandingPage: standalone, without the
-// Gen3 navigation bar and footer. Public through the "/" rule in authz.json.
+// Gen3 navigation bar and footer. Public: src/proxy-impl.ts lets "/" through.
 const Home = ({ config, loggedIn }: Props) => (
   <LampLanding config={config} loggedIn={loggedIn} />
 );

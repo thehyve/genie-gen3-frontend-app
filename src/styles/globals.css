@@ -53,4 +53,22 @@
   padding-left: 0;
 }
 
+/* The phone menu (below 768px) has no classNames hook. Its links are white, as in the navy
+   navigation bar, so its panel gets that navy; the menu button and close button are white. */
+[aria-label='Toggle navigation'] {
+  --burger-color: #FFFFFF;
+}
+.mantine-Drawer-content:has([aria-label='Close Menu']),
+.mantine-Drawer-content:has([aria-label='Close Menu']) .mantine-Drawer-header {
+  background-color: #0B1E42;
+}
+[aria-label='Close Menu'],
+[aria-label='Close Menu']:hover {
+  color: #FFFFFF;
+  background-color: transparent;
+}
+.mantine-Drawer-content:has([aria-label='Close Menu']) .mantine-Drawer-body > [data-current] {
+  background-color: #050B1E;
+}
+
 @tailwind variants;
