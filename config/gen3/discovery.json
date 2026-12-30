@@ -191,7 +191,6 @@
       },
       "detailView": {
         "headerField": "full_name",
-        "subHeaderField": "short_description",
         "labelTransform": "none",
         "emptyTabText": "Not available for this data set.",
         "tabs": [
@@ -449,12 +448,7 @@
                     "field": "terms_of_use",
                     "contentType": "linkList",
                     "includeLabel": false,
-                    "valueIfNotAvailable": [
-                      {
-                        "title": "Terms of Use",
-                        "link": "https://auth.dev.genie.aacr.org/realms/public/dua"
-                      }
-                    ]
+                    "includeIfNotAvailable": false
                   }
                 ]
               },
@@ -650,7 +644,6 @@
       },
       "detailView": {
         "headerField": "full_name",
-        "subHeaderField": "short_description",
         "labelTransform": "none",
         "emptyTabText": "Not available for this data set.",
         "tabs": [
@@ -935,12 +928,7 @@
                     "field": "terms_of_use",
                     "contentType": "linkList",
                     "includeLabel": false,
-                    "valueIfNotAvailable": [
-                      {
-                        "title": "Terms of Use",
-                        "link": "https://auth.dev.genie.aacr.org/realms/public/dua"
-                      }
-                    ]
+                    "includeIfNotAvailable": false
                   }
                 ]
               },
@@ -1132,7 +1120,6 @@
       },
       "detailView": {
         "headerField": "full_name",
-        "subHeaderField": "short_description",
         "labelTransform": "none",
         "emptyTabText": "Not available for this data set.",
         "tabs": [
@@ -1340,12 +1327,18 @@
                     "field": "terms_of_use",
                     "contentType": "linkList",
                     "includeLabel": false,
-                    "valueIfNotAvailable": [
-                      {
-                        "title": "Terms of Use",
-                        "link": "https://auth.dev.genie.aacr.org/realms/public/dua"
-                      }
-                    ]
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "License",
+                "fields": [
+                  {
+                    "field": "license",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
                   }
                 ]
               }
