@@ -268,7 +268,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "clinical-data"
                     }
                   }
                 ]
@@ -286,7 +287,8 @@
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "genomic-data"
                     },
                     "includeIfNotAvailable": false
                   }
@@ -301,7 +303,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "gene-panels"
                     }
                   }
                 ]
@@ -320,7 +323,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "case-lists"
                     }
                   }
                 ]
@@ -339,7 +343,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "cbioportal-metadata"
                     }
                   }
                 ]
@@ -364,7 +369,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "documentation"
                     }
                   }
                 ]
@@ -729,7 +735,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "release-files"
                     }
                   }
                 ]
@@ -748,7 +755,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "clinical-data"
                     }
                   }
                 ]
@@ -766,7 +774,8 @@
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "genomic-data"
                     },
                     "includeIfNotAvailable": false
                   }
@@ -781,7 +790,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "gene-panels"
                     }
                   }
                 ]
@@ -800,7 +810,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "case-lists"
                     }
                   }
                 ]
@@ -819,7 +830,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "cbioportal-metadata"
                     }
                   }
                 ]
@@ -844,7 +856,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "documentation"
                     }
                   }
                 ]
@@ -1146,7 +1159,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "release-files"
                     }
                   }
                 ]
@@ -1165,7 +1179,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "clinical-data"
                     }
                   }
                 ]
@@ -1183,7 +1198,8 @@
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "genomic-data"
                     },
                     "includeIfNotAvailable": false
                   }
@@ -1198,7 +1214,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "gene-panels"
                     }
                   }
                 ]
@@ -1217,7 +1234,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "case-lists"
                     }
                   }
                 ]
@@ -1235,7 +1253,8 @@
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "other-files"
                     },
                     "includeIfNotAvailable": false
                   }
@@ -1255,7 +1274,8 @@
                     "includeLabel": false,
                     "includeIfNotAvailable": false,
                     "params": {
-                      "showFileSize": true
+                      "showFileSize": true,
+                      "zipFilenameSection": "documentation"
                     }
                   }
                 ]

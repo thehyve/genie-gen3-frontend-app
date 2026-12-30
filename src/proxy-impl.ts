@@ -48,7 +48,7 @@ export async function proxy(req: NextRequest) {
   if ((rule as RouteRule & { notFound?: boolean }).notFound) {
     const notFoundUrl = req.nextUrl.clone();
     notFoundUrl.pathname = '/404';
-    return NextResponse.rewrite(notFoundUrl);
+    return NextResponse.rewrite(notFoundUrl, { status: 404 });
   }
 
   const needsAuthz = Array.isArray(rule.authz) && rule.authz.length > 0;
