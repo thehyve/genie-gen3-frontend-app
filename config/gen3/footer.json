@@ -1,5 +1,7 @@
 {
+  "showVersion": false,
   "classNames": {
+    "mode": "replace",
     "root": "bg-primary-darkest text-primary-contrast px-8 py-4",
     "layout": "flex flex-wrap items-center justify-end gap-4",
     "version": "text-primary-contrast"

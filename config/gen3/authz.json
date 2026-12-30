@@ -1,5 +1,8 @@
 {
   "routes": {
+    "/Discovery": {
+      "loginRequired": true
+    },
     "/Training": {
       "loginRequired": false
     },
@@ -9,7 +12,17 @@
     "/user/(.*)": {
       "loginRequired": false
     },
+    "/401": {
+      "loginRequired": false
+    },
+    "/403": {
+      "loginRequired": false
+    },
+    "/404": {
+      "loginRequired": false
+    },
     "*": {
+      "notFound": true,
       "loginRequired": true
     }
   }

@@ -188,6 +188,14 @@
   text-decoration: underline;
 }
 
+.externalIcon {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  margin-left: 0.35em;
+  vertical-align: -0.1em;
+}
+
 .tileText {
   margin: 0;
   font-size: calc(16 * var(--u));
