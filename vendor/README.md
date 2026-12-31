@@ -22,7 +22,7 @@ and these branches, also without a pull request yet:
   `feat/study-details-label-transform` (`detailView.labelTransform`), `fix/study-details-link-list-size`,
   `feat/download-all-max-size` (`exportToWorkspace.maxDownloadAllSize`), `feat/download-all-zip-section`
   (`params.zipFilenameSection`), `fix/discovery-download-list-narrow` (download buttons on a phone)
-- Discovery table: `feat/discovery-filter-summary` (`tableConfig.showFilterSummary`),
+- Discovery table: `feat/discovery-filter-summary` (`tableConfig.showFilterSummary`; on every tab since `feat/lamp-review-2`),
   `feat/discovery-grow-with-page` (`tableConfig.growWithPage`), `feat/discovery-tag-reset`,
   `fix/discovery-natural-sort`, `fix/discovery-row-checkboxes` (`tableConfig.selectableRows`),
   `fix/discovery-row-zone`, `fix/discovery-toolbar-wrap`, `feat/lamp-review-2` (`nameSingular` of an aggregation,
