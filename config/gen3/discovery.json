@@ -598,7 +598,7 @@
         },
         {
           "name": "Description",
-          "field": "study_description",
+          "field": "short_description",
           "contentType": "string",
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a",
