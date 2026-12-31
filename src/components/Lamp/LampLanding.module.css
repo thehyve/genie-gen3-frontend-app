@@ -76,6 +76,16 @@
   margin-top: auto;
 }
 
+/* The bar of the footer has the full width; its content stays in the box of the header and the
+   page, whose padding is 32 on both sides. Its last logo has 8px of padding of its own. */
+.footerContent {
+  position: relative;
+  left: 8px;
+  width: 100%;
+  max-width: calc((1120 - 64) * var(--u));
+  margin: 0 auto;
+}
+
 .main {
   width: 100%;
   max-width: calc(1120 * var(--u));
@@ -261,6 +271,10 @@
   .header,
   .main {
     max-width: calc(1120 * var(--s));
+  }
+
+  .footerContent {
+    max-width: calc(1120 * var(--s) - 64 * var(--u));
   }
 
   .main {
