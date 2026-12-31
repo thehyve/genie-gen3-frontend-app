@@ -40,7 +40,7 @@
     "@fontsource/poppins": "^5.2.7",
     "@fontsource/source-sans-pro": "^5.2.5",
     "@gen3/core": "0.13.13",
-    "@gen3/frontend": "file:vendor/gen3-frontend-0.13.13-genie-c0ed7971.tgz",
+    "@gen3/frontend": "file:vendor/gen3-frontend-0.13.13-genie-8304889b.tgz",
     "@gen3/workspaces": "0.13.13",
     "@mantine/core": "^9.6.2",
     "@mantine/dates": "^9.6.2",
