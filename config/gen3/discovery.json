@@ -62,6 +62,9 @@
             "defaultSelectedTags": [
               "Latest"
             ],
+            "alsoMatches": {
+              "Latest": ["Featured"]
+            },
             "categoryTypes": [
               "release",
               "access_type"
@@ -157,6 +160,10 @@
             "name": "release",
             "color": "#0B1E42",
             "display": true
+          },
+          {
+            "name": "release_status",
+            "display": false
           },
           {
             "name": "Access",
