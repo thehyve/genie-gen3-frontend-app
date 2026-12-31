@@ -174,7 +174,15 @@ const LampLanding = ({ config, loggedIn, footerProps }: LampLandingProps) => {
         ) : null}
       </main>
       <div className={styles.footer}>
-        <Footer {...footerProps} />
+        <Footer
+          {...footerProps}
+          classNames={
+            {
+              ...footerProps.classNames,
+              layout: `${footerProps.classNames?.layout ?? ''} ${styles.footerContent}`,
+            } as FooterProps['classNames']
+          }
+        />
       </div>
     </div>
   );
