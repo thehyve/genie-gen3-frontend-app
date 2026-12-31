@@ -62,9 +62,6 @@
             "defaultSelectedTags": [
               "Latest"
             ],
-            "alsoMatches": {
-              "Latest": ["Featured"]
-            },
             "categoryTypes": [
               "release",
               "access_type"
