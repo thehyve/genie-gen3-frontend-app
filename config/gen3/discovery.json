@@ -62,9 +62,6 @@
             "defaultSelectedTags": [
               "Latest"
             ],
-            "alsoMatches": {
-              "Latest": ["Featured"]
-            },
             "categoryTypes": [
               "release",
               "access_type"
@@ -601,7 +598,7 @@
         },
         {
           "name": "Description",
-          "field": "short_description",
+          "field": "study_description",
           "contentType": "string",
           "errorIfNotAvailable": false,
           "valueIfNotAvailable": "n/a",
