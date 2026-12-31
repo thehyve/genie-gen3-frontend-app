@@ -1153,6 +1153,35 @@
                 ]
               },
               {
+                "header": "Release details",
+                "fields": [
+                  {
+                    "field": "research_initiative.sponsor",
+                    "contentType": "string",
+                    "label": "Sponsor",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.access",
+                    "contentType": "string",
+                    "label": "Access",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.final_data_delivery",
+                    "contentType": "string",
+                    "label": "Final data delivery",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.public_release",
+                    "contentType": "string",
+                    "label": "Public release",
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
                 "header": "Release downloads",
                 "fields": [
                   {
@@ -1245,18 +1274,18 @@
             ]
           },
           {
-            "tabName": "Other files",
+            "tabName": "cBioPortal files",
             "groups": [
               {
-                "header": "Other files",
+                "header": "cBioPortal files",
                 "fields": [
                   {
-                    "field": "other_files",
+                    "field": "cbioportal_metadata_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "params": {
                       "showFileSize": true,
-                      "zipFilenameSection": "other-files"
+                      "zipFilenameSection": "cbioportal-files"
                     },
                     "includeIfNotAvailable": false
                   }
