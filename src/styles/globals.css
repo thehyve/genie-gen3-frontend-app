@@ -82,4 +82,10 @@
   }
 }
 
+/* The table keeps each cell on one line. Chromium wraps the text in it all the same; Firefox doesn't, and
+   then a description runs off the screen. */
+.mrt-table td {
+  white-space: normal;
+}
+
 @tailwind variants;
