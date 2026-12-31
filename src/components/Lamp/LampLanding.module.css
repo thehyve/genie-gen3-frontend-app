@@ -9,6 +9,8 @@
   background: #050b1e;
   color: #ffffff;
   font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
 }
 
 .page a {
@@ -26,6 +28,7 @@
 }
 
 .header {
+  width: 100%;
   max-width: calc(1120 * var(--u));
   margin: 0 auto;
   padding: calc(24 * var(--u)) calc(32 * var(--u)) calc(8 * var(--u));
@@ -69,7 +72,12 @@
   font-size: inherit;
 }
 
+.footer {
+  margin-top: auto;
+}
+
 .main {
+  width: 100%;
   max-width: calc(1120 * var(--u));
   margin: 0 auto;
   padding: calc(16 * var(--u)) calc(32 * var(--u)) calc(56 * var(--u));
@@ -248,13 +256,10 @@
   .page {
     --s: min(100vw / 1440, 100vh / 960, 2px);
     --u: calc(1px + 0.325 * (var(--s) - 1px));
-    display: flex;
-    flex-direction: column;
   }
 
   .header,
   .main {
-    width: 100%;
     max-width: calc(1120 * var(--s));
   }
 
