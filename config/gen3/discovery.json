@@ -4,6 +4,7 @@
     "content": "The data sets of AACR Project GENIE",
     "key": "lamp-data-page"
   },
+  "studyNotLoadedMessage": "Unable to load the details for this data set. It may not exist or you may not have access to it.",
   "metadataConfig": [
     {
       "label": "Main GENIE Registry",
@@ -102,6 +103,7 @@
       "aggregations": [
         {
           "name": "Data sets",
+          "nameSingular": "Data set",
           "field": "short_name",
           "type": "count"
         }
@@ -253,6 +255,17 @@
                     "includeIfNotAvailable": false
                   }
                 ]
+              },
+              {
+                "header": "Terms of Use",
+                "fields": [
+                  {
+                    "field": "terms_of_use",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
               }
             ]
           },
@@ -332,10 +345,10 @@
             ]
           },
           {
-            "tabName": "cBioPortal metadata",
+            "tabName": "cBioPortal files",
             "groups": [
               {
-                "header": "cBioPortal metadata files",
+                "header": "cBioPortal files",
                 "fields": [
                   {
                     "field": "cbioportal_metadata_files",
@@ -344,7 +357,7 @@
                     "includeIfNotAvailable": false,
                     "params": {
                       "showFileSize": true,
-                      "zipFilenameSection": "cbioportal-metadata"
+                      "zipFilenameSection": "cbioportal-files"
                     }
                   }
                 ]
@@ -448,12 +461,6 @@
                   {
                     "field": "data_use_acknowledgment",
                     "contentType": "string",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "terms_of_use",
-                    "contentType": "linkList",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
                   }
@@ -562,6 +569,7 @@
       "aggregations": [
         {
           "name": "Data sets",
+          "nameSingular": "Data set",
           "field": "short_name",
           "type": "count"
         }
@@ -741,6 +749,17 @@
                     }
                   }
                 ]
+              },
+              {
+                "header": "Terms of Use",
+                "fields": [
+                  {
+                    "field": "terms_of_use",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
               }
             ]
           },
@@ -938,12 +957,6 @@
                     "contentType": "string",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "terms_of_use",
-                    "contentType": "linkList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
                   }
                 ]
               },
@@ -1046,6 +1059,7 @@
       "aggregations": [
         {
           "name": "Data sets",
+          "nameSingular": "Data set",
           "field": "short_name",
           "type": "count"
         }
@@ -1193,6 +1207,17 @@
                       "showFileSize": true,
                       "zipFilenameSection": "release-files"
                     }
+                  }
+                ]
+              },
+              {
+                "header": "Terms of Use",
+                "fields": [
+                  {
+                    "field": "terms_of_use",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
                   }
                 ]
               }
@@ -1372,12 +1397,6 @@
                   {
                     "field": "data_use_acknowledgment",
                     "contentType": "string",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "terms_of_use",
-                    "contentType": "linkList",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
                   }
