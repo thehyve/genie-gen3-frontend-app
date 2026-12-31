@@ -33,6 +33,15 @@
       {
         "rows": [
           {
+            "Label": {
+              "text": "|"
+            }
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
             "Icon": {
               "logo": "/icons/gen3.png",
               "width": 65,
