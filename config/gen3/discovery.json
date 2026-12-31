@@ -4,6 +4,7 @@
     "content": "The data sets of AACR Project GENIE",
     "key": "lamp-data-page"
   },
+  "studyNotLoadedMessage": "Unable to load the details for this data set. It may not exist or you may not have access to it.",
   "metadataConfig": [
     {
       "label": "Main GENIE Registry",
@@ -61,6 +62,9 @@
             "defaultSelectedTags": [
               "Latest"
             ],
+            "alsoMatches": {
+              "Latest": ["Featured"]
+            },
             "categoryTypes": [
               "release",
               "access_type"
@@ -102,6 +106,7 @@
       "aggregations": [
         {
           "name": "Data sets",
+          "nameSingular": "Data set",
           "field": "short_name",
           "type": "count"
         }
@@ -155,6 +160,10 @@
             "name": "release",
             "color": "#0B1E42",
             "display": true
+          },
+          {
+            "name": "release_status",
+            "display": false
           },
           {
             "name": "Access",
@@ -253,492 +262,15 @@
                     "includeIfNotAvailable": false
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "tabName": "Clinical data",
-            "groups": [
-              {
-                "header": "Clinical data files",
-                "fields": [
-                  {
-                    "field": "clinical_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false,
-                    "params": {
-                      "showFileSize": true,
-                      "zipFilenameSection": "clinical-data"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Genomic data",
-            "groups": [
-              {
-                "header": "Genomic data files",
-                "fields": [
-                  {
-                    "field": "genomic_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "params": {
-                      "showFileSize": true,
-                      "zipFilenameSection": "genomic-data"
-                    },
-                    "includeIfNotAvailable": false
-                  }
-                ]
               },
               {
-                "header": "Gene panels",
+                "header": "Terms of Use",
                 "fields": [
-                  {
-                    "field": "gene_panel_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false,
-                    "params": {
-                      "showFileSize": true,
-                      "zipFilenameSection": "gene-panels"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Case lists",
-            "groups": [
-              {
-                "header": "Case list files",
-                "fields": [
-                  {
-                    "field": "case_list_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false,
-                    "params": {
-                      "showFileSize": true,
-                      "zipFilenameSection": "case-lists"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "cBioPortal metadata",
-            "groups": [
-              {
-                "header": "cBioPortal metadata files",
-                "fields": [
-                  {
-                    "field": "cbioportal_metadata_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false,
-                    "params": {
-                      "showFileSize": true,
-                      "zipFilenameSection": "cbioportal-metadata"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Documentation",
-            "groups": [
-              {
-                "header": "Documentation files",
-                "fields": [
-                  {
-                    "field": "data_access_notice",
-                    "contentType": "paragraphs",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "documentation_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false,
-                    "params": {
-                      "showFileSize": true,
-                      "zipFilenameSection": "documentation"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Contributing centers",
-            "groups": [
-              {
-                "header": "Contributing centers",
-                "fields": [
-                  {
-                    "field": "contributing_centers",
-                    "contentType": "table",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false,
-                    "params": {
-                      "columns": [
-                        {
-                          "field": "center",
-                          "label": "Center"
-                        },
-                        {
-                          "field": "abbreviation",
-                          "label": "Abbreviation"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "tabName": "Cite",
-            "groups": [
-              {
-                "header": "Dataset DOI",
-                "fields": [
-                  {
-                    "field": "doi",
-                    "contentType": "link",
-                    "label": "DOI",
-                    "includeIfNotAvailable": false,
-                    "includeLabel": false
-                  }
-                ]
-              },
-              {
-                "header": "Recommended citation",
-                "fields": [
-                  {
-                    "field": "citation",
-                    "contentType": "block",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "Associated publications",
-                "fields": [
-                  {
-                    "field": "publications",
-                    "contentType": "linkList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "Data use acknowledgment",
-                "fields": [
-                  {
-                    "field": "data_use_acknowledgment",
-                    "contentType": "string",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  },
                   {
                     "field": "terms_of_use",
                     "contentType": "linkList",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "License",
-                "fields": [
-                  {
-                    "field": "license",
-                    "contentType": "block",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "BPC",
-      "guidType": "discovery_metadata_bpc",
-      "exportToWorkspace": {
-        "enableDownloadManifest": false,
-        "downloadManifestButtonText": "Download Manifest",
-        "maxDownloadAllSize": 250000000
-      },
-      "tableConfig": {
-        "selectableRows": false,
-        "expandableRows": true,
-        "showFilterSummary": true,
-        "growWithPage": true
-      },
-      "features": {
-        "itemLoader": "MDSAllLocal",
-        "tagsColumn": {
-          "enabled": true
-        },
-        "tagsInDescription": {
-          "enabled": true
-        },
-        "exportToWorkspace": {
-          "enabled": false
-        },
-        "pageTitle": {
-          "enabled": true,
-          "title": "Genie Datasets"
-        },
-        "search": {
-          "searchBar": {
-            "enabled": true,
-            "inputSubtitle": "Search data sets by keywords and tags",
-            "searchableTextFields": [
-              "study_description",
-              "_unique_id",
-              "full_name"
-            ]
-          },
-          "tagSearchDropdown": {
-            "enabled": true,
-            "collapsibleButtonText": "Filters",
-            "defaultOpen": true,
-            "defaultSelectedTags": [
-              "Latest"
-            ],
-            "categoryTypes": [
-              "release",
-              "access_type"
-            ]
-          }
-        },
-        "authorization": {
-          "enabled": true,
-          "columnTooltip": "Filter by data access",
-          "supportedValues": {
-            "accessible": {
-              "enabled": true,
-              "menuText": "Available"
-            },
-            "unaccessible": {
-              "enabled": false,
-              "menuText": "Not Accessible"
-            },
-            "pending": {
-              "enabled": true,
-              "menuText": "Pending"
-            },
-            "notAvailable": {
-              "enabled": true,
-              "menuText": "Not Available"
-            }
-          }
-        },
-        "exportFromDiscovery": {
-          "enabled": false,
-          "buttons": [],
-          "exportDataFields": {
-            "dataObjectField": "release_files",
-            "datasetIdField": "guid",
-            "dataObjectIdField": "object_id"
-          }
-        }
-      },
-      "aggregations": [
-        {
-          "name": "Data sets",
-          "field": "short_name",
-          "type": "count"
-        }
-      ],
-      "tagSelector": {
-        "showTagCategoryNames": true
-      },
-      "studies": [],
-      "studyColumns": [
-        {
-          "name": "Data set",
-          "field": "short_name",
-          "contentType": "string",
-          "cellRenderFunction": "title",
-          "params": {
-            "fontSize": "lg",
-            "color": "#000000",
-            "fontWeight": 600
-          },
-          "errorIfNotAvailable": false,
-          "valueIfNotAvailable": "n/a"
-        },
-        {
-          "name": "Description",
-          "field": "short_description",
-          "contentType": "string",
-          "errorIfNotAvailable": false,
-          "valueIfNotAvailable": "n/a",
-          "sortable": false
-        }
-      ],
-      "studyPreviewField": {
-        "name": "Project Description",
-        "field": "description",
-        "contentType": "string",
-        "includeName": true,
-        "includeIfNotAvailable": false,
-        "valueIfNotAvailable": "No summary has been provided for this study."
-      },
-      "tagsDisplayName": "Project Filters",
-      "tagColumnWidth": "500px",
-      "minimalFieldMapping": {
-        "authzField": "authz",
-        "tagsListFieldName": "tags",
-        "dataAvailabilityField": "data_availability",
-        "uid": "guid"
-      },
-      "tags": {
-        "tagCategories": [
-          {
-            "name": "release",
-            "color": "#0B1E42",
-            "display": true
-          },
-          {
-            "name": "Access",
-            "color": "#982568",
-            "display": true
-          },
-          {
-            "name": "disease",
-            "color": "#712B13",
-            "display": true
-          },
-          {
-            "name": "data_type",
-            "color": "#3C3489",
-            "display": true
-          },
-          {
-            "name": "study_design",
-            "color": "#0C447C",
-            "display": true
-          },
-          {
-            "name": "access_type",
-            "color": "#27500A",
-            "display": true
-          },
-          {
-            "name": "privacy",
-            "color": "#085041",
-            "display": true
-          }
-        ],
-        "showUnknownTags": true
-      },
-      "detailView": {
-        "headerField": "full_name",
-        "labelTransform": "none",
-        "emptyTabText": "Not available for this data set.",
-        "tabs": [
-          {
-            "tabName": "Summary",
-            "groups": [
-              {
-                "header": "Study description",
-                "fields": [
-                  {
-                    "field": "study_description",
-                    "contentType": "paragraphs",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "Release details",
-                "fields": [
-                  {
-                    "field": "research_initiative.project_id",
-                    "contentType": "string",
-                    "label": "Project ID",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "research_initiative.release",
-                    "contentType": "string",
-                    "label": "Release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "doi",
-                    "contentType": "link",
-                    "label": "DOI",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "research_initiative.consortium",
-                    "contentType": "string",
-                    "label": "Consortium / program",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "research_initiative.coordinating_institution",
-                    "contentType": "string",
-                    "label": "Coordinating institution",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "research_initiative.statistical_coordinating_center",
-                    "contentType": "string",
-                    "label": "Statistical coordinating center",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "research_initiative.pharma_release",
-                    "contentType": "string",
-                    "label": "Pharma release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "research_initiative.consortium_release",
-                    "contentType": "string",
-                    "label": "Consortium release",
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "research_initiative.public_release",
-                    "contentType": "string",
-                    "label": "Public release",
-                    "includeIfNotAvailable": false
-                  }
-                ]
-              },
-              {
-                "header": "Release downloads",
-                "fields": [
-                  {
-                    "field": "release_files",
-                    "contentType": "dataDownloadList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false,
-                    "params": {
-                      "showFileSize": true,
-                      "zipFilenameSection": "release-files"
-                    }
                   }
                 ]
               }
@@ -938,12 +470,6 @@
                     "contentType": "string",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "terms_of_use",
-                    "contentType": "linkList",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
                   }
                 ]
               },
@@ -964,8 +490,8 @@
       }
     },
     {
-      "label": "Sponsored Studies",
-      "guidType": "discovery_metadata_sponsored",
+      "label": "BPC",
+      "guidType": "discovery_metadata_bpc",
       "exportToWorkspace": {
         "enableDownloadManifest": false,
         "downloadManifestButtonText": "Download Manifest",
@@ -1006,7 +532,11 @@
             "enabled": true,
             "collapsibleButtonText": "Filters",
             "defaultOpen": true,
+            "defaultSelectedTags": [
+              "Latest"
+            ],
             "categoryTypes": [
+              "release",
               "access_type"
             ]
           }
@@ -1046,6 +576,7 @@
       "aggregations": [
         {
           "name": "Data sets",
+          "nameSingular": "Data set",
           "field": "short_name",
           "type": "count"
         }
@@ -1153,6 +684,65 @@
                 ]
               },
               {
+                "header": "Release details",
+                "fields": [
+                  {
+                    "field": "research_initiative.project_id",
+                    "contentType": "string",
+                    "label": "Project ID",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.release",
+                    "contentType": "string",
+                    "label": "Release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "doi",
+                    "contentType": "link",
+                    "label": "DOI",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.consortium",
+                    "contentType": "string",
+                    "label": "Consortium / program",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.coordinating_institution",
+                    "contentType": "string",
+                    "label": "Coordinating institution",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.statistical_coordinating_center",
+                    "contentType": "string",
+                    "label": "Statistical coordinating center",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.pharma_release",
+                    "contentType": "string",
+                    "label": "Pharma release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.consortium_release",
+                    "contentType": "string",
+                    "label": "Consortium release",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.public_release",
+                    "contentType": "string",
+                    "label": "Public release",
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
                 "header": "Release downloads",
                 "fields": [
                   {
@@ -1164,6 +754,17 @@
                       "showFileSize": true,
                       "zipFilenameSection": "release-files"
                     }
+                  }
+                ]
+              },
+              {
+                "header": "Terms of Use",
+                "fields": [
+                  {
+                    "field": "terms_of_use",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
                   }
                 ]
               }
@@ -1245,18 +846,478 @@
             ]
           },
           {
-            "tabName": "Other files",
+            "tabName": "cBioPortal files",
             "groups": [
               {
-                "header": "Other files",
+                "header": "cBioPortal files",
                 "fields": [
                   {
-                    "field": "other_files",
+                    "field": "cbioportal_metadata_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false,
+                    "params": {
+                      "showFileSize": true,
+                      "zipFilenameSection": "cbioportal-files"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Documentation",
+            "groups": [
+              {
+                "header": "Documentation files",
+                "fields": [
+                  {
+                    "field": "data_access_notice",
+                    "contentType": "paragraphs",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "documentation_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false,
+                    "params": {
+                      "showFileSize": true,
+                      "zipFilenameSection": "documentation"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Contributing centers",
+            "groups": [
+              {
+                "header": "Contributing centers",
+                "fields": [
+                  {
+                    "field": "contributing_centers",
+                    "contentType": "table",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false,
+                    "params": {
+                      "columns": [
+                        {
+                          "field": "center",
+                          "label": "Center"
+                        },
+                        {
+                          "field": "abbreviation",
+                          "label": "Abbreviation"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Cite",
+            "groups": [
+              {
+                "header": "Dataset DOI",
+                "fields": [
+                  {
+                    "field": "doi",
+                    "contentType": "link",
+                    "label": "DOI",
+                    "includeIfNotAvailable": false,
+                    "includeLabel": false
+                  }
+                ]
+              },
+              {
+                "header": "Recommended citation",
+                "fields": [
+                  {
+                    "field": "citation",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Associated publications",
+                "fields": [
+                  {
+                    "field": "publications",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Data use acknowledgment",
+                "fields": [
+                  {
+                    "field": "data_use_acknowledgment",
+                    "contentType": "string",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "License",
+                "fields": [
+                  {
+                    "field": "license",
+                    "contentType": "block",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Sponsored Studies",
+      "guidType": "discovery_metadata_sponsored",
+      "exportToWorkspace": {
+        "enableDownloadManifest": false,
+        "downloadManifestButtonText": "Download Manifest",
+        "maxDownloadAllSize": 250000000
+      },
+      "tableConfig": {
+        "selectableRows": false,
+        "expandableRows": true,
+        "showFilterSummary": true,
+        "growWithPage": true
+      },
+      "features": {
+        "itemLoader": "MDSAllLocal",
+        "tagsColumn": {
+          "enabled": true
+        },
+        "tagsInDescription": {
+          "enabled": true
+        },
+        "exportToWorkspace": {
+          "enabled": false
+        },
+        "pageTitle": {
+          "enabled": true,
+          "title": "Genie Datasets"
+        },
+        "search": {
+          "searchBar": {
+            "enabled": true,
+            "inputSubtitle": "Search data sets by keywords and tags",
+            "searchableTextFields": [
+              "study_description",
+              "_unique_id",
+              "full_name"
+            ]
+          },
+          "tagSearchDropdown": {
+            "enabled": true,
+            "collapsibleButtonText": "Filters",
+            "defaultOpen": true,
+            "categoryTypes": [
+              "access_type"
+            ]
+          }
+        },
+        "authorization": {
+          "enabled": true,
+          "columnTooltip": "Filter by data access",
+          "supportedValues": {
+            "accessible": {
+              "enabled": true,
+              "menuText": "Available"
+            },
+            "unaccessible": {
+              "enabled": false,
+              "menuText": "Not Accessible"
+            },
+            "pending": {
+              "enabled": true,
+              "menuText": "Pending"
+            },
+            "notAvailable": {
+              "enabled": true,
+              "menuText": "Not Available"
+            }
+          }
+        },
+        "exportFromDiscovery": {
+          "enabled": false,
+          "buttons": [],
+          "exportDataFields": {
+            "dataObjectField": "release_files",
+            "datasetIdField": "guid",
+            "dataObjectIdField": "object_id"
+          }
+        }
+      },
+      "aggregations": [
+        {
+          "name": "Data sets",
+          "nameSingular": "Data set",
+          "field": "short_name",
+          "type": "count"
+        }
+      ],
+      "tagSelector": {
+        "showTagCategoryNames": true
+      },
+      "studies": [],
+      "studyColumns": [
+        {
+          "name": "Data set",
+          "field": "short_name",
+          "contentType": "string",
+          "cellRenderFunction": "title",
+          "params": {
+            "fontSize": "lg",
+            "color": "#000000",
+            "fontWeight": 600
+          },
+          "errorIfNotAvailable": false,
+          "valueIfNotAvailable": "n/a"
+        },
+        {
+          "name": "Description",
+          "field": "short_description",
+          "contentType": "string",
+          "errorIfNotAvailable": false,
+          "valueIfNotAvailable": "n/a",
+          "sortable": false
+        }
+      ],
+      "studyPreviewField": {
+        "name": "Project Description",
+        "field": "description",
+        "contentType": "string",
+        "includeName": true,
+        "includeIfNotAvailable": false,
+        "valueIfNotAvailable": "No summary has been provided for this study."
+      },
+      "tagsDisplayName": "Project Filters",
+      "tagColumnWidth": "500px",
+      "minimalFieldMapping": {
+        "authzField": "authz",
+        "tagsListFieldName": "tags",
+        "dataAvailabilityField": "data_availability",
+        "uid": "guid"
+      },
+      "tags": {
+        "tagCategories": [
+          {
+            "name": "release",
+            "color": "#0B1E42",
+            "display": true
+          },
+          {
+            "name": "Access",
+            "color": "#982568",
+            "display": true
+          },
+          {
+            "name": "disease",
+            "color": "#712B13",
+            "display": true
+          },
+          {
+            "name": "data_type",
+            "color": "#3C3489",
+            "display": true
+          },
+          {
+            "name": "study_design",
+            "color": "#0C447C",
+            "display": true
+          },
+          {
+            "name": "access_type",
+            "color": "#27500A",
+            "display": true
+          },
+          {
+            "name": "privacy",
+            "color": "#085041",
+            "display": true
+          }
+        ],
+        "showUnknownTags": true
+      },
+      "detailView": {
+        "headerField": "full_name",
+        "labelTransform": "none",
+        "emptyTabText": "Not available for this data set.",
+        "tabs": [
+          {
+            "tabName": "Summary",
+            "groups": [
+              {
+                "header": "Study description",
+                "fields": [
+                  {
+                    "field": "study_description",
+                    "contentType": "paragraphs",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Release details",
+                "fields": [
+                  {
+                    "field": "research_initiative.sponsor",
+                    "contentType": "string",
+                    "label": "Sponsor",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.access",
+                    "contentType": "string",
+                    "label": "Access",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.final_data_delivery",
+                    "contentType": "string",
+                    "label": "Final data delivery",
+                    "includeIfNotAvailable": false
+                  },
+                  {
+                    "field": "research_initiative.public_release",
+                    "contentType": "string",
+                    "label": "Public release",
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Release downloads",
+                "fields": [
+                  {
+                    "field": "release_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false,
+                    "params": {
+                      "showFileSize": true,
+                      "zipFilenameSection": "release-files"
+                    }
+                  }
+                ]
+              },
+              {
+                "header": "Terms of Use",
+                "fields": [
+                  {
+                    "field": "terms_of_use",
+                    "contentType": "linkList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Clinical data",
+            "groups": [
+              {
+                "header": "Clinical data files",
+                "fields": [
+                  {
+                    "field": "clinical_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false,
+                    "params": {
+                      "showFileSize": true,
+                      "zipFilenameSection": "clinical-data"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Genomic data",
+            "groups": [
+              {
+                "header": "Genomic data files",
+                "fields": [
+                  {
+                    "field": "genomic_files",
                     "contentType": "dataDownloadList",
                     "includeLabel": false,
                     "params": {
                       "showFileSize": true,
-                      "zipFilenameSection": "other-files"
+                      "zipFilenameSection": "genomic-data"
+                    },
+                    "includeIfNotAvailable": false
+                  }
+                ]
+              },
+              {
+                "header": "Gene panels",
+                "fields": [
+                  {
+                    "field": "gene_panel_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false,
+                    "params": {
+                      "showFileSize": true,
+                      "zipFilenameSection": "gene-panels"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "Case lists",
+            "groups": [
+              {
+                "header": "Case list files",
+                "fields": [
+                  {
+                    "field": "case_list_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "includeIfNotAvailable": false,
+                    "params": {
+                      "showFileSize": true,
+                      "zipFilenameSection": "case-lists"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tabName": "cBioPortal files",
+            "groups": [
+              {
+                "header": "cBioPortal files",
+                "fields": [
+                  {
+                    "field": "cbioportal_metadata_files",
+                    "contentType": "dataDownloadList",
+                    "includeLabel": false,
+                    "params": {
+                      "showFileSize": true,
+                      "zipFilenameSection": "cbioportal-files"
                     },
                     "includeIfNotAvailable": false
                   }
@@ -1343,12 +1404,6 @@
                   {
                     "field": "data_use_acknowledgment",
                     "contentType": "string",
-                    "includeLabel": false,
-                    "includeIfNotAvailable": false
-                  },
-                  {
-                    "field": "terms_of_use",
-                    "contentType": "linkList",
                     "includeLabel": false,
                     "includeIfNotAvailable": false
                   }

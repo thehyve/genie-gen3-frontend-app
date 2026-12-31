@@ -1,7 +1,7 @@
 import React from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
-import { LoginButton } from '@gen3/frontend';
+import { Footer, LoginButton, type FooterProps } from '@gen3/frontend';
 import { MdLogout, MdOpenInNew } from 'react-icons/md';
 import LampMark from './LampMark';
 import HelixBanner from './HelixBanner';
@@ -75,14 +75,15 @@ const LampAnchor = ({
 interface LampLandingProps {
   config: LampLandingConfig;
   loggedIn: boolean;
+  footerProps: FooterProps;
 }
 
 /**
  * The Lamp's landing page, after AACR's "The Lamp logo and page concepts" (December 2026):
- * standalone (no Gen3 navigation bar or footer), public, its texts and links from
+ * standalone (no Gen3 navigation bar, but the footer of the other pages), public, its texts and links from
  * landingPage.json.
  */
-const LampLanding = ({ config, loggedIn }: LampLandingProps) => {
+const LampLanding = ({ config, loggedIn, footerProps }: LampLandingProps) => {
   const action = loggedIn ? config.loggedIn : config.signIn;
   return (
     <div className={styles.page}>
@@ -172,6 +173,9 @@ const LampLanding = ({ config, loggedIn }: LampLandingProps) => {
           </ul>
         ) : null}
       </main>
+      <div className={styles.footer}>
+        <Footer {...footerProps} />
+      </div>
     </div>
   );
 };

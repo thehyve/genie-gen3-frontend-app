@@ -25,7 +25,8 @@ and these branches, also without a pull request yet:
 - Discovery table: `feat/discovery-filter-summary` (`tableConfig.showFilterSummary`),
   `feat/discovery-grow-with-page` (`tableConfig.growWithPage`), `feat/discovery-tag-reset`,
   `fix/discovery-natural-sort`, `fix/discovery-row-checkboxes` (`tableConfig.selectableRows`),
-  `fix/discovery-row-zone`, `fix/discovery-toolbar-wrap`
+  `fix/discovery-row-zone`, `fix/discovery-toolbar-wrap`, `feat/lamp-review-2` (`nameSingular` of an aggregation,
+  `studyNotLoadedMessage`, `tagSearchDropdown.alsoMatches`)
 - Pages: `fix/discovery-permalink` (`/Discovery/<id>` opens the tab and panel of the data set),
   `feat/route-not-found` (`notFound` of a route in `authz.json`), `fix/top-bar-dividers`
 
