@@ -19,7 +19,6 @@ import {
   registerCohortSowerActions,
   registerCohortDiscoveryApp,
   registerExplorerDefaultCellRenderers,
-  registerMetadataSchemaApp,
   registerIGVApp,
 } from '@gen3/frontend';
 import { registerDefaultRemoteSupport, setDRSHostnames } from '@gen3/core';
@@ -79,7 +78,6 @@ const Gen3App = ({
     if (isFirstRender.current) {
       setDRSHostnames(drsHostnames);
       registerDefaultRemoteSupport();
-      registerMetadataSchemaApp();
       registerCohortDiscoveryApp();
       registerIGVApp();
       registerExplorerDefaultCellRenderers();
